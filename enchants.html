@@ -1201,7 +1201,7 @@
       </a>
       <a href="world.html" class="ome-nav-btn" style="color: #4ade80; border-color: rgba(74, 222, 128, 0.45);">
         <img src="assets/icons/spyglass.png" alt=""/>
-        <span>Biomes &amp; Structures</span>
+        <span data-i18n="navWorld">Biomes &amp; Structures</span>
       </a>
     </nav>
 
@@ -1262,7 +1262,8 @@
           <button class="filter-btn" data-tier="rare" id="tabRare"><img class="mc-pixel" src="assets/icons/enchanted_book_rare.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Rare</button>
           <button class="filter-btn" data-tier="common" id="tabCommon"><img class="mc-pixel" src="assets/icons/enchanted_book_common.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Common</button>
           <button class="filter-btn" data-tier="curse" id="tabCurse"><img class="mc-pixel" src="assets/icons/blaze_powder.png" style="width:14px;height:14px;vertical-align:middle;" alt=""/> Curses</button>
-          <button class="filter-btn" data-tier="ultimate" id="tabUlt"><img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Ultimate (Soon™)</button>
+          <button class="filter-btn" data-tier="ultimate" id="tabUlt"><img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Ultimate</button>
+          <button class="filter-btn" data-tier="ultimate_soon" id="tabUltSoon"><img class="mc-pixel" src="assets/icons/clock.png" style="width:14px;height:14px;vertical-align:middle;" alt=""/> Ultimate (Soon™)</button>
         </div>
       </div>
 
@@ -1466,7 +1467,7 @@
 
   <div class="toast-msg" id="toastMsg">Copied /give command!</div>
 
-  <script src="assets/js/enchants_data.js?v=20261130"></script>
+  <script src="assets/js/enchants_data.js?v=20261130_2"></script>
   <script>
     const PAGE_SIZE = 36;
     let currentPage = 1;
@@ -1504,7 +1505,8 @@
     // Populate dynamic counts (all excludes Coming Soon Ultimates)
     const counts = {
       all: obtainableCount,
-      ultimate: allData.filter(x => x.tier === "ultimate").length,
+      ultimate: allData.filter(x => x.tier === "ultimate" && !isComingSoonUltimate(x)).length,
+      ultimate_soon: allData.filter(isComingSoonUltimate).length,
       epic: allData.filter(x => x.tier === "epic").length,
       rare: allData.filter(x => x.tier === "rare").length,
       common: allData.filter(x => x.tier === "common" && !isCurseItem(x)).length,
@@ -1521,7 +1523,8 @@
     });
 
     document.getElementById("tabAll").innerText = `All (${counts.all})`;
-    document.getElementById("tabUlt").innerHTML = `<img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Ultimate (1/${counts.ultimate})`;
+    document.getElementById("tabUlt").innerHTML = `<img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Ultimate (${counts.ultimate})`;
+    document.getElementById("tabUltSoon").innerHTML = `<img class="mc-pixel" src="assets/icons/clock.png" style="width:14px;height:14px;vertical-align:middle;" alt=""/> Ultimate (Soon™) (${counts.ultimate_soon})`;
     document.getElementById("tabEpic").innerHTML = `<img class="mc-pixel" src="assets/icons/enchanted_book_epic.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Epic (${counts.epic})`;
     document.getElementById("tabRare").innerHTML = `<img class="mc-pixel" src="assets/icons/enchanted_book_rare.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Rare (${counts.rare})`;
     document.getElementById("tabCommon").innerHTML = `<img class="mc-pixel" src="assets/icons/enchanted_book_common.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Common (${counts.common})`;
@@ -1583,11 +1586,15 @@
 
     const optStandalone = document.createElement("option");
     optStandalone.value = "__standalone__";
+    optStandalone.setAttribute("data-en", `Standalone / No Conflicts (${standaloneCount})`);
+    optStandalone.setAttribute("data-vi", `Độc lập / Không xung khắc (${standaloneCount})`);
     optStandalone.textContent = `Độc lập / Không xung khắc (${standaloneCount})`;
     groupSelect.appendChild(optStandalone);
 
     const optHasConf = document.createElement("option");
     optHasConf.value = "__has_conflict__";
+    optHasConf.setAttribute("data-en", `Has Conflicts (${hasConflictCount})`);
+    optHasConf.setAttribute("data-vi", `Có xung khắc (${hasConflictCount})`);
     optHasConf.textContent = `Có xung khắc (${hasConflictCount})`;
     groupSelect.appendChild(optHasConf);
 
@@ -1666,13 +1673,13 @@
     }
 
     function getObtainBadgeHtml(item) {
+      const vi = currentWikiLang === "vi";
       if (item.id === "expedition:divans_blessing") {
-        return '<span class="badge" style="background:rgba(245,196,81,0.16);border:1px solid rgba(245,196,81,0.45);color:#fde68a;"><img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:12px;height:12px;vertical-align:middle;" alt=""/> Divan\'s Alloy (Anvil)</span>';
+        return `<span class="badge" style="background:rgba(245,196,81,0.16);border:1px solid rgba(245,196,81,0.45);color:#fde68a;"><img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:12px;height:12px;vertical-align:middle;" alt=""/> Divan's Alloy (${vi ? "Đe" : "Anvil"})</span>`;
       }
       if (isComingSoonUltimate(item)) {
-        return '<span class="badge" style="background:rgba(148,163,184,0.16);border:1px solid rgba(148,163,184,0.38);color:#cbd5e1;"><img class="mc-pixel" src="assets/icons/clock.png" style="width:12px;height:12px;vertical-align:middle;" alt=""/> Coming Soon™</span>';
+        return `<span class="badge" style="background:rgba(148,163,184,0.16);border:1px solid rgba(148,163,184,0.38);color:#cbd5e1;"><img class="mc-pixel" src="assets/icons/clock.png" style="width:12px;height:12px;vertical-align:middle;" alt=""/> ${vi ? "Sắp có™" : "Coming Soon™"}</span>`;
       }
-      const vi = currentWikiLang === "vi";
       if (item.table && item.tradeable) return `<span class="badge badge-obtain"><img class="mc-pixel" src="assets/icons/enchanted_book.png" style="width:12px;height:12px;vertical-align:middle;" alt=""/> ${vi ? "Bàn & Dân làng" : "Table • Villager"}</span>`;
       if (item.table) return `<span class="badge badge-obtain"><img class="mc-pixel" src="assets/icons/enchanted_book.png" style="width:12px;height:12px;vertical-align:middle;" alt=""/> ${vi ? "Bàn Phù Phép" : "Enchant Table"}</span>`;
       if (item.tradeable) return `<span class="badge badge-obtain"><img class="mc-pixel" src="assets/icons/emerald.png" style="width:12px;height:12px;vertical-align:middle;" alt=""/> ${vi ? "Thủ Thư" : "Librarian"}</span>`;
@@ -1786,6 +1793,10 @@
           if (!isCurseItem(item)) return false;
         } else if (currentTier === "common") {
           if (item.tier !== "common" || isCurseItem(item)) return false;
+        } else if (currentTier === "ultimate") {
+          if (item.tier !== "ultimate" || isComingSoonUltimate(item)) return false;
+        } else if (currentTier === "ultimate_soon") {
+          if (!isComingSoonUltimate(item)) return false;
         } else if (currentTier !== "all" && item.tier !== currentTier) {
           return false;
         }
@@ -2537,8 +2548,8 @@
         btnVi.style.color = l === "vi" ? "#111827" : "#94a3b8";
       }
       const navUi = l === "en"
-        ? { navHome: "Main Page", navEnchants: "Enchantments Wiki", navFishing: "Fishing Wiki", navCommands: "Quick Commands" }
-        : { navHome: "Trang Chủ", navEnchants: "Bách Khoa Phù Phép", navFishing: "Bách Khoa Câu Cá", navCommands: "Lệnh Nhanh" };
+        ? { navHome: "Main Page", navEnchants: "Enchantments Wiki", navFishing: "Fishing Wiki", navWorld: "Biomes & Structures", navCommands: "Quick Commands" }
+        : { navHome: "Trang Chủ", navEnchants: "Bách Khoa Phù Phép", navFishing: "Bách Khoa Câu Cá", navWorld: "Quần Xã & Công Trình", navCommands: "Lệnh Nhanh" };
       document.querySelectorAll("[data-i18n]").forEach(el => {
         const k = el.getAttribute("data-i18n");
         if (navUi[k]) el.textContent = navUi[k];
@@ -2555,9 +2566,11 @@
       const tabAllEl = document.getElementById("tabAll");
       const tabCurseEl = document.getElementById("tabCurse");
       const tabUltEl = document.getElementById("tabUlt");
+      const tabUltSoonEl = document.getElementById("tabUltSoon");
       if (tabAllEl) tabAllEl.textContent = `${l === "vi" ? "Tất cả" : "All"} (${counts.all})`;
       if (tabCurseEl) tabCurseEl.innerHTML = `<img class="mc-pixel" src="assets/icons/blaze_powder.png" style="width:14px;height:14px;vertical-align:middle;" alt=""/> ${l === "vi" ? "Lời Nguyền" : "Curses"} (${counts.curse})`;
-      if (tabUltEl) tabUltEl.innerHTML = `<img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Ultimate (1/${counts.ultimate})`;
+      if (tabUltEl) tabUltEl.innerHTML = `<img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Ultimate (${counts.ultimate})`;
+      if (tabUltSoonEl) tabUltSoonEl.innerHTML = `<img class="mc-pixel" src="assets/icons/clock.png" style="width:14px;height:14px;vertical-align:middle;" alt=""/> Ultimate (${l === "vi" ? "Sắp có" : "Soon™"}) (${counts.ultimate_soon})`;
       if (prevPageBtn) prevPageBtn.textContent = l === "vi" ? "← Trang trước" : "← Prev";
       if (nextPageBtn) nextPageBtn.textContent = l === "vi" ? "Trang sau →" : "Next →";
       const rLbl = document.getElementById("lblFilterRarity");
@@ -2587,7 +2600,7 @@
               <div class="source-rate-icon"><img class="mc-pixel" src="assets/icons/enchanted_book.png" alt=""/></div>
               <div>
                 <div class="source-rate-title">Enchanting Table (Lv 30)</div>
-                <div class="source-rate-desc">Rolls <strong>2–5</strong> enchants (<strong>5%</strong> Rare, <strong>0.5%</strong> Epic) + <strong>0.8%</strong> Godroll.</div>
+                <div class="source-rate-desc">Rolls <strong>2–5</strong> enchants (<strong>10%</strong> Rare, <strong>2.5%</strong> Epic) + <strong>0.8%</strong> Godroll.</div>
                 <div class="source-rate-cta">Click for full rates ↗</div>
               </div>
             </div>
@@ -2617,7 +2630,7 @@
               <div class="source-rate-icon"><img class="mc-pixel" src="assets/icons/enchanted_book.png" alt=""/></div>
               <div>
                 <div class="source-rate-title">Bàn Phù Phép (Lv 30)</div>
-                <div class="source-rate-desc">Roll <strong>2–5</strong> dòng (<strong>5%</strong> Rare, <strong>0.5%</strong> Epic) + <strong>0.8%</strong> Godroll.</div>
+                <div class="source-rate-desc">Roll <strong>2–5</strong> dòng (<strong>10%</strong> Rare, <strong>2.5%</strong> Epic) + <strong>0.8%</strong> Godroll.</div>
                 <div class="source-rate-cta">Nhấp xem chi tiết ↗</div>
               </div>
             </div>
@@ -2799,17 +2812,20 @@
             </div>
             <div style="padding:11px 13px;border-radius:10px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);">
               <div style="font-weight:800;color:#f5c451;margin-bottom:6px;display:flex;align-items:center;gap:6px;"><img class="mc-pixel" src="assets/icons/diamond_pickaxe.png" style="width:15px;height:15px;" alt=""/> Đào Mỏ &amp; Rương Mine Treasure</div>
-              <div style="color:#cbd5e1;font-size:0.83rem;margin-bottom:8px;">Rương Mine Treasure dưới lòng đất rơi sách Cúp tùy chỉnh. 7 phù phép đào mỏ chuyên dụng giúp tăng sản lượng kho báu:</div>
+              <div style="color:#cbd5e1;font-size:0.83rem;margin-bottom:8px;">Rương Mine Treasure dưới lòng đất rơi sách Cúp tùy chỉnh. Các phù phép đào mỏ chuyên dụng giúp tăng sản lượng kho báu:</div>
               <table class="rate-table" style="margin-top:0;">
                 <thead><tr><th>Phù phép</th><th>Hiệu ứng mỗi cấp</th></tr></thead>
                 <tbody>
-                  <tr><td><strong>Amethyst's Blessing</strong></td><td>+15% / Lv tỉ lệ Rương Legendary</td></tr>
-                  <tr><td><strong>Lapis's Blessing</strong></td><td>+20% / Lv tỉ lệ Rương Epic</td></tr>
-                  <tr><td><strong>Coal's Blessing</strong></td><td>+20% / Lv tỉ lệ Rương Rare</td></tr>
-                  <tr><td><strong>Luck of the Mine</strong></td><td>+12% / Lv tỉ lệ mọi loại Rương</td></tr>
+                  <tr><td><strong>Amethyst's Blessing</strong></td><td>+6% / Lv tỉ lệ Rương Legendary (tối đa +30%)</td></tr>
+                  <tr><td><strong>Lapis's Blessing</strong></td><td>+15% / Lv tỉ lệ Rương Epic (tối đa +75%)</td></tr>
+                  <tr><td><strong>Coal's Blessing</strong></td><td>+15% / Lv tỉ lệ Rương Rare (tối đa +75%)</td></tr>
+                  <tr><td><strong>Luck of the Mine</strong></td><td>+15% / Lv tỉ lệ mọi loại Rương (tối đa +75%)</td></tr>
+                  <tr><td><strong>Mining Resonance</strong></td><td>+3%..+15% / người (tối đa 4 người / 50 block = +60%) cho Rương Common–Legendary</td></tr>
                   <tr><td><strong>Dedicated Miner</strong></td><td>0.25% tỉ lệ rơi Charm (cấp cao ra Rare/Epic)</td></tr>
                   <tr><td><strong>Divan's Efficiency</strong></td><td>Tốc độ đào gấp 2x Efficiency</td></tr>
-                  <tr><td><strong>Gleaming Chest</strong></td><td>+1 đến +3 lượt quay đồ trong Rương</td></tr>
+                  <tr><td><strong>Gleaming Chest</strong></td><td>+1 đến +5 lượt quay đồ trong Rương</td></tr>
+                  <tr><td><strong>Compact</strong></td><td>Nén quặng thành Enchanted Item mỗi 25k / 20k / 15k / 12.5k / 10k block</td></tr>
+                  <tr><td><strong>Divan's Treasure</strong></td><td>+15% / Lv tỉ lệ Rương Mythical (tối đa +75%)</td></tr>
                 </tbody>
               </table>
             </div>
@@ -2818,8 +2834,8 @@
               <div style="color:#cbd5e1;font-size:0.83rem;">Các phù phép Cần Câu &amp; Thủy Quái nhận được qua <strong>Bàn Phù Phép</strong>, <strong>Rương Kho Báu câu cá</strong> và phần thưởng sự kiện.</div>
             </div>
             <div style="padding:11px 13px;border-radius:10px;background:rgba(245,196,81,0.1);border:1px solid rgba(245,196,81,0.35);">
-              <div style="font-weight:800;color:#fde68a;margin-bottom:3px;display:flex;align-items:center;gap:6px;"><img class="mc-pixel" src="assets/icons/clock.png" style="width:15px;height:15px;" alt=""/> Nhóm Ultimate (Coming Soon™)</div>
-              <div style="color:#fde68a;font-size:0.83rem;opacity:0.9;">Hiện đang khóa (<strong>0%</strong> tỉ lệ roll trên mọi nguồn) và sẽ mở khóa trong bản cập nhật sắp tới.</div>
+              <div style="font-weight:800;color:#fde68a;margin-bottom:3px;display:flex;align-items:center;gap:6px;"><img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:15px;height:15px;" alt=""/> Nhóm Ultimate (Đã mở khóa: Divan's Blessing)</div>
+              <div style="color:#fde68a;font-size:0.83rem;opacity:0.9;"><strong>Divan's Blessing</strong> là Ultimate Enchant đầu tiên (+5%/Lv Rương Legendary &amp; Mythical, tối đa +25% ở Lv V) — ghép <strong>Divan's Alloy</strong> + Cúp trên Đe. Các dòng Ultimate khác đang khóa (Coming Soon™).</div>
             </div>
           </div>` : `
           <div style="display:flex;flex-direction:column;gap:10px;">
@@ -2829,17 +2845,20 @@
             </div>
             <div style="padding:11px 13px;border-radius:10px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);">
               <div style="font-weight:800;color:#f5c451;margin-bottom:6px;display:flex;align-items:center;gap:6px;"><img class="mc-pixel" src="assets/icons/diamond_pickaxe.png" style="width:15px;height:15px;" alt=""/> Mining &amp; Mine Treasure Chests</div>
-              <div style="color:#cbd5e1;font-size:0.83rem;margin-bottom:8px;">Unearthed Mine Treasure chests drop Pickaxe-compatible custom books. 7 dedicated mining enchantments boost treasure rewards:</div>
+              <div style="color:#cbd5e1;font-size:0.83rem;margin-bottom:8px;">Unearthed Mine Treasure chests drop Pickaxe-compatible custom books. Dedicated mining enchantments boost treasure rewards:</div>
               <table class="rate-table" style="margin-top:0;">
                 <thead><tr><th>Enchantment</th><th>Effect Per Level</th></tr></thead>
                 <tbody>
-                  <tr><td><strong>Amethyst's Blessing</strong></td><td>+15% / Lv Legendary Chest chance</td></tr>
-                  <tr><td><strong>Lapis's Blessing</strong></td><td>+20% / Lv Epic Chest chance</td></tr>
-                  <tr><td><strong>Coal's Blessing</strong></td><td>+20% / Lv Rare Chest chance</td></tr>
-                  <tr><td><strong>Luck of the Mine</strong></td><td>+12% / Lv All Chest tiers chance</td></tr>
+                  <tr><td><strong>Amethyst's Blessing</strong></td><td>+6% / Lv Legendary Chest chance (up to +30%)</td></tr>
+                  <tr><td><strong>Lapis's Blessing</strong></td><td>+15% / Lv Epic Chest chance (up to +75%)</td></tr>
+                  <tr><td><strong>Coal's Blessing</strong></td><td>+15% / Lv Rare Chest chance (up to +75%)</td></tr>
+                  <tr><td><strong>Luck of the Mine</strong></td><td>+15% / Lv All Chest tiers chance (up to +75%)</td></tr>
+                  <tr><td><strong>Mining Resonance</strong></td><td>+3%..+15% / player (max 4 within 50 blocks = +60%) for Common–Legendary Chests</td></tr>
                   <tr><td><strong>Dedicated Miner</strong></td><td>0.25% Charm drop (higher Lv → Rare/Epic)</td></tr>
                   <tr><td><strong>Divan's Efficiency</strong></td><td>2x Efficiency mining speed</td></tr>
-                  <tr><td><strong>Gleaming Chest</strong></td><td>+1 to +3 extra Treasure Chest loot rolls</td></tr>
+                  <tr><td><strong>Gleaming Chest</strong></td><td>+1 to +5 extra Treasure Chest loot rolls</td></tr>
+                  <tr><td><strong>Compact</strong></td><td>Compacts ores into Enchanted Items every 25k / 20k / 15k / 12.5k / 10k blocks</td></tr>
+                  <tr><td><strong>Divan's Treasure</strong></td><td>+15% / Lv Mythical Chest chance (up to +75%)</td></tr>
                 </tbody>
               </table>
             </div>
@@ -2848,8 +2867,8 @@
               <div style="color:#cbd5e1;font-size:0.83rem;">Exclusive Fishing Rod &amp; Sea Creature enchantments obtained from the <strong>Enchanting Table</strong>, <strong>Fished Treasure Chests</strong>, and catches.</div>
             </div>
             <div style="padding:11px 13px;border-radius:10px;background:rgba(245,196,81,0.1);border:1px solid rgba(245,196,81,0.35);">
-              <div style="font-weight:800;color:#fde68a;margin-bottom:3px;display:flex;align-items:center;gap:6px;"><img class="mc-pixel" src="assets/icons/clock.png" style="width:15px;height:15px;" alt=""/> Ultimate Tier (Coming Soon™)</div>
-              <div style="color:#fde68a;font-size:0.83rem;opacity:0.9;">Currently locked (<strong>0%</strong> roll chance across all sources) and releasing in a future update.</div>
+              <div style="font-weight:800;color:#fde68a;margin-bottom:3px;display:flex;align-items:center;gap:6px;"><img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:15px;height:15px;" alt=""/> Ultimate Tier (Unlocked: Divan's Blessing)</div>
+              <div style="color:#fde68a;font-size:0.83rem;opacity:0.9;"><strong>Divan's Blessing</strong> is the first unlocked Ultimate Enchant (+5%/Lv Legendary &amp; Mythical Chests, up to +25% at Lv V) — apply by combining <strong>Divan's Alloy</strong> + Pickaxe in an Anvil. Remaining Ultimates are Coming Soon™.</div>
             </div>
           </div>`;
       }

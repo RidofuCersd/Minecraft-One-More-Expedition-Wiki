@@ -481,6 +481,7 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Increases both Legendary and Mythical Mine Treasure chest spawn rates by +5% per level (up to +25% at Lv V). Applied by combining Divan's Alloy with a Pickaxe in an Anvil. [ULTIMATE]",
+    "desc_vi": "Tăng tỉ lệ ra rương Mine Treasure Legendary và Mythical thêm +5% mỗi cấp (tối đa +25% ở Lv V). Áp dụng bằng cách ghép Divan's Alloy với Cúp trong Đe. [ULTIMATE]",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:divans_blessing\":5}}] 1"
   },
   {
@@ -1798,6 +1799,7 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases Legendary Mine Treasure chest spawn rate by +6% per level (up to +30% at Lv V).",
+    "desc_vi": "Tăng tỉ lệ ra rương Mine Treasure Legendary thêm +6% mỗi cấp (tối đa +30% ở Lv V).",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:amethysts_blessing\":5}}] 1"
   },
   {
@@ -2447,6 +2449,7 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants double Efficiency mining speed per level (+5 / +17 / +37 / +65 / +101 mining efficiency across Lv I–V, equivalent to Efficiency II / IV / VI / VIII / X). Mutually exclusive with Efficiency.",
+    "desc_vi": "Tăng tốc độ đào gấp đôi Efficiency mỗi cấp (+5 / +17 / +37 / +65 / +101 tốc độ đào từ Lv I–V, tương đương Efficiency II / IV / VI / VIII / X). Xung khắc với Efficiency.",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:divans_efficiency\":5}}] 1"
   },
   {
@@ -14835,6 +14838,7 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases all Mine Treasure chest spawn rates by +15% per level (up to +75% at Lv V).",
+    "desc_vi": "Tăng tỉ lệ ra tất cả rương Mine Treasure thêm +15% mỗi cấp (tối đa +75% ở Lv V).",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:luck_of_the_mine\":5}}] 1"
   },
   {
@@ -15058,6 +15062,7 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Resonates with up to 4 active players mining within 50 blocks holding Mining Resonance (mined in last 10s), increasing Common/Rare/Epic/Legendary Mine Treasure chest spawn rates by +3%/+6%/+9%/+12%/+15% per player (up to +60% at Lv V with 4 players).",
+    "desc_vi": "Cộng hưởng với tối đa 4 người chơi đang đào trong phạm vi 50 block có Mining Resonance (đã đào trong 10s gần nhất), tăng tỉ lệ ra rương Mine Treasure Common/Rare/Epic/Legendary thêm +3%/+6%/+9%/+12%/+15% mỗi người (tối đa +60% ở Lv V với 4 người).",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:mining_resonance\":5}}] 1"
   },
   {

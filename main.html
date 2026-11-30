@@ -2887,7 +2887,7 @@
 
     function toggleMainEditMode() {
       document.body.classList.toggle("edit-mode");
-      document.getElementById("mainEditModeBtn").classList.toggle("active", document.body.classList.contains("edit-mode"));
+      document.getElementById("mainEditModeBtn")?.classList.toggle("active", document.body.classList.contains("edit-mode"));
     }
 
     function closeEditorModal() {
