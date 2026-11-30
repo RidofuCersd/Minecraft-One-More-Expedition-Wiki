@@ -1258,11 +1258,11 @@
         <div class="filter-group-label" id="lblFilterRarity">Độ hiếm / Rarity</div>
         <div class="pill-group" id="tierTabs">
           <button class="filter-btn active" data-tier="all" id="tabAll">All</button>
+          <button class="filter-btn" data-tier="ultimate" id="tabUlt"><img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Ultimate</button>
           <button class="filter-btn" data-tier="epic" id="tabEpic"><img class="mc-pixel" src="assets/icons/enchanted_book_epic.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Epic</button>
           <button class="filter-btn" data-tier="rare" id="tabRare"><img class="mc-pixel" src="assets/icons/enchanted_book_rare.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Rare</button>
           <button class="filter-btn" data-tier="common" id="tabCommon"><img class="mc-pixel" src="assets/icons/enchanted_book_common.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Common</button>
           <button class="filter-btn" data-tier="curse" id="tabCurse"><img class="mc-pixel" src="assets/icons/blaze_powder.png" style="width:14px;height:14px;vertical-align:middle;" alt=""/> Curses</button>
-          <button class="filter-btn" data-tier="ultimate" id="tabUlt"><img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Ultimate</button>
           <button class="filter-btn" data-tier="ultimate_soon" id="tabUltSoon"><img class="mc-pixel" src="assets/icons/clock.png" style="width:14px;height:14px;vertical-align:middle;" alt=""/> Ultimate (Soon™)</button>
         </div>
       </div>
@@ -1467,7 +1467,7 @@
 
   <div class="toast-msg" id="toastMsg">Copied /give command!</div>
 
-  <script src="assets/js/enchants_data.js?v=20261130_2"></script>
+  <script src="assets/js/enchants_data.js?v=20261130_3"></script>
   <script>
     const PAGE_SIZE = 36;
     let currentPage = 1;
@@ -2817,15 +2817,15 @@
                 <thead><tr><th>Phù phép</th><th>Hiệu ứng mỗi cấp</th></tr></thead>
                 <tbody>
                   <tr><td><strong>Amethyst's Blessing</strong></td><td>+6% / Lv tỉ lệ Rương Legendary (tối đa +30%)</td></tr>
-                  <tr><td><strong>Lapis's Blessing</strong></td><td>+15% / Lv tỉ lệ Rương Epic (tối đa +75%)</td></tr>
-                  <tr><td><strong>Coal's Blessing</strong></td><td>+15% / Lv tỉ lệ Rương Rare (tối đa +75%)</td></tr>
+                  <tr><td><strong>Lapis's Blessing</strong></td><td>+8% / Lv tỉ lệ Rương Epic (tối đa +40%)</td></tr>
+                  <tr><td><strong>Coal's Blessing</strong></td><td>+10% / Lv tỉ lệ Rương Rare (tối đa +50%)</td></tr>
                   <tr><td><strong>Luck of the Mine</strong></td><td>+15% / Lv tỉ lệ mọi loại Rương (tối đa +75%)</td></tr>
                   <tr><td><strong>Mining Resonance</strong></td><td>+3%..+15% / người (tối đa 4 người / 50 block = +60%) cho Rương Common–Legendary</td></tr>
                   <tr><td><strong>Dedicated Miner</strong></td><td>0.25% tỉ lệ rơi Charm (cấp cao ra Rare/Epic)</td></tr>
                   <tr><td><strong>Divan's Efficiency</strong></td><td>Tốc độ đào gấp 2x Efficiency</td></tr>
-                  <tr><td><strong>Gleaming Chest</strong></td><td>+1 đến +5 lượt quay đồ trong Rương</td></tr>
+                  <tr><td><strong>Gleaming Chest</strong></td><td>20% / Lv cơ hội quay thêm +1 lượt đồ (2x) trong Rương</td></tr>
                   <tr><td><strong>Compact</strong></td><td>Nén quặng thành Enchanted Item mỗi 25k / 20k / 15k / 12.5k / 10k block</td></tr>
-                  <tr><td><strong>Divan's Treasure</strong></td><td>+15% / Lv tỉ lệ Rương Mythical (tối đa +75%)</td></tr>
+                  <tr><td><strong>Divan's Treasure</strong></td><td>Tỉ lệ rơi Divan's Alloy (1/200,000 ở Lv III, từ mốc Compact)</td></tr>
                 </tbody>
               </table>
             </div>
@@ -2850,15 +2850,15 @@
                 <thead><tr><th>Enchantment</th><th>Effect Per Level</th></tr></thead>
                 <tbody>
                   <tr><td><strong>Amethyst's Blessing</strong></td><td>+6% / Lv Legendary Chest chance (up to +30%)</td></tr>
-                  <tr><td><strong>Lapis's Blessing</strong></td><td>+15% / Lv Epic Chest chance (up to +75%)</td></tr>
-                  <tr><td><strong>Coal's Blessing</strong></td><td>+15% / Lv Rare Chest chance (up to +75%)</td></tr>
+                  <tr><td><strong>Lapis's Blessing</strong></td><td>+8% / Lv Epic Chest chance (up to +40%)</td></tr>
+                  <tr><td><strong>Coal's Blessing</strong></td><td>+10% / Lv Rare Chest chance (up to +50%)</td></tr>
                   <tr><td><strong>Luck of the Mine</strong></td><td>+15% / Lv All Chest tiers chance (up to +75%)</td></tr>
                   <tr><td><strong>Mining Resonance</strong></td><td>+3%..+15% / player (max 4 within 50 blocks = +60%) for Common–Legendary Chests</td></tr>
                   <tr><td><strong>Dedicated Miner</strong></td><td>0.25% Charm drop (higher Lv → Rare/Epic)</td></tr>
                   <tr><td><strong>Divan's Efficiency</strong></td><td>2x Efficiency mining speed</td></tr>
-                  <tr><td><strong>Gleaming Chest</strong></td><td>+1 to +5 extra Treasure Chest loot rolls</td></tr>
+                  <tr><td><strong>Gleaming Chest</strong></td><td>20% / Lv chance for +1 bonus chest loot roll (2x)</td></tr>
                   <tr><td><strong>Compact</strong></td><td>Compacts ores into Enchanted Items every 25k / 20k / 15k / 12.5k / 10k blocks</td></tr>
-                  <tr><td><strong>Divan's Treasure</strong></td><td>+15% / Lv Mythical Chest chance (up to +75%)</td></tr>
+                  <tr><td><strong>Divan's Treasure</strong></td><td>Divan's Alloy drop chance (1/200,000 at Lv III, from Compact)</td></tr>
                 </tbody>
               </table>
             </div>

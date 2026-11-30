@@ -25,7 +25,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "While crouching on the ground, grants Absorption II (2s, +0.25s per level above I), Resistance III (2s), and Weakness IV (2s), while reducing sneaking speed by -100% (+7.5% per level above I). [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:absolute_unit\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:absolute_unit\":5}}] 1",
+    "desc_vi": "Khi ngồi xuống trên mặt đất, nhận Hấp Thụ II (2s, +0.25s mỗi cấp trên I), Kháng Cự III (2s) và Yếu Ớt IV (2s), đồng thời giảm tốc độ ngồi đi -100% (+7.5% mỗi cấp trên I). [ULTIMATE]"
   },
   {
     "id": "enchantencore:adrenaline",
@@ -52,7 +53,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Ranged hits grant Speed I and Strength I for 4s (+2s per level above I, up to 10s at Lv IV). [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:adrenaline\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:adrenaline\":4}}] 1",
+    "desc_vi": "Đòn bắn trúng mục tiêu cho Tăng Tốc I và Sức Mạnh I trong 4s (+2s mỗi cấp trên I, tối đa 10s ở Lv IV). [ULTIMATE]"
   },
   {
     "id": "enchantencore:archer_barrage",
@@ -117,7 +119,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Fires +5 extra arrows (+1 per level above I, up to +7 at Lv III) with +7 projectile spread per level (+7 extra durability cost). [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:archer_barrage\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:archer_barrage\":3}}] 1",
+    "desc_vi": "Bắn thêm +5 mũi tên (+1 mỗi cấp trên I, tối đa +7 ở Lv III) với độ tản +7 mỗi cấp (tốn thêm +7 độ bền). [ULTIMATE]"
   },
   {
     "id": "enchantencore:aurora",
@@ -144,7 +147,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Periodically grants Regeneration II for 5s and summons soothing aurora particles around the wearer. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:aurora\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:aurora\":1}}] 1",
+    "desc_vi": "Định kỳ hồi phục (Regeneration II trong 5s) và tạo hạt ánh sáng cực quang dịu mắt quanh người mặc. [ULTIMATE]"
   },
   {
     "id": "enchantplus:pickaxe/bedrock_breaker",
@@ -181,7 +185,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Allows mining through solid Bedrock blocks at the cost of 150 durability per block. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:pickaxe/bedrock_breaker\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:pickaxe/bedrock_breaker\":1}}] 1",
+    "desc_vi": "Cho phép đào xuyên qua khối Đá Nền (Bedrock) với chi phí 150 độ bền mỗi khối. [ULTIMATE]"
   },
   {
     "id": "enchantencore:blaze_blessing",
@@ -208,7 +213,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Grants Fire Resistance (15s), +10 explosion protection EPF, -20% burn time, and ignites attackers for 3s. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:blaze_blessing\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:blaze_blessing\":1}}] 1",
+    "desc_vi": "Ban Kháng Lửa (15s), tăng kháng nổ (+10 EPF), giảm -20% thời gian cháy và thiêu đốt kẻ tấn công trong 3s. [ULTIMATE]"
   },
   {
     "id": "enchantencore:bomber",
@@ -290,7 +296,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows spawn primed TNT on impact; extra durability cost scales from 60 down to 30 (-15 per level above I). [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bomber\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bomber\":3}}] 1",
+    "desc_vi": "Mũi tên tạo TNT đã châm ngòi khi chạm mục tiêu; độ bền tiêu hao giảm từ 60 xuống 30 (-15 mỗi cấp trên I). [ULTIMATE]"
   },
   {
     "id": "enchantencore:creeper_blessing",
@@ -317,7 +324,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Grants +10 explosion protection EPF and blasts nearby attackers away when struck. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:creeper_blessing\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:creeper_blessing\":1}}] 1",
+    "desc_vi": "Tăng kháng nổ (+10 EPF) và tạo vụ nổ đẩy lùi kẻ địch xung quanh khi người mặc bị đánh. [ULTIMATE]"
   },
   {
     "id": "stellarity:critical_strike",
@@ -390,7 +398,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Significantly amplifies critical hit damage multipliers across Lv I–III. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:critical_strike\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:critical_strike\":3}}] 1",
+    "desc_vi": "Khuếch đại sát thương đòn chí mạng lên tới 2.0x qua Lv I–III (+33% mỗi cấp). [ULTIMATE]"
   },
   {
     "id": "enchantencore:crystalize_arrow",
@@ -454,7 +463,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows summon an End Crystal on block impact; extra durability cost scales from 60 down to 30 (-15 per level above I). [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:crystalize_arrow\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:crystalize_arrow\":3}}] 1",
+    "desc_vi": "Mũi tên triệu hồi End Crystal khi chạm khối; độ bền tiêu hao giảm từ 60 xuống 30 (-15 mỗi cấp trên I). [ULTIMATE]"
   },
   {
     "id": "expedition:divans_blessing",
@@ -509,7 +519,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Grants +0.4 water movement efficiency, Dolphin's Grace, and Health Boost while swimming in water. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:dolphin_blessing\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:dolphin_blessing\":1}}] 1",
+    "desc_vi": "Tăng +0.4 hiệu suất bơi, ban Ơn Cá Heo (Dolphin's Grace) và Tăng Máu khi bơi dưới nước. [ULTIMATE]"
   },
   {
     "id": "expedition_fishing:eternal_angler",
@@ -536,7 +547,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Grants +25% Fishing XP, 25% Bait preservation, +10% Treasure/Artifact chance, and vents 5 Heat per catch. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:eternal_angler\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:eternal_angler\":1}}] 1",
+    "desc_vi": "Tăng +25% XP Câu Cá, 25% tỉ lệ giữ mồi, +10% tỉ lệ Rương/Cổ Vật và xả 5 Nhiệt mỗi lần câu. [ULTIMATE]"
   },
   {
     "id": "enchantencore:frenzy",
@@ -563,7 +575,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Grants Strength and scaling Haste (Amp I–III across Lv I–III) for 2s when the wearer is at low health. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:frenzy\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:frenzy\":3}}] 1",
+    "desc_vi": "Khi máu thấp, nhận Sức Mạnh và Đào Nhanh (Haste I–III theo Lv I–III) trong 2s. [ULTIMATE]"
   },
   {
     "id": "enchantplus:trident/gungnir_breath",
@@ -597,7 +610,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Freezes water and inflicts Slowness II+ (+1 amplifier/lvl, 3s + 1s/lvl above I). [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:trident/gungnir_breath\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:trident/gungnir_breath\":3}}] 1",
+    "desc_vi": "Đóng băng mặt nước và gây Làm Chậm II+ (+1 cấp hiệu ứng/Lv, 3s + 1s mỗi cấp trên I). [ULTIMATE]"
   },
   {
     "id": "enchantencore:habanero",
@@ -624,7 +638,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Grants Strength III (1s) when struck in combat, at the cost of periodic Weakness II. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:habanero\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:habanero\":1}}] 1",
+    "desc_vi": "Nhận Sức Mạnh III (1s) khi bị đánh trong giao tranh, bù lại định kỳ dính Yếu Ớt II. [ULTIMATE]"
   },
   {
     "id": "enchantencore:infinity_durability",
@@ -664,7 +679,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Completely prevents the item from losing durability on use. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:infinity_durability\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:infinity_durability\":1}}] 1",
+    "desc_vi": "Ngăn vật phẩm bị hao hụt độ bền hoàn toàn khi sử dụng. [ULTIMATE]"
   },
   {
     "id": "enchantencore:last_stand",
@@ -691,7 +707,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Grants Resistance I when below 4 hearts and Speed I when below 5 hearts. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:last_stand\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:last_stand\":1}}] 1",
+    "desc_vi": "Nhận Kháng Cự I khi dưới 4 tim và Tăng Tốc I khi dưới 5 tim. [ULTIMATE]"
   },
   {
     "id": "enchantencore:machine_gun",
@@ -718,7 +735,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Reduces crossbow charge time to near-zero (-1.25s) for rapid-fire shooting. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:machine_gun\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:machine_gun\":1}}] 1",
+    "desc_vi": "Giảm thời gian nạp nỏ xuống gần như tức thì (-1.25s) để bắn liên thanh. [ULTIMATE]"
   },
   {
     "id": "enchantplus:midas_touch",
@@ -745,7 +763,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Transforms touched items or blocks into pure gold. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:midas_touch\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:midas_touch\":1}}] 1",
+    "desc_vi": "Biến vật phẩm hoặc khối chạm vào thành vàng ròng. [ULTIMATE]"
   },
   {
     "id": "enchantplus:tools/miningplus",
@@ -782,7 +801,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Mines blocks in a 3x3 area around the targeted block. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:tools/miningplus\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:tools/miningplus\":1}}] 1",
+    "desc_vi": "Đào khối theo vùng 3x3 xung quanh khối đang nhắm tới. [ULTIMATE]"
   },
   {
     "id": "enchantencore:neptune",
@@ -819,7 +839,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants Conduit Power, +5 spin attack strength, +1 knockback, -85% fall damage, and Poison II (3s) on melee hits. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:neptune\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:neptune\":1}}] 1",
+    "desc_vi": "Ban Sức Mạnh Ống Dẫn (Conduit Power), +5 lực lao xoáy, +1 đẩy lùi, -85% sát thương rơi và Độc II (3s) khi đánh cận chiến. [ULTIMATE]"
   },
   {
     "id": "enchantencore:nightmare",
@@ -846,7 +867,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Melee strikes inflict Levitation IV (0.5s), Blindness (5s), Darkness (5s), and Hunger XXXI (5s), at a 25 durability cost. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:nightmare\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:nightmare\":1}}] 1",
+    "desc_vi": "Đòn cận chiến gây Bay Bổng IV (0.5s), Mù Lòa (5s), Bóng Tối (5s) và Đói XXXI (5s), tốn 25 độ bền. [ULTIMATE]"
   },
   {
     "id": "enchantencore:nuclear_arrow",
@@ -910,7 +932,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows trigger a non-destructive 1-block explosion on impact (+10 extra durability cost). [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:nuclear_arrow\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:nuclear_arrow\":1}}] 1",
+    "desc_vi": "Mũi tên tạo vụ nổ nhỏ bán kính 1 khối không phá địa hình khi trúng (tốn thêm +10 độ bền). [ULTIMATE]"
   },
   {
     "id": "enchantencore:perfect_protection",
@@ -970,7 +993,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants +0.75 all-damage EPF, +1.5 projectile/fire/explosion EPF, -4% burn time, and +15% explosion knockback resistance. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:perfect_protection\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:perfect_protection\":1}}] 1",
+    "desc_vi": "Tăng giảm sát thương tổng (+0.75 EPF), kháng đạn/lửa/nổ (+1.5 EPF), -4% thời gian cháy và +15% kháng đẩy lùi nổ. [ULTIMATE]"
   },
   {
     "id": "enchantencore:poseidon",
@@ -1007,7 +1031,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Adds +2 trident damage, +1 return acceleration, and summons lightning on every thrown hit. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:poseidon\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:poseidon\":1}}] 1",
+    "desc_vi": "Tăng +2 sát thương Đinh Ba, +1 tốc độ quay về và giáng sét mỗi khi ném trúng mục tiêu. [ULTIMATE]"
   },
   {
     "id": "expedition_fishing:poseidons_wrath",
@@ -1034,7 +1059,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Grants +10% Sea Creature Chance, +15% Fishing Speed, +10% Double Catch, and triggers an aquatic shockwave when reeling in. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:poseidons_wrath\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:poseidons_wrath\":1}}] 1",
+    "desc_vi": "Tăng +10% Tỉ Lệ Thủy Quái, +15% Tốc Độ Câu, +10% Câu Đôi và tạo sóng xung kích nước khi giật cần. [ULTIMATE]"
   },
   {
     "id": "enchantplus:elytra/propulsion",
@@ -1061,7 +1087,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Boosts forward flight thrust while gliding; thrust scales across Lv I–III. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:elytra/propulsion\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:elytra/propulsion\":3}}] 1",
+    "desc_vi": "Tăng lực đẩy bay về phía trước khi lượn Elytra thêm +1 / +2 / +3 mỗi cấp qua Lv I–III."
   },
   {
     "id": "enchantencore:radiant_life",
@@ -1093,7 +1120,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Hits grant Absorption I (1s at Lv I, 2s at Lv II) or Absorption II (1.5s at Lv III). [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:radiant_life\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:radiant_life\":3}}] 1",
+    "desc_vi": "Đánh trúng ban Hấp Thụ I (1s ở Lv I, 2s ở Lv II) hoặc Hấp Thụ II (1.5s ở Lv III). [ULTIMATE]"
   },
   {
     "id": "enchantencore:railgun",
@@ -1157,7 +1185,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Fires hyper-velocity bolts that summon lightning and explode (4-block radius) on impact; +4s charge time and +100 durability cost. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:railgun\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:railgun\":1}}] 1",
+    "desc_vi": "Bắn tia siêu tốc giáng sét và phát nổ bán kính 4 khối khi trúng; +4s thời gian nạp và tốn +100 độ bền. [ULTIMATE]"
   },
   {
     "id": "enchantencore:reflection",
@@ -1184,7 +1213,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Adds +2 projectile protection EPF (+3 per level above I, up to +8 EPF at Lv III) and reflects 4 (+0.5 per level above I) thorns damage back at archers. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:reflection\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:reflection\":3}}] 1",
+    "desc_vi": "Tăng kháng đạn (+2 EPF, +3 mỗi cấp trên I, tối đa +8 EPF ở Lv III) và phản 4 (+0.5 mỗi cấp trên I) sát thương gai lại cung thủ. [ULTIMATE]"
   },
   {
     "id": "enchantencore:sniper",
@@ -1211,7 +1241,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Adds distance-scaled arrow damage across 5 range tiers (10–2000 blocks): +0.6 to +5.0 base damage, plus +0.1 to +0.5 per level above I. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sniper\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sniper\":3}}] 1",
+    "desc_vi": "Tăng sát thương mũi tên theo khoảng cách qua 5 mốc (10–2000 khối): +0.6 đến +5.0 sát thương cơ bản, cộng thêm +0.1 đến +0.5 mỗi cấp trên I. [ULTIMATE]"
   },
   {
     "id": "wither:soul_siphon",
@@ -1238,7 +1269,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Absorbs slain enemy souls to temporarily empower combat stats. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"wither:soul_siphon\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"wither:soul_siphon\":1}}] 1",
+    "desc_vi": "Hấp thụ linh hồn kẻ địch bị hạ để cường hóa tạm thời chỉ số chiến đấu. [ULTIMATE]"
   },
   {
     "id": "enchantplus:pickaxe/spawner_touch",
@@ -1275,7 +1307,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Allows harvesting and picking up Mob Spawners intact. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:pickaxe/spawner_touch\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:pickaxe/spawner_touch\":1}}] 1",
+    "desc_vi": "Cho phép đào và thu thập nguyên vẹn Lồng Sinh Quái (Mob Spawner). [ULTIMATE]"
   },
   {
     "id": "enchantencore:spectral_form",
@@ -1302,7 +1335,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Periodically grants Speed I (15s) at a 12-durability cost per cycle. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:spectral_form\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:spectral_form\":1}}] 1",
+    "desc_vi": "Định kỳ ban Tăng Tốc I (15s) với chi phí 12 độ bền mỗi chu kỳ. [ULTIMATE]"
   },
   {
     "id": "enchantplus:mace/teluric_wave",
@@ -1335,7 +1369,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Crouch-striking the ground unleashes seismic waves and inflicts Slowness (5s); wave power scales across Lv I–III. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:mace/teluric_wave\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:mace/teluric_wave\":1}}] 1",
+    "desc_vi": "Ngồi xuống đập đất giải phóng sóng địa chấn và gây Làm Chậm (5s); uy lực tăng theo Lv I–III. [ULTIMATE]"
   },
   {
     "id": "enchantencore:vitality",
@@ -1362,7 +1397,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Increases Max Health by +1 HP (+0.5 hearts) per level (up to +3 HP / +1.5 hearts per piece at Lv III). [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:vitality\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:vitality\":3}}] 1",
+    "desc_vi": "Tăng Máu Tối Đa thêm +1 HP (+0.5 tim) mỗi cấp (tối đa +3 HP / +1.5 tim mỗi món ở Lv III). [ULTIMATE]"
   },
   {
     "id": "stellarity:void_shot",
@@ -1389,7 +1425,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Fires Void-infused projectiles that bypass armor and deal true Void damage. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:void_shot\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:void_shot\":1}}] 1",
+    "desc_vi": "Bắn mũi tên thấm năng lượng Hư Không (Void) xuyên giáp và gây sát thương chuẩn. [ULTIMATE]"
   },
   {
     "id": "stellarity:void_strike",
@@ -1416,7 +1453,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Melee strikes inflict Void corrosion, dealing armor-piercing damage over time. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:void_strike\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:void_strike\":1}}] 1",
+    "desc_vi": "Đòn cận chiến gây ăn mòn Hư Không (Void), rút máu xuyên giáp theo thời gian. [ULTIMATE]"
   },
   {
     "id": "enchantplus:helmet/voidless",
@@ -1443,7 +1481,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Grants brief Levitation when falling into The Void to save your life. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:helmet/voidless\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:helmet/voidless\":1}}] 1",
+    "desc_vi": "Ban hiệu ứng Bay Bổng thoáng qua khi rơi xuống Hư Không (The Void) để cứu mạng. [ULTIMATE]"
   },
   {
     "id": "enchantplus:armor/lifeplus",
@@ -1517,7 +1556,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants +1.2 HP (+0.6 hearts) max health per level (up to +6 HP / +3 hearts per piece at Lv V). [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:armor/lifeplus\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:armor/lifeplus\":5}}] 1",
+    "desc_vi": "Tăng +1.2 HP (+0.6 tim) máu tối đa mỗi cấp (tối đa +6 HP / +3 tim mỗi món ở Lv V). [ULTIMATE]"
   },
   {
     "id": "enchantencore:warden",
@@ -1544,7 +1584,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Grants +10% attack damage and +0.05 sweeping damage ratio, but inflicts periodic Blindness (4s) and -2% movement speed. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:warden\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:warden\":1}}] 1",
+    "desc_vi": "Tăng +10% sát thương đánh và +0.05 tỉ lệ quét kiếm, nhưng định kỳ gây Mù Lòa (4s) và -2% tốc độ chạy. [ULTIMATE]"
   },
   {
     "id": "enchantencore:warped_arrow",
@@ -1608,7 +1649,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows warp space on impact, teleporting the shooter or distorting the target's position. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:warped_arrow\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:warped_arrow\":1}}] 1",
+    "desc_vi": "Mũi tên bẻ cong không gian khi trúng, dịch chuyển người bắn hoặc làm lệch vị trí mục tiêu. [ULTIMATE]"
   },
   {
     "id": "enchantencore:warped_trident",
@@ -1645,7 +1687,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Teleports the thrower directly to the trident's block impact location. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:warped_trident\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:warped_trident\":1}}] 1",
+    "desc_vi": "Dịch chuyển người ném tới thẳng vị trí Đinh Ba cắm vào khối. [ULTIMATE]"
   },
   {
     "id": "enchantencore:wind_spirit",
@@ -1672,7 +1715,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Negates 100% of fall damage (-1.0 fall damage multiplier) while worn. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:wind_spirit\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:wind_spirit\":1}}] 1",
+    "desc_vi": "Triệt tiêu 100% sát thương rơi (-1.0 hệ số sát thương rơi) khi mặc. [ULTIMATE]"
   },
   {
     "id": "wither:witherbound",
@@ -1699,7 +1743,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Binds your soul to Wither energy, granting immunity to Wither decay damage. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"wither:witherbound\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"wither:witherbound\":1}}] 1",
+    "desc_vi": "Gắn kết linh hồn với năng lượng Wither, miễn nhiễm hoàn toàn sát thương héo mòn Wither. [ULTIMATE]"
   },
   {
     "id": "expedition_fishing:abyssal_blessing",
@@ -1724,7 +1769,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases Artifact drop chance from Treasure Chests by +5% and grants +25% Fishing XP from Legendary bosses.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:abyssal_blessing\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:abyssal_blessing\":1}}] 1",
+    "desc_vi": "Tăng +5% tỉ lệ rơi Cổ Vật (Artifact) từ Rương Kho Báu và nhận thêm +25% XP Câu Cá từ Boss Legendary."
   },
   {
     "id": "enchantplus:boots/agility",
@@ -1749,7 +1795,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases movement speed by +20% per level (up to +100% speed at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:boots/agility\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:boots/agility\":5}}] 1",
+    "desc_vi": "Tăng tốc độ di chuyển thêm +20% mỗi cấp (tối đa +100% tốc độ ở Lv V)."
   },
   {
     "id": "stellarity:ambush",
@@ -1774,7 +1821,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Multiplies damage dealt when attacking unaware targets from behind; multiplier scales across Lv I–III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:ambush\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:ambush\":3}}] 1",
+    "desc_vi": "Nhân sát thương đánh lén từ phía sau mục tiêu chưa phát hiện lên 1.5x / 2.0x / 2.5x qua Lv I–III (+0.5x mỗi cấp trên I)."
   },
   {
     "id": "expedition:amethysts_blessing",
@@ -1872,7 +1920,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Chestplate absorbs Poison damage instead of the player's health.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:antidote\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:antidote\":1}}] 1",
+    "desc_vi": "Áo giáp hấp thụ sát thương Độc thay cho máu của người chơi."
   },
   {
     "id": "expedition_fishing:boss_lure",
@@ -1910,7 +1959,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases encounter weight of EPIC and LEGENDARY Sea Creature bosses by +15% / +30%.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:boss_lure\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:boss_lure\":2}}] 1",
+    "desc_vi": "Tăng tỉ lệ gặp Boss Thủy Quái bậc EPIC và LEGENDARY thêm +15% / +30%."
   },
   {
     "id": "mt:weapons/assassin_blade",
@@ -1935,7 +1985,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "First strike from stealth deals massive bonus critical damage.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/assassin_blade\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/assassin_blade\":1}}] 1",
+    "desc_vi": "Đòn đánh đầu tiên khi ẩn mình gây lượng sát thương chí mạng cộng thêm cực lớn."
   },
   {
     "id": "enchantplus:helmet/auto_feed",
@@ -1960,7 +2011,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Automatically restores hunger every 3 minutes.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:helmet/auto_feed\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:helmet/auto_feed\":1}}] 1",
+    "desc_vi": "Tự động hồi phục độ đói sau mỗi 3 phút."
   },
   {
     "id": "mt:weapons/barbaric_axe",
@@ -1985,7 +2037,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Deals escalating damage with consecutive axe swings.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/barbaric_axe\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/barbaric_axe\":1}}] 1",
+    "desc_vi": "Gây sát thương tăng dần theo từng nhát bổ Rìu liên tiếp."
   },
   {
     "id": "mt:armor/basalt_boots",
@@ -2010,7 +2063,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Greatly reduces incoming knockback, keeping you firmly planted.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/basalt_boots\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/basalt_boots\":1}}] 1",
+    "desc_vi": "Giảm mạnh lực đẩy lùi nhận vào, giúp bạn đứng vững trong giao tranh."
   },
   {
     "id": "expedition_fishing:blood_in_the_water",
@@ -2035,7 +2089,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Slaying a Sea Creature grants +6% / +12% Fishing Speed and +4% / +8% Sea Creature Chance for 15 seconds.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:blood_in_the_water\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:blood_in_the_water\":2}}] 1",
+    "desc_vi": "Hạ gục Thủy Quái giúp tăng +6% / +12% Tốc Độ Câu và +4% / +8% Tỉ Lệ Thủy Quái trong 15 giây."
   },
   {
     "id": "mt:armor/boomproof_cap",
@@ -2060,7 +2115,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Significantly reduces damage taken from explosions.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/boomproof_cap\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/boomproof_cap\":1}}] 1",
+    "desc_vi": "Giảm đáng kể sát thương nhận từ các vụ nổ."
   },
   {
     "id": "bound:bound",
@@ -2124,7 +2180,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Allows mid-air double jumping while wearing Boots; extra jumps scale across Lv I–III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"bound:bound\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"bound:bound\":3}}] 1",
+    "desc_vi": "Cho phép nhảy kép trên không thêm +1 / +2 / +3 lần khi mang Ủng qua Lv I–III."
   },
   {
     "id": "expedition_fishing:chronos_line",
@@ -2149,7 +2206,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants a 35% / 70% chance to bypass day/night time restrictions on nocturnal or diurnal Sea Creatures.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:chronos_line\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:chronos_line\":2}}] 1",
+    "desc_vi": "Có 35% / 70% cơ hội bỏ qua giới hạn ngày/đêm của Thủy Quái ban ngày hoặc ban đêm."
   },
   {
     "id": "enchantencore:crab_claw",
@@ -2191,7 +2249,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases both block and entity interaction reach by +1 block per level (up to +3 blocks at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:crab_claw\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:crab_claw\":3}}] 1",
+    "desc_vi": "Tăng tầm với đặt/phá khối và tương tác thêm +1 khối mỗi cấp (tối đa +3 khối ở Lv III)."
   },
   {
     "id": "enchantencore:creeper_alloy",
@@ -2239,7 +2298,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Triggers a non-destructive blast (0.5 radius, 0.5x knockback) against attackers when the wearer is hit.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:creeper_alloy\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:creeper_alloy\":3}}] 1",
+    "desc_vi": "Tạo sóng nổ nhẹ (bán kính 0.5, đẩy lùi 0.5x) không phá khối để đẩy kẻ tấn công khi bạn bị đánh."
   },
   {
     "id": "enchantencore:crispbread",
@@ -2283,7 +2343,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants Saturation I for 2s while moving with the shield equipped.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:crispbread\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:crispbread\":3}}] 1",
+    "desc_vi": "Ban hiệu ứng No Nê (Saturation I) trong 2s khi di chuyển với Khiên trên tay."
   },
   {
     "id": "enchantplus:sword/critical",
@@ -2319,7 +2380,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases chance to bypass armor and deal true critical damage across Lv I–III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:sword/critical\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:sword/critical\":4}}] 1",
+    "desc_vi": "Có 4% / 8% / 12% / 16% cơ hội (+4% mỗi cấp) xuyên qua 25% giáp mục tiêu khi đánh cận chiến."
   },
   {
     "id": "mt:armor/dark_forest_chestplate",
@@ -2344,7 +2406,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Enhances combat proficiency and damage output with Axes.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/dark_forest_chestplate\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/dark_forest_chestplate\":1}}] 1",
+    "desc_vi": "Cường hóa kỹ năng chiến đấu và sát thương khi dùng Rìu."
   },
   {
     "id": "mt:armor/deep_dark_leggings",
@@ -2369,7 +2432,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Muffles footsteps and improves stealth around Wardens.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/deep_dark_leggings\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/deep_dark_leggings\":1}}] 1",
+    "desc_vi": "Giảm tiếng bước chân và tăng khả năng ẩn nấp quanh Warden."
   },
   {
     "id": "mt:armor/desert_chestplate",
@@ -2394,7 +2458,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Boosts defensive resilience dramatically when health drops low.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/desert_chestplate\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/desert_chestplate\":1}}] 1",
+    "desc_vi": "Tăng mạnh khả năng chống chịu phòng thủ khi máu xuống thấp."
   },
   {
     "id": "expedition_fishing:dimensional_drift",
@@ -2419,7 +2484,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "When fishing in the Nether or The End, grants a 10% chance to pull an extra catch from adjacent dimensional pools.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:dimensional_drift\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:dimensional_drift\":1}}] 1",
+    "desc_vi": "Khi câu ở Nether hoặc The End, có 10% cơ hội kéo thêm 1 phần thưởng từ vùng không gian lân cận."
   },
   {
     "id": "expedition:divans_efficiency",
@@ -2475,7 +2541,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases falling speed and reflects sharp dripstone damage.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/dripstone_helmet\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/dripstone_helmet\":1}}] 1",
+    "desc_vi": "Tăng tốc độ rơi và phản sát thương nhũ đá sắc nhọn."
   },
   {
     "id": "mt:weapons/drylands_piercer",
@@ -2500,7 +2567,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Fires armor-piercing bolts with heavy knockback.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/drylands_piercer\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/drylands_piercer\":1}}] 1",
+    "desc_vi": "Bắn đạn xuyên giáp kèm lực đẩy lùi cực mạnh."
   },
   {
     "id": "enchantplus:bow/echo_shot",
@@ -2605,7 +2673,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Creates a sonic boom explosion on arrow impact; radius/damage scales across Lv I–II.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:bow/echo_shot\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:bow/echo_shot\":2}}] 1",
+    "desc_vi": "Tạo vụ nổ sóng âm (Sonic Boom) khi mũi tên trúng đích với bán kính 0.5 / 1.0 khối (+0.5 mỗi cấp qua Lv I–II)."
   },
   {
     "id": "enchantencore:emberweave",
@@ -2669,7 +2738,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Passively repairs durability over time while in the Nether dimension.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:emberweave\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:emberweave\":3}}] 1",
+    "desc_vi": "Tự động sửa +1 độ bền theo thời gian tại Nether (~1 mỗi 6s / 4s / 3s qua Lv I–III)."
   },
   {
     "id": "mt:armor/experient_trousers",
@@ -2694,7 +2764,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Periodically generates XP orbs while walking.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/experient_trousers\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/experient_trousers\":1}}] 1",
+    "desc_vi": "Định kỳ tạo ra ngọc kinh nghiệm (XP) khi di chuyển."
   },
   {
     "id": "enchantencore:flare",
@@ -2807,7 +2878,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows emit bright flare light and ignite targets on impact.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:flare\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:flare\":5}}] 1",
+    "desc_vi": "Mũi tên phát sáng rực và thiêu đốt mục tiêu trong 2s–10s (+2s mỗi cấp qua Lv I–V)."
   },
   {
     "id": "mt:armor/flower_helmet",
@@ -2832,7 +2904,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Radiates natural vitality, restoring health and hunger.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/flower_helmet\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/flower_helmet\":1}}] 1",
+    "desc_vi": "Lan tỏa sinh khí tự nhiên, hồi phục dần máu và độ đói."
   },
   {
     "id": "expedition_fishing:frenzy_reel",
@@ -2857,7 +2930,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Each consecutive catch builds a Frenzy stack (+3% Fishing Speed & +1.5% SCC per stack, up to 5 stacks).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:frenzy_reel\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:frenzy_reel\":1}}] 1",
+    "desc_vi": "Mỗi lần câu thành công tích 1 cộng dồn Frenzy (+3% Tốc Độ Câu và +1.5% Tỉ Lệ Thủy Quái mỗi tầng, tối đa 5 tầng)."
   },
   {
     "id": "nova_structures:ghasted",
@@ -2905,7 +2979,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Transforms fired arrows into explosive Ghast fireballs; explosion power scales from Lv I to Lv III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:ghasted\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:ghasted\":3}}] 1",
+    "desc_vi": "Biến mũi tên thành cầu lửa Ghast phát nổ (tỉ lệ 33% / 66% / 100% và uy lực 1 / 2 / 3 qua Lv I–III)."
   },
   {
     "id": "enchantencore:haste",
@@ -2930,7 +3005,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants Haste I / II / III (matching enchantment level) while held in the main hand.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:haste\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:haste\":3}}] 1",
+    "desc_vi": "Ban Đào Nhanh I / II / III (+20% / +40% / +60% tốc độ đào) khi cầm trên tay chính."
   },
   {
     "id": "mt:weapons/hurricane_sword",
@@ -2955,7 +3031,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Slashes unleash swirling gusts that launch enemies skyward.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/hurricane_sword\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/hurricane_sword\":1}}] 1",
+    "desc_vi": "Nhát chém tạo luồng gió xoáy hất tung kẻ địch lên trời."
   },
   {
     "id": "mt:armor/ice_shoes",
@@ -2980,7 +3057,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Emits a freezing aura that slows nearby enemies.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/ice_shoes\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/ice_shoes\":1}}] 1",
+    "desc_vi": "Tỏa ra luồng khí băng giá làm chậm kẻ địch xung quanh."
   },
   {
     "id": "mt:weapons/ice_sword",
@@ -3005,7 +3083,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Freezes struck targets, reducing their movement and attack speed.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/ice_sword\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/ice_sword\":1}}] 1",
+    "desc_vi": "Đóng băng mục tiêu khi chém trúng, giảm tốc độ chạy và tốc độ đánh của chúng."
   },
   {
     "id": "enchantsplus:ice_aspect",
@@ -3041,7 +3120,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Slows and freezes targets on hit; freeze duration and slowness scale across Lv I–II.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:ice_aspect\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:ice_aspect\":2}}] 1",
+    "desc_vi": "Làm chậm và đóng băng mục tiêu khi đánh trúng trong 3s / 6s qua Lv I–II (+3s mỗi cấp)."
   },
   {
     "id": "mt:armor/indestructia",
@@ -3066,7 +3146,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants complete immunity to Elytra wall-collision kinetic damage.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/indestructia\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/indestructia\":1}}] 1",
+    "desc_vi": "Miễn nhiễm hoàn toàn sát thương va chạm tường khi bay bằng Cánh Cứng (Elytra)."
   },
   {
     "id": "enchantencore:invisibility_cloak",
@@ -3130,7 +3211,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants Invisibility while sneaking or wearing the enchanted boots.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:invisibility_cloak\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:invisibility_cloak\":1}}] 1",
+    "desc_vi": "Ban hiệu ứng Tàng Hình (Invisibility) khi ngồi xuống hoặc mang đôi Ủng có phù phép này."
   },
   {
     "id": "enchantencore:leech",
@@ -3164,7 +3246,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Melee and ranged hits grant Regeneration I–II for up to 3s.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:leech\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:leech\":1}}] 1",
+    "desc_vi": "Đòn cận chiến và bắn xa ban hiệu ứng Hồi Phục I–II trong tối đa 3s."
   },
   {
     "id": "mt:armor/lush_leggings",
@@ -3189,7 +3272,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Reflects lethal thorny damage back at melee attackers.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/lush_leggings\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/lush_leggings\":1}}] 1",
+    "desc_vi": "Phản lại sát thương gai sắc nhọn về phía kẻ đánh cận chiến."
   },
   {
     "id": "enchantencore:magma_walker",
@@ -3241,7 +3325,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Freezes lava beneath the wearer's feet into temporary magma blocks and grants immunity to magma block damage.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:magma_walker\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:magma_walker\":2}}] 1",
+    "desc_vi": "Đóng băng dung nham trong bán kính 3 / 4 khối (2 + cấp) thành khối Magma tạm thời và miễn nhiễm sát thương Magma."
   },
   {
     "id": "expedition_fishing:mirror_cast",
@@ -3275,7 +3360,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants a 12% chance to duplicate non-boss Treasure Chest or Artifact rewards upon reeling in.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:mirror_cast\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:mirror_cast\":1}}] 1",
+    "desc_vi": "Có 12% cơ hội nhân đôi phần thưởng Rương Kho Báu hoặc Cổ Vật (không áp dụng cho Boss) khi kéo cần."
   },
   {
     "id": "enchantencore:moonweave",
@@ -3339,7 +3425,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Passively repairs item durability over time under open night sky.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:moonweave\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:moonweave\":3}}] 1",
+    "desc_vi": "Tự động sửa +1 độ bền theo thời gian dưới trời đêm (~1 mỗi 6s / 4s / 3s qua Lv I–III)."
   },
   {
     "id": "mt:armor/mushroom_boots",
@@ -3364,7 +3451,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Reduces fall damage and adds a bouncy landing.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/mushroom_boots\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/mushroom_boots\":1}}] 1",
+    "desc_vi": "Giảm sát thương rơi và tạo độ nảy khi tiếp đất."
   },
   {
     "id": "mt:armor/nether_leggings",
@@ -3389,7 +3477,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Provides comprehensive fire and lava resistance in the Nether.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/nether_leggings\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/nether_leggings\":1}}] 1",
+    "desc_vi": "Cung cấp khả năng kháng lửa và dung nham toàn diện tại Nether."
   },
   {
     "id": "mt:armor/ocean_chestplate",
@@ -3414,7 +3503,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants underwater breathing and faster swimming speed.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/ocean_chestplate\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/ocean_chestplate\":1}}] 1",
+    "desc_vi": "Ban khả năng thở dưới nước và tăng tốc độ bơi."
   },
   {
     "id": "mt:weapons/oceanic_spear",
@@ -3440,7 +3530,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Deals overwhelming bonus damage while fighting in water.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/oceanic_spear\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/oceanic_spear\":1}}] 1",
+    "desc_vi": "Gây lượng sát thương cộng thêm áp đảo khi chiến đấu dưới nước."
   },
   {
     "id": "expedition_quests:pathfinder",
@@ -3465,7 +3556,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "While an Exploration Quest is active, grants +8% / +15% Movement Speed and expands target arrival detection radius by +16 / +32 blocks.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_quests:pathfinder\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_quests:pathfinder\":2}}] 1",
+    "desc_vi": "Khi đang làm Nhiệm Vụ Thám Hiểm, tăng +8% / +15% Tốc Độ Chạy và mở rộng bán kính nhận diện điểm đến thêm +16 / +32 khối."
   },
   {
     "id": "nova_structures:photosynthesis",
@@ -3529,7 +3621,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Gradually repairs item durability when exposed to direct daylight.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:photosynthesis\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:photosynthesis\":1}}] 1",
+    "desc_vi": "Tự động sửa chữa dần độ bền vật phẩm khi tiếp xúc trực tiếp với ánh sáng ban ngày."
   },
   {
     "id": "stellarity:plated",
@@ -3554,7 +3647,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants +2 Armor (+1 per level above I, up to +5 at Lv IV), +1 Toughness at Lv III–IV, and +4% (+3%/lvl) gravity.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:plated\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:plated\":4}}] 1",
+    "desc_vi": "Tăng +2 Giáp (+1 mỗi cấp trên I, tối đa +5 ở Lv IV), +1 Độ Cứng (Toughness) ở Lv III–IV và +4% (+3%/Lv) trọng lực."
   },
   {
     "id": "enchantplus:sword/reach",
@@ -3590,7 +3684,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Extends melee entity attack range by +1 block (+0.5 per level above I, up to +2.0 blocks at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:sword/reach\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:sword/reach\":3}}] 1",
+    "desc_vi": "Mở rộng tầm đánh cận chiến thêm +1 khối (+0.5 mỗi cấp trên I, tối đa +2.0 khối ở Lv III)."
   },
   {
     "id": "enchantencore:refuel",
@@ -3620,7 +3715,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Automatically consumes firework fuel from inventory to sustain Elytra flight.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:refuel\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:refuel\":1}}] 1",
+    "desc_vi": "Tự động dùng Pháo Hoa trong túi đồ để duy trì bay bằng Cánh Cứng (Elytra)."
   },
   {
     "id": "mt:weapons/rift_axe",
@@ -3645,7 +3741,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Tears enemy souls, dealing armor-ignoring true damage.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/rift_axe\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/rift_axe\":1}}] 1",
+    "desc_vi": "Xé toạc linh hồn kẻ địch, gây sát thương chuẩn xuyên qua mọi lớp giáp."
   },
   {
     "id": "mt:weapons/rumble_axe",
@@ -3670,7 +3767,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Creates ground tremors on hit that stun nearby enemies.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/rumble_axe\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/rumble_axe\":1}}] 1",
+    "desc_vi": "Tạo chấn động mặt đất khi bổ trúng, làm choáng kẻ địch xung quanh."
   },
   {
     "id": "mt:weapons/sharpened_sword",
@@ -3695,7 +3793,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Honed blade edge granting high flat bonus melee damage.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/sharpened_sword\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/sharpened_sword\":1}}] 1",
+    "desc_vi": "Lưỡi kiếm được mài sắc bén, cộng thêm lượng lớn sát thương cận chiến cố định."
   },
   {
     "id": "mt:weapons/soul_scythe",
@@ -3721,7 +3820,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Drains health from struck targets to heal the wielder.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/soul_scythe\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/soul_scythe\":1}}] 1",
+    "desc_vi": "Hút máu từ mục tiêu bị đánh trúng để hồi phục cho người cầm."
   },
   {
     "id": "mt:armor/soul_valley_helmet",
@@ -3746,7 +3846,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases movement speed across Soul Sand and Soul Soil.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/soul_valley_helmet\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/soul_valley_helmet\":1}}] 1",
+    "desc_vi": "Tăng tốc độ di chuyển trên Cát Linh Hồn và Đất Linh Hồn."
   },
   {
     "id": "mt:weapons/stray_bow",
@@ -3771,7 +3872,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Fires frostbitten arrows that inflict heavy Slowness.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/stray_bow\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/stray_bow\":1}}] 1",
+    "desc_vi": "Bắn ra mũi tên băng giá gây Làm Chậm cực nặng."
   },
   {
     "id": "enchantplus:mace/striker",
@@ -3796,7 +3898,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Summons lightning on Mace strikes during storms and grants lightning immunity.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:mace/striker\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:mace/striker\":2}}] 1",
+    "desc_vi": "Triệu hồi 1 / 2 tia sét khi đập Chùy (Mace) lúc trời giông bão qua Lv I–II và miễn nhiễm sát thương sét."
   },
   {
     "id": "mt:armor/swamp_chestplate",
@@ -3821,7 +3924,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants poison resistance and clears negative status effects.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/swamp_chestplate\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/swamp_chestplate\":1}}] 1",
+    "desc_vi": "Kháng độc và tự động xóa bỏ các hiệu ứng bất lợi."
   },
   {
     "id": "enchantsplus:swift_strike",
@@ -3846,7 +3950,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases melee attack speed by +12.5% per level (up to +62.5% at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:swift_strike\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:swift_strike\":5}}] 1",
+    "desc_vi": "Tăng tốc độ đánh cận chiến thêm +12.5% mỗi cấp (tối đa +62.5% ở Lv V)."
   },
   {
     "id": "mt:armor/taiga_pants",
@@ -3871,7 +3976,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Reduces hunger depletion while sprinting in cold biomes.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/taiga_pants\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/taiga_pants\":1}}] 1",
+    "desc_vi": "Giảm tiêu hao độ đói khi chạy nước rút tại các quần xã lạnh giá."
   },
   {
     "id": "enchantencore:tideweave",
@@ -3935,7 +4041,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Passively repairs item durability over time while submerged in water.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:tideweave\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:tideweave\":3}}] 1",
+    "desc_vi": "Tự động sửa +1 độ bền theo thời gian khi ngâm nước (~1 mỗi 6s / 4s / 3s qua Lv I–III)."
   },
   {
     "id": "nova_structures:traveler",
@@ -3967,7 +4074,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases step height by +0.5 (+0.1 per level above I) and movement speed by +0.01 (+0.005 per level above I).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:traveler\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:traveler\":3}}] 1",
+    "desc_vi": "Tăng chiều cao bước chân thêm +0.5 (+0.1 mỗi cấp trên I) và tốc độ chạy thêm +0.01 (+0.005 mỗi cấp trên I)."
   },
   {
     "id": "nova_structures:multishot",
@@ -4007,7 +4115,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Fires 3 arrows simultaneously from a Bow while consuming only 1 arrow.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:multishot\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:multishot\":1}}] 1",
+    "desc_vi": "Bắn 3 mũi tên cùng lúc từ Cung mà chỉ tiêu hao 1 mũi tên."
   },
   {
     "id": "enchantencore:trial_runner",
@@ -4032,7 +4141,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants Trial Omen I (15s refreshed) while worn.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:trial_runner\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:trial_runner\":1}}] 1",
+    "desc_vi": "Ban hiệu ứng Điềm Thử Thách (Trial Omen I, làm mới 15s) khi mặc."
   },
   {
     "id": "expedition_fishing:void_anchor",
@@ -4057,7 +4167,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases End/Void Rare Creature Chance by +6% / +12% in Stellarity & Nullscape biomes and halves Levitation duration.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:void_anchor\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:void_anchor\":2}}] 1",
+    "desc_vi": "Tăng +6% / +12% tỉ lệ gặp Thủy Quái Hiếm vùng End/Void tại quần xã Stellarity & Nullscape và giảm nửa thời gian bị Bay Bổng."
   },
   {
     "id": "enchantencore:voidweave",
@@ -4121,7 +4232,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Passively repairs item durability over time while in The End dimension.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:voidweave\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:voidweave\":3}}] 1",
+    "desc_vi": "Tự động sửa +1 độ bền theo thời gian tại The End (~1 mỗi 6s / 4s / 3s qua Lv I–III)."
   },
   {
     "id": "mt:weapons/warden_killer",
@@ -4146,7 +4258,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Ancient relic forged specifically to counter and slay the Warden.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/warden_killer\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/warden_killer\":1}}] 1",
+    "desc_vi": "Cổ vật được rèn chuyên biệt để khắc chế và tiêu diệt Warden."
   },
   {
     "id": "mt:weapons/warped_bow",
@@ -4171,7 +4284,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Teleports the shooter or target upon arrow impact.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/warped_bow\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/warped_bow\":1}}] 1",
+    "desc_vi": "Dịch chuyển người bắn hoặc mục tiêu khi mũi tên chạm đích."
   },
   {
     "id": "mt:armor/warped_helmet",
@@ -4196,7 +4310,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Slows down nearby enemies approaching the wearer.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/warped_helmet\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/warped_helmet\":1}}] 1",
+    "desc_vi": "Làm chậm các kẻ địch xung quanh đang tiến lại gần người mặc."
   },
   {
     "id": "mt:armor/wind_chestplate",
@@ -4221,7 +4336,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Stores wind energy while falling and releases an upward burst on landing.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/wind_chestplate\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:armor/wind_chestplate\":1}}] 1",
+    "desc_vi": "Tích tụ năng lượng gió khi rơi và giải phóng luồng đẩy lên khi tiếp đất."
   },
   {
     "id": "enchantplus:mace/wind_propulsion",
@@ -4246,7 +4362,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Creates a wind blast on ground impact, launching you upward; blast strength scales across Lv I–III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:mace/wind_propulsion\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:mace/wind_propulsion\":3}}] 1",
+    "desc_vi": "Tạo nổ gió bán kính 3.5 khối khi đập đất, hất bạn lên cao (lực 1.2x / 1.75x / 2.2x qua Lv I–III)."
   },
   {
     "id": "nova_structures:wither_coated",
@@ -4278,7 +4395,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Inflicts Wither I / II / III (12s / 6s / 3s across Lv I–III) on hit at the cost of +1 extra durability.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:wither_coated\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:wither_coated\":3}}] 1",
+    "desc_vi": "Gây hiệu ứng Héo Mòn (Wither I / II / III trong 12s / 6s / 3s qua Lv I–III) khi đánh trúng, tốn thêm +1 độ bền."
   },
   {
     "id": "mt:weapons/wither_sword",
@@ -4303,7 +4421,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Inflicts continuous Wither decay damage on hit.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/wither_sword\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/wither_sword\":1}}] 1",
+    "desc_vi": "Gây sát thương héo mòn Wither liên tục khi đánh trúng."
   },
   {
     "id": "enchantplus:bow/accuracy_shot",
@@ -4328,7 +4447,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Arrows fly in a completely straight line without gravity drop.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:bow/accuracy_shot\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:bow/accuracy_shot\":1}}] 1",
+    "desc_vi": "Mũi tên bay thẳng tắp hoàn toàn mà không bị rơi theo trọng lực."
   },
   {
     "id": "nova_structures:aerials_bane",
@@ -4407,7 +4527,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Deals +2 bonus damage per level (up to +10 at Lv V) against airborne mobs (Ghasts, Phantoms, Blazes, Vexes).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:aerials_bane\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:aerials_bane\":5}}] 1",
+    "desc_vi": "Gây thêm +2 sát thương mỗi cấp (tối đa +10 ở Lv V) lên quái bay (Ghast, Phantom, Blaze, Vex)."
   },
   {
     "id": "enchantencore:armor_piercing",
@@ -4479,7 +4600,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Crossbow bolts deal +1 bonus magic damage per level (up to +3 at Lv III), bypassing armor.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:armor_piercing\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:armor_piercing\":3}}] 1",
+    "desc_vi": "Đạn nỏ gây thêm +1 sát thương phép mỗi cấp (tối đa +3 ở Lv III), xuyên qua giáp."
   },
   {
     "id": "enchantplus:elytra/armored",
@@ -4504,7 +4626,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Reduces damage taken while wearing Elytra (grants +6 EPF protection).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:elytra/armored\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:elytra/armored\":4}}] 1",
+    "desc_vi": "Giảm sát thương nhận vào khi mang Cánh Cứng Elytra (tăng +6 EPF bảo vệ)."
   },
   {
     "id": "enchantencore:bear_spirit",
@@ -4544,7 +4667,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Doubles wolf size (+100% scale), grants +10 Armor and +3 Attack Damage (-1 Attack Speed), suffocation immunity, and a 10% chance on attack for brief Weakness/Slowness.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bear_spirit\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bear_spirit\":1}}] 1",
+    "desc_vi": "Nhân đôi kích thước Sói (+100%), tăng +10 Giáp và +3 Sát thương (-1 Tốc độ đánh), miễn nhiễm ngạt và có 10% tỉ lệ gây Yếu Ớt/Làm Chậm nhẹ khi cắn."
   },
   {
     "id": "expedition_fishing:biome_attunement",
@@ -4569,7 +4693,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases spawn weight of biome-exclusive creatures (Terralith, Incendium, Stellarity) by +5% / +10%.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:biome_attunement\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:biome_attunement\":2}}] 1",
+    "desc_vi": "Tăng +5% / +10% tỉ lệ xuất hiện sinh vật độc quyền theo quần xã (Terralith, Incendium, Stellarity)."
   },
   {
     "id": "expedition_fishing:blazing_line",
@@ -4603,7 +4728,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Automatically smelts common raw fish catches and grants +5% Sea Creature Chance in hot/volcanic biomes.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:blazing_line\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:blazing_line\":1}}] 1",
+    "desc_vi": "Tự động nướng chín cá thường vừa câu được và tăng +5% Tỉ Lệ Thủy Quái tại vùng nóng/núi lửa."
   },
   {
     "id": "nova_structures:piercing",
@@ -4643,7 +4769,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Allows Bow arrows to pierce through +1 additional target per level (up to 4 targets at Lv IV).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:piercing\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:piercing\":4}}] 1",
+    "desc_vi": "Cho phép mũi tên Cung xuyên qua thêm +1 mục tiêu mỗi cấp (tối đa 4 mục tiêu ở Lv IV)."
   },
   {
     "id": "kattersstructures:blunt",
@@ -4668,7 +4795,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases damage dealt against armored targets.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:blunt\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:blunt\":1}}] 1",
+    "desc_vi": "Tăng sát thương gây ra lên những mục tiêu đang mặc giáp."
   },
   {
     "id": "enchantencore:boar_spirit",
@@ -4708,7 +4836,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases wolf scale by +25% and grants +5 Armor (-1.5 Attack Speed); 15% chance when hit to grant Strength and Speed for up to 5s.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:boar_spirit\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:boar_spirit\":1}}] 1",
+    "desc_vi": "Tăng kích thước Sói +25% và +5 Giáp (-1.5 Tốc độ đánh); có 15% tỉ lệ khi bị đánh sẽ nhận Sức Mạnh và Tăng Tốc trong tối đa 5s."
   },
   {
     "id": "enchantencore:boltbringer",
@@ -4740,7 +4869,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Mace smash attacks from at least 8 blocks high summon a lightning bolt on the target.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:boltbringer\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:boltbringer\":1}}] 1",
+    "desc_vi": "Đòn đập Chùy (Mace) từ độ cao tối thiểu 8 khối sẽ giáng sét xuống mục tiêu."
   },
   {
     "id": "enchantencore:bulletproof",
@@ -4788,7 +4918,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Provides passive resistance and deflection against incoming projectiles while moving.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bulletproof\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bulletproof\":1}}] 1",
+    "desc_vi": "Tạo kháng đạn thụ động và làm chệch hướng đạn bay tới khi đang di chuyển."
   },
   {
     "id": "enchantencore:bunny_hop",
@@ -4824,7 +4955,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases jump strength by +0.15 (+0.10 per level above I, up to +0.35) and safe fall distance by +0.2 blocks (+0.15 per level above I, up to +0.5).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bunny_hop\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bunny_hop\":3}}] 1",
+    "desc_vi": "Tăng lực nhảy +0.15 (+0.10 mỗi cấp trên I, tối đa +0.35) và khoảng cách rơi an toàn thêm +0.2 khối (+0.15 mỗi cấp trên I, tối đa +0.5)."
   },
   {
     "id": "minecraft:channeling",
@@ -4887,7 +5019,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Summons a lightning bolt on the target when a thrown trident hits during a thunderstorm.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:channeling\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:channeling\":1}}] 1",
+    "desc_vi": "Giáng tia sét xuống mục tiêu khi ném Đinh Ba trúng lúc trời đang có giông bão."
   },
   {
     "id": "expedition_fishing:lucky_clover",
@@ -4912,7 +5045,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants a +2% / +4% / +6% chance to double material rewards from fished Treasure Chests.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:lucky_clover\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:lucky_clover\":3}}] 1",
+    "desc_vi": "Tăng +2% / +4% / +6% cơ hội nhân đôi nguyên liệu nhận từ Rương Kho Báu câu được."
   },
   {
     "id": "expedition_quests:contract_master",
@@ -4937,7 +5071,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "When drafting a Daily Quest in /quest, offers +1 extra quest choice (5 instead of 4) and grants +1 free Daily Quest Reroll per day.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_quests:contract_master\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_quests:contract_master\":1}}] 1",
+    "desc_vi": "Khi chọn Nhiệm Vụ Ngày trong /quest, mở khóa +1 lựa chọn thêm (5 thay vì 4) và tặng +1 lượt Đổi Nhiệm Vụ miễn phí mỗi ngày."
   },
   {
     "id": "expedition_fishing:culling_line",
@@ -4962,7 +5097,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases Fishing XP gained from Common and Uncommon catches by +15% / +30%.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:culling_line\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:culling_line\":2}}] 1",
+    "desc_vi": "Tăng +15% / +30% XP Câu Cá nhận được từ cá Common và Uncommon."
   },
   {
     "id": "enchantencore:dark_infused",
@@ -5035,7 +5171,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows inflict Blindness for 2s / 3s / 5s across levels I–III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:dark_infused\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:dark_infused\":3}}] 1",
+    "desc_vi": "Mũi tên gây Mù Lòa trong 2s / 3s / 5s qua các cấp I–III."
   },
   {
     "id": "enchantencore:darkness_alloy",
@@ -5083,7 +5220,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Inflicts Darkness for 5s on attackers who strike the wearer.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:darkness_alloy\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:darkness_alloy\":3}}] 1",
+    "desc_vi": "Gây hiệu ứng Bóng Tối trong 5s lên kẻ nào tấn công người mặc."
   },
   {
     "id": "enchantplus:sword/death_touch",
@@ -5115,7 +5253,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Inflicts Darkness on hit targets; duration scales across Lv I–III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:sword/death_touch\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:sword/death_touch\":1}}] 1",
+    "desc_vi": "Gây hiệu ứng Bóng Tối lên mục tiêu khi đánh trúng; thời gian tăng qua Lv I–III."
   },
   {
     "id": "enchantplus:sword/dimensional_hit",
@@ -5151,7 +5290,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Deals +2 bonus damage (+1 per level above I, up to +4 at Lv III) in Nether or End dimensions.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:sword/dimensional_hit\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:sword/dimensional_hit\":5}}] 1",
+    "desc_vi": "Gây thêm +2 sát thương (+1 mỗi cấp trên I, tối đa +4 ở Lv III) tại Nether hoặc The End."
   },
   {
     "id": "expedition:divans_treasure",
@@ -5176,7 +5316,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants an ultra-rare chance while mining stone or ores to drop Divan's Alloy (1/200,000 at Lv III, equal to 1/8 of Mythic chest rate). Obtained exclusively from Compact milestones.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:divans_treasure\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:divans_treasure\":5}}] 1",
+    "desc_vi": "Tỉ lệ cực hiếm khi đào đá hoặc quặng để rơi Divan's Alloy (1/200,000 ở Lv III, bằng 1/8 tỉ lệ rương Mythic). Chỉ nhận được từ mốc nén của Compact."
   },
   {
     "id": "expedition_fishing:chain_catch",
@@ -5210,7 +5351,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants an 8% / 16% chance after a successful catch to cut the next cast's wait time by 50%.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:chain_catch\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:chain_catch\":2}}] 1",
+    "desc_vi": "Có 8% / 16% cơ hội sau mỗi lần câu trúng sẽ giảm 50% thời gian chờ ở lần thả câu kế tiếp."
   },
   {
     "id": "enchantencore:end_speed",
@@ -5278,7 +5420,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases movement speed by +4.05% (+1.05% per level above I, up to +6.15% at Lv III) and efficiency in The End (4% durability wear chance).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:end_speed\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:end_speed\":3}}] 1",
+    "desc_vi": "Tăng tốc độ chạy +4.05% (+1.05% mỗi cấp trên I, tối đa +6.15% ở Lv III) và hiệu suất tại The End (4% tỉ lệ hao độ bền)."
   },
   {
     "id": "enchantencore:ender_shot",
@@ -5391,7 +5534,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Ranged hits under open sky teleport or trigger Ender spatial effects on the target.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ender_shot\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ender_shot\":1}}] 1",
+    "desc_vi": "Đòn bắn xa dưới trời quang sẽ dịch chuyển hoặc kích hoạt hiệu ứng không gian Ender lên mục tiêu."
   },
   {
     "id": "enchantencore:enderscape",
@@ -5427,7 +5571,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Teleports the wearer to safety when hit under open sky.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:enderscape\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:enderscape\":1}}] 1",
+    "desc_vi": "Dịch chuyển người mặc đến nơi an toàn khi bị đánh dưới trời quang."
   },
   {
     "id": "kattersstructures:enlightning",
@@ -5452,7 +5597,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Summons lightning strikes when hitting a Lightning Rod.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:enlightning\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:enlightning\":1}}] 1",
+    "desc_vi": "Triệu hồi sét đánh khi đập trúng Cột Thu Lôi (Lightning Rod)."
   },
   {
     "id": "enchantplus:bow/eternal_frost",
@@ -5492,7 +5638,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Freezes nearby blocks and slows hit targets.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:bow/eternal_frost\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:bow/eternal_frost\":1}}] 1",
+    "desc_vi": "Đóng băng các khối xung quanh và làm chậm mục tiêu bị bắn trúng."
   },
   {
     "id": "enchantplus:mounted/ethereal_leap",
@@ -5517,7 +5664,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases mount jump strength by +50% (+25%/lvl above I, up to +100%) and safe fall distance by +50% per level.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:mounted/ethereal_leap\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:mounted/ethereal_leap\":5}}] 1",
+    "desc_vi": "Tăng lực nhảy thú cưỡi thêm +50% (+25%/Lv trên I, tối đa +100%) và khoảng cách rơi an toàn thêm +50% mỗi cấp."
   },
   {
     "id": "enchantencore:evokers_wrath",
@@ -5626,7 +5774,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Crossbow bolts summon Evoker Fangs at the impact point or target.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:evokers_wrath\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:evokers_wrath\":1}}] 1",
+    "desc_vi": "Đạn nỏ triệu hồi Răng Nanh Evoker tại điểm va chạm hoặc mục tiêu."
   },
   {
     "id": "enchantplus:bow/explosive_arrow",
@@ -5735,7 +5884,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows detonate on impact; explosion power scales from Lv I to Lv IV.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:bow/explosive_arrow\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:bow/explosive_arrow\":4}}] 1",
+    "desc_vi": "Mũi tên phát nổ khi chạm đích với bán kính 0.5 / 1.0 / 1.5 / 2.0 khối (+0.5 mỗi cấp qua Lv I–IV)."
   },
   {
     "id": "enchantplus:leggings/fast_swim",
@@ -5760,7 +5910,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants permanent Dolphin's Grace while swimming underwater.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:leggings/fast_swim\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:leggings/fast_swim\":1}}] 1",
+    "desc_vi": "Ban Ơn Cá Heo (Dolphin's Grace) vĩnh viễn khi bơi dưới nước."
   },
   {
     "id": "enchantplus:sword/fear",
@@ -5785,7 +5936,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Delays Creeper fuse explosions on hit; delay scales across Lv I–III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:sword/fear\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:sword/fear\":1}}] 1",
+    "desc_vi": "Làm chậm thời gian nổ của Creeper khi đánh trúng; độ trễ tăng qua Lv I–III."
   },
   {
     "id": "enchantencore:fire_alloy",
@@ -5837,7 +5989,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Ignites attackers for 5s whenever they strike the wearer.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:fire_alloy\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:fire_alloy\":3}}] 1",
+    "desc_vi": "Thiêu đốt kẻ tấn công trong 5s mỗi khi chúng đánh trúng người mặc."
   },
   {
     "id": "enchantencore:forge_shot",
@@ -5950,7 +6103,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows hitting blocks trigger a fiery forge burst.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:forge_shot\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:forge_shot\":1}}] 1",
+    "desc_vi": "Mũi tên bắn trúng khối sẽ kích hoạt một luồng lửa rèn rực cháy."
   },
   {
     "id": "minecraft:fortune",
@@ -5982,7 +6136,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases ore and crop drop multipliers by +1 max bonus roll per level (up to 4x max drops at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:fortune\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:fortune\":3}}] 1",
+    "desc_vi": "Tăng số lượng khoáng sản và nông sản rơi ra thêm +1 lượt nhân tối đa mỗi cấp (tối đa 4x ở Lv III)."
   },
   {
     "id": "minecraft:frost_walker",
@@ -6034,7 +6189,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Freezes nearby water within a (2 + level) block radius into temporary Frosted Ice and grants magma block immunity.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:frost_walker\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:frost_walker\":2}}] 1",
+    "desc_vi": "Đóng băng mặt nước trong bán kính (2 + cấp) khối thành Băng Mỏng tạm thời và miễn nhiễm sát thương khối Magma."
   },
   {
     "id": "expedition_fishing:frostbite_hook",
@@ -6068,7 +6224,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Reeling in a Sea Creature inflicts Slowness II for 4s / 7s (doubled duration in Frozen/Cold biomes).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:frostbite_hook\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:frostbite_hook\":2}}] 1",
+    "desc_vi": "Kéo Thủy Quái lên sẽ gây Làm Chậm II trong 4s / 7s (gấp đôi thời gian ở vùng Băng Giá)."
   },
   {
     "id": "enchantplus:armor/fury",
@@ -6141,7 +6298,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Trades -10% (-7.5%/lvl above I) Armor and -4.5% (-3.5%/lvl) armor effectiveness for +7.5% (+6.5%/lvl above I) Attack Damage.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:armor/fury\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:armor/fury\":3}}] 1",
+    "desc_vi": "Đổi -10% (-7.5%/Lv trên I) Giáp và -4.5% (-3.5%/Lv) hiệu quả giáp để lấy +7.5% (+6.5%/Lv trên I) Sát Thương Đánh."
   },
   {
     "id": "enchantencore:ghost_spirit",
@@ -6181,7 +6339,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants near-total damage immunity and auto-repair to the wolf, but reduces its attack damage to zero (-999999).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ghost_spirit\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ghost_spirit\":1}}] 1",
+    "desc_vi": "Ban miễn nhiễm sát thương gần như tuyệt đối và tự sửa giáp cho Sói, nhưng giảm sát thương cắn về 0 (-999999)."
   },
   {
     "id": "expedition:gleaming_chest",
@@ -6206,7 +6365,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants a 20% chance per level (20%/40%/60%/80%/100%) to roll +1 bonus loot roll (2x) on Mine Treasure chests spawned while holding this Pickaxe.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:gleaming_chest\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:gleaming_chest\":5}}] 1",
+    "desc_vi": "Có 20% tỉ lệ mỗi cấp (20%/40%/60%/80%/100%) quay thêm +1 lượt vật phẩm (2x) cho rương Mine Treasure xuất hiện khi đang cầm Cúp."
   },
   {
     "id": "enchantencore:gluttony",
@@ -6242,7 +6402,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Pulls nearby dropped items toward the holder within a 2 to 10 block radius (+2 blocks per level).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:gluttony\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:gluttony\":5}}] 1",
+    "desc_vi": "Hút các vật phẩm rơi xung quanh về phía người cầm trong bán kính 2 đến 10 khối (+2 khối mỗi cấp)."
   },
   {
     "id": "nova_structures:gravity",
@@ -6286,7 +6447,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows create a gravitational vortex upon landing that pulls nearby entities inward (radius/strength scales with Lv I–III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:gravity\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:gravity\":3}}] 1",
+    "desc_vi": "Mũi tên tạo xoáy trọng lực bán kính 6 khối hút quái vào tâm với lực -0.75 / -1.0 / -1.25 (-0.25 mỗi cấp trên I)."
   },
   {
     "id": "enchantencore:growth",
@@ -6318,7 +6480,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases body scale and step height by +10% per level (up to +50% at Lv V) and grants +0.4 protection EPF per level (2 EPF = Protection II at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:growth\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:growth\":5}}] 1",
+    "desc_vi": "Tăng kích thước cơ thể và chiều cao bước chân thêm +10% mỗi cấp (tối đa +50% ở Lv V) và tăng bảo vệ (+0.4 EPF mỗi cấp, tổng +2 EPF = Protection II ở Lv V)."
   },
   {
     "id": "enchantencore:handyman",
@@ -6394,7 +6557,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Gradually repairs the equipped item's durability while moving.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:handyman\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:handyman\":1}}] 1",
+    "desc_vi": "Tự động sửa chữa dần độ bền vật phẩm đang trang bị khi di chuyển."
   },
   {
     "id": "enchantencore:hardened",
@@ -6438,7 +6602,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants +2 Armor (+1 per level above I, up to +6 Armor at Lv V) while equipped.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:hardened\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:hardened\":5}}] 1",
+    "desc_vi": "Tăng +2 Giáp (+1 mỗi cấp trên I, tối đa +6 Giáp ở Lv V) khi trang bị."
   },
   {
     "id": "expedition_fishing:heat_channeling",
@@ -6468,7 +6633,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Harnesses ambient Heat while Lava Fishing, granting +3% / +6% Sea Creature Chance per 20 Heat.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:heat_channeling\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:heat_channeling\":2}}] 1",
+    "desc_vi": "Tận dụng Nhiệt độ khi Câu Dung Nham, tăng +3% / +6% Tỉ Lệ Thủy Quái với mỗi 20 Nhiệt."
   },
   {
     "id": "enchantencore:heroes_crown",
@@ -6504,7 +6670,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants permanent Hero of the Village I (15s refreshed) while worn.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:heroes_crown\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:heroes_crown\":1}}] 1",
+    "desc_vi": "Ban hiệu ứng Anh Hùng Làng (Hero of the Village I, làm mới 15s) vĩnh viễn khi đội."
   },
   {
     "id": "enchantencore:hurricane",
@@ -6529,7 +6696,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Projectiles release a 3.5-block wind burst on impact, launching targets and triggering redstone.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:hurricane\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:hurricane\":1}}] 1",
+    "desc_vi": "Đạn bắn giải phóng luồng gió bán kính 3.5 khối khi trúng, hất văng mục tiêu và kích hoạt đá đỏ."
   },
   {
     "id": "enchantencore:ice_alloy",
@@ -6581,7 +6749,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Freezes attackers for 1–2 damage and inflicts heavy Slowness for up to 3s when struck.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ice_alloy\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ice_alloy\":3}}] 1",
+    "desc_vi": "Đóng băng kẻ tấn công gây 1–2 sát thương và Làm Chậm nặng trong tối đa 3s khi bị đánh."
   },
   {
     "id": "nova_structures:illagers_bane",
@@ -6613,7 +6782,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Deals +2.5 bonus damage per level (up to +12.5 at Lv V) against Illagers and Witches.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:illagers_bane\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:illagers_bane\":5}}] 1",
+    "desc_vi": "Gây thêm +2.5 sát thương mỗi cấp (tối đa +12.5 ở Lv V) lên Dân Làng Ác (Illagers) và Phù Thủy."
   },
   {
     "id": "enchantencore:implosion",
@@ -6706,7 +6876,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows hitting blocks pull nearby entities inward toward the point of impact.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:implosion\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:implosion\":1}}] 1",
+    "desc_vi": "Mũi tên bắn trúng khối sẽ kéo các mục tiêu xung quanh hút vào điểm va chạm."
   },
   {
     "id": "enchantencore:incognito",
@@ -6731,7 +6902,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Completely hides the wearer's overhead nameplate and below-name display from other players.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:incognito\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:incognito\":1}}] 1",
+    "desc_vi": "Ẩn hoàn toàn bảng tên trên đầu và dòng hiển thị dưới tên khỏi người chơi khác."
   },
   {
     "id": "minecraft:infinity",
@@ -6851,7 +7023,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Shooting regular arrows does not consume ammo (requires at least 1 regular arrow in inventory).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:infinity\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:infinity\":1}}] 1",
+    "desc_vi": "Bắn mũi tên thường không bị tiêu hao đạn (cần có ít nhất 1 mũi tên thường trong túi)."
   },
   {
     "id": "enchantencore:jousting",
@@ -6876,7 +7049,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Deals +2 melee damage (+1.5 per level above I, up to +5 at Lv III) while mounted.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:jousting\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:jousting\":3}}] 1",
+    "desc_vi": "Gây thêm +2 sát thương cận chiến (+1.5 mỗi cấp trên I, tối đa +5 ở Lv III) khi đang cưỡi thú."
   },
   {
     "id": "enchantsplus:kickback",
@@ -6901,7 +7075,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Blocking an attack with a shield knocks the attacker backward; force scales across Lv I–III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:kickback\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:kickback\":3}}] 1",
+    "desc_vi": "Đỡ đòn bằng Khiên đẩy lùi kẻ tấn công ra sau +1 / +2 / +3 khối qua Lv I–III."
   },
   {
     "id": "enchantsplus:kinetic_protection",
@@ -6926,7 +7101,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Reduces Elytra wall-collision kinetic damage by +3 EPF per level (up to +12 at Lv IV).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:kinetic_protection\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:kinetic_protection\":4}}] 1",
+    "desc_vi": "Giảm sát thương va chạm tường khi bay Elytra (+3 EPF mỗi cấp, tối đa +12 ở Lv IV)."
   },
   {
     "id": "expedition:lapiss_blessing",
@@ -6951,7 +7127,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases Epic Mine Treasure chest spawn rate by +8% per level (up to +40% at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:lapiss_blessing\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:lapiss_blessing\":5}}] 1",
+    "desc_vi": "Tăng tỉ lệ ra rương Mine Treasure Epic thêm +8% mỗi cấp (tối đa +40% ở Lv V)."
   },
   {
     "id": "enchantencore:leaf_jumper",
@@ -7015,7 +7192,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Generates temporary leaf platforms beneath your feet when jumping mid-air.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:leaf_jumper\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:leaf_jumper\":1}}] 1",
+    "desc_vi": "Tạo bệ lá cây tạm thời dưới chân khi nhảy giữa không trung."
   },
   {
     "id": "expedition_fishing:slayer_hook",
@@ -7040,7 +7218,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases damage dealt to Sea Creatures by +15% per level (up to +45% at Lv III) for 5 seconds after reeling.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:slayer_hook\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:slayer_hook\":3}}] 1",
+    "desc_vi": "Tăng +15% sát thương gây lên Thủy Quái mỗi cấp (tối đa +45% ở Lv III) trong 5 giây sau khi giật cần."
   },
   {
     "id": "enchantencore:levitation_aspect",
@@ -7120,7 +7299,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Melee hits inflict Levitation for 2s (Lv I, Amp I) or 4s (Lv II, Amp II) (+2s max duration and +1 level per level).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:levitation_aspect\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:levitation_aspect\":2}}] 1",
+    "desc_vi": "Đòn cận chiến gây Bay Bổng trong 2s (Lv I, cấp I) hoặc 4s (Lv II, cấp II) (+2s và +1 cấp mỗi bậc)."
   },
   {
     "id": "stellarity:levitation_shot",
@@ -7208,7 +7388,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows inflict Levitation I for 7s (+0.5s per level above I, up to 9s at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:levitation_shot\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:levitation_shot\":5}}] 1",
+    "desc_vi": "Mũi tên gây Bay Bổng I trong 7s (+0.5s mỗi cấp trên I, tối đa 9s ở Lv V)."
   },
   {
     "id": "kattersstructures:light",
@@ -7240,7 +7421,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants +30% movement speed per level and -20% (-10%/lvl above I) gravity, at the cost of -1 protection.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:light\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:light\":3}}] 1",
+    "desc_vi": "Tăng +30% tốc độ chạy mỗi cấp và giảm -20% (-10%/Lv trên I) trọng lực, bù lại -1 điểm bảo vệ."
   },
   {
     "id": "enchantencore:lightning_bolt",
@@ -7354,7 +7536,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows have a chance to summon a lightning bolt on targets under open sky.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:lightning_bolt\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:lightning_bolt\":1}}] 1",
+    "desc_vi": "Mũi tên có tỉ lệ giáng tia sét xuống mục tiêu khi đứng ngoài trời."
   },
   {
     "id": "enchantencore:lingering",
@@ -7379,7 +7562,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Tipped arrows leave behind a lingering potion cloud upon hitting a block.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:lingering\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:lingering\":1}}] 1",
+    "desc_vi": "Mũi tên tẩm thuốc để lại đám mây thuốc kéo dài khi bắn trúng khối."
   },
   {
     "id": "minecraft:looting",
@@ -7404,7 +7588,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases mob loot drops by +1 max common drop and +1% rare drop chance per level (up to +3 at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:looting\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:looting\":3}}] 1",
+    "desc_vi": "Tăng đồ rơi từ quái thêm +1 vật phẩm thường tối đa và +1% tỉ lệ đồ hiếm mỗi cấp (tối đa +3 ở Lv III)."
   },
   {
     "id": "minecraft:lunge",
@@ -7434,7 +7619,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Special enchantment for Compatible Gear.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:lunge\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:lunge\":3}}] 1",
+    "desc_vi": "Lao người về phía trước khi đâm bằng Giáo (Spear) lúc không cưỡi thú, bay hoặc ở dưới nước (tốn độ bền và độ đói)."
   },
   {
     "id": "enchantencore:magic_protection",
@@ -7459,7 +7645,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Adds +0.4 magic damage protection EPF per level (up to +1.6 EPF per piece at Lv IV).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:magic_protection\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:magic_protection\":4}}] 1",
+    "desc_vi": "Tăng kháng sát thương phép (+0.4 EPF mỗi cấp, tối đa +1.6 EPF mỗi món ở Lv IV)."
   },
   {
     "id": "expedition_fishing:magma_tether",
@@ -7484,7 +7671,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Reinforces the bobber in lava and increases Rare Lava Creature spawn weights by +4% / +8%.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:magma_tether\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:magma_tether\":2}}] 1",
+    "desc_vi": "Gia cố phao câu trong dung nham và tăng +4% / +8% tỉ lệ gặp Sinh Vật Dung Nham Hiếm."
   },
   {
     "id": "minecraft:mending",
@@ -7569,7 +7757,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Repairs item durability using collected XP orbs (+2 durability per 1 XP point).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:mending\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:mending\":1}}] 1",
+    "desc_vi": "Sửa chữa độ bền vật phẩm bằng ngọc kinh nghiệm (XP) nhặt được (+2 độ bền mỗi 1 XP)."
   },
   {
     "id": "enchantencore:meteor",
@@ -7601,7 +7790,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Mace smash attacks from at least 8 blocks high ignite the surrounding area in fire.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:meteor\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:meteor\":1}}] 1",
+    "desc_vi": "Đòn đập Chùy (Mace) từ độ cao ít nhất 8 khối sẽ thiêu cháy khu vực xung quanh."
   },
   {
     "id": "nova_structures:power",
@@ -7647,7 +7837,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases Crossbow arrow damage by +1 base +0.5 per level above I (up to +3 bonus damage at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:power\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:power\":5}}] 1",
+    "desc_vi": "Tăng sát thương mũi tên Nỏ thêm +1 cơ bản +0.5 mỗi cấp trên I (tối đa +3 sát thương ở Lv V)."
   },
   {
     "id": "enchantencore:moonwalk",
@@ -7684,7 +7875,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Reduces gravity by -0.03 (-0.015 per level above I, up to -0.06 at Lv III) for higher jumps and slower falls.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:moonwalk\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:moonwalk\":3}}] 1",
+    "desc_vi": "Giảm trọng lực -0.03 (-0.015 mỗi cấp trên I, tối đa -0.06 ở Lv III) giúp nhảy cao hơn và rơi chậm hơn."
   },
   {
     "id": "minecraft:multishot",
@@ -7732,7 +7924,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Fires 3 arrows or firework rockets in a spread while consuming only 1 ammo.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:multishot\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:multishot\":1}}] 1",
+    "desc_vi": "Bắn 3 mũi tên hoặc pháo hoa tỏa ra cùng lúc mà chỉ tốn 1 đạn."
   },
   {
     "id": "kattersstructures:ocean_heart",
@@ -7768,7 +7961,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants Conduit Power effect continuously while underwater.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:ocean_heart\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:ocean_heart\":1}}] 1",
+    "desc_vi": "Ban hiệu ứng Sức Mạnh Ống Dẫn (Conduit Power) liên tục khi ở dưới nước."
   },
   {
     "id": "enchantencore:ominous_healing",
@@ -7812,7 +8006,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Triggers healing effects when blocking or taking damage under ominous conditions.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ominous_healing\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ominous_healing\":1}}] 1",
+    "desc_vi": "Kích hoạt hồi máu khi đỡ đòn hoặc nhận sát thương trong trạng thái Điềm Gở (Ominous)."
   },
   {
     "id": "enchantencore:ominous_rain",
@@ -7861,7 +8056,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Thrown tridents summon ominous storm effects at the impact location.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ominous_rain\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ominous_rain\":1}}] 1",
+    "desc_vi": "Đinh Ba ném ra triệu hồi hiệu ứng bão Điềm Gở tại điểm rơi."
   },
   {
     "id": "nova_structures:outreach",
@@ -7886,7 +8082,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases block interaction reach by +0.5 blocks per level (up to +2.0 blocks at Lv IV).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:outreach\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:outreach\":4}}] 1",
+    "desc_vi": "Tăng tầm với đặt/phá khối thêm +0.5 khối mỗi cấp (tối đa +2.0 khối ở Lv IV)."
   },
   {
     "id": "enchantencore:pacifier",
@@ -7971,7 +8168,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "30% chance on melee hit to inflict Weakness CCLV (1–3s), completely neutralizing target melee damage.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:pacifier\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:pacifier\":3}}] 1",
+    "desc_vi": "30% tỉ lệ khi đánh cận chiến gây Yếu Ớt CCLV (1–3s), triệt tiêu hoàn toàn sát thương cận chiến của mục tiêu."
   },
   {
     "id": "enchantencore:path_speed",
@@ -8035,7 +8233,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases movement speed on Dirt Paths by +4.05% (+1.05% per level above I, up to +6.15% at Lv III) with a 4% wear chance.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:path_speed\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:path_speed\":3}}] 1",
+    "desc_vi": "Tăng tốc độ chạy trên Đường Đất (Dirt Path) thêm +4.05% (+1.05% mỗi cấp trên I, tối đa +6.15% ở Lv III) với 4% tỉ lệ hao độ bền."
   },
   {
     "id": "enchantencore:poison_aspect",
@@ -8111,7 +8310,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Melee hits inflict Poison for 2s (Lv I, Amp I) or 4s (Lv II, Amp II) (+2s max duration and +1 level per level).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:poison_aspect\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:poison_aspect\":2}}] 1",
+    "desc_vi": "Đòn cận chiến gây Độc trong 2s (Lv I, cấp I) hoặc 4s (Lv II, cấp II) (+2s và +1 cấp mỗi bậc)."
   },
   {
     "id": "enchantencore:poison_infused",
@@ -8184,7 +8384,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows inflict Poison I (4s) at Lv I, Poison II (3s) at Lv II, and Poison II (4s) at Lv III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:poison_infused\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:poison_infused\":3}}] 1",
+    "desc_vi": "Mũi tên gây Độc I (4s) ở Lv I, Độc II (3s) ở Lv II và Độc II (4s) ở Lv III."
   },
   {
     "id": "kattersstructures:raj_ambient",
@@ -8209,7 +8410,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Boss Raj ambient lightning aura mechanic in Ancient Temples.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:raj_ambient\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:raj_ambient\":1}}] 1",
+    "desc_vi": "Cơ chế hào quang sét xung quanh Boss Raj trong Đền Cổ."
   },
   {
     "id": "kattersstructures:raj_lightning",
@@ -8234,7 +8436,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Boss Raj lightning barrage crossbow mechanic.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:raj_lightning\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:raj_lightning\":1}}] 1",
+    "desc_vi": "Cơ chế bắn loạt tên sét của Boss Raj."
   },
   {
     "id": "kattersstructures:raj_minion",
@@ -8259,7 +8462,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Boss Raj minion summoning mechanic.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:raj_minion\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:raj_minion\":1}}] 1",
+    "desc_vi": "Cơ chế triệu hồi đệ tử của Boss Raj."
   },
   {
     "id": "enchantplus:bow/rebound",
@@ -8301,7 +8505,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows bounce off solid walls and surfaces; max bounces scale across Lv I–III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:bow/rebound\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:bow/rebound\":3}}] 1",
+    "desc_vi": "Mũi tên nảy bật lại khỏi tường cứng tối đa 1 / 2 / 3 lần qua Lv I–III (+1 lần nảy mỗi cấp)."
   },
   {
     "id": "enchantencore:regrowth",
@@ -8339,7 +8544,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Left-clicking mature wheat, carrots, potatoes, or beetroots harvests and replants them automatically (10 durability cost).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:regrowth\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:regrowth\":1}}] 1",
+    "desc_vi": "Chuột trái vào lúa mì, cà rốt, khoai tây hoặc củ dền đã chín để thu hoạch và tự động trồng lại (tốn 10 độ bền)."
   },
   {
     "id": "enchantencore:rejuvenation",
@@ -8383,7 +8589,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases Max Health by +1 HP (+0.5 hearts) per level (up to +4 HP / +2 hearts at Lv IV) while equipped.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:rejuvenation\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:rejuvenation\":4}}] 1",
+    "desc_vi": "Tăng Máu Tối Đa thêm +1 HP (+0.5 tim) mỗi cấp (tối đa +4 HP / +2 tim ở Lv IV) khi trang bị."
   },
   {
     "id": "enchantencore:replenish",
@@ -8415,7 +8622,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants a 50% chance not to consume arrows, spectral arrows, or firework rockets when firing.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:replenish\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:replenish\":1}}] 1",
+    "desc_vi": "Có 50% cơ hội không tiêu hao mũi tên, tên quang phổ hoặc pháo hoa khi bắn."
   },
   {
     "id": "enchantsplus:retrieval",
@@ -8440,7 +8648,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Restores health upon defeating enemies; healing amount scales across Lv I–IV.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:retrieval\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:retrieval\":4}}] 1",
+    "desc_vi": "Có 20% / 40% / 60% / 80% cơ hội (+20% mỗi cấp) hồi máu ngay khi tiêu diệt kẻ địch."
   },
   {
     "id": "minecraft:riptide",
@@ -8510,7 +8719,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Launches the player forward when thrown in water or rain; launch velocity scales with level (I–III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:riptide\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:riptide\":3}}] 1",
+    "desc_vi": "Phóng người chơi lao đi dưới nước hoặc trời mưa với vận tốc 3.0 / 3.75 / 4.5 (+0.75 mỗi cấp qua Lv I–III)."
   },
   {
     "id": "enchantplus:sword/runic_despair",
@@ -8546,7 +8756,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Multiplies melee damage dealt inside the Runic Dimension across Lv I–III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:sword/runic_despair\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:sword/runic_despair\":5}}] 1",
+    "desc_vi": "Nhân sát thương cận chiến trong Runic Dimension lên 1.25x đến 2.25x (+0.25x mỗi cấp qua Lv I–V)."
   },
   {
     "id": "kattersstructures:rusta_shot",
@@ -8571,7 +8782,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Fires arcane Rusta projectiles; impact damage/effects scale across Lv I–III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:rusta_shot\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:rusta_shot\":3}}] 1",
+    "desc_vi": "Bắn đạn ma thuật Rusta; sát thương và hiệu ứng tăng qua Lv I–III."
   },
   {
     "id": "enchantencore:sand_speed",
@@ -8639,7 +8851,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases movement speed on Sand by +4.05% (+1.05% per level above I, up to +6.15% at Lv III) with a 4% wear chance.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sand_speed\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sand_speed\":3}}] 1",
+    "desc_vi": "Tăng tốc độ chạy trên Cát thêm +4.05% (+1.05% mỗi cấp trên I, tối đa +6.15% ở Lv III) với 4% tỉ lệ hao độ bền."
   },
   {
     "id": "enchantencore:scholar_of_blocks",
@@ -8671,7 +8884,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Multiplies XP dropped from mining blocks by 1.5x (+1.0x per level above I, up to 3.5x at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:scholar_of_blocks\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:scholar_of_blocks\":3}}] 1",
+    "desc_vi": "Nhân lượng XP rơi ra khi đào khối lên 1.5x (+1.0x mỗi cấp trên I, tối đa 3.5x ở Lv III)."
   },
   {
     "id": "enchantencore:scholar_of_fishing",
@@ -8696,7 +8910,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases XP gained from fishing across levels I–III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:scholar_of_fishing\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:scholar_of_fishing\":3}}] 1",
+    "desc_vi": "Nhân lượng XP Câu Cá nhận được lên 1.5x / 2.5x / 3.5x qua Lv I–III (+1.0x mỗi cấp trên I)."
   },
   {
     "id": "enchantencore:scholar_of_mobs",
@@ -8728,7 +8943,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Multiplies XP dropped by slain mobs by 1.5x (+1.0x per level above I, up to 3.5x at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:scholar_of_mobs\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:scholar_of_mobs\":3}}] 1",
+    "desc_vi": "Nhân lượng XP rơi ra khi hạ quái lên 1.5x (+1.0x mỗi cấp trên I, tối đa 3.5x ở Lv III)."
   },
   {
     "id": "enchantencore:scorpion_spirit",
@@ -8768,7 +8984,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Shrinks wolf by -50%, -5 Armor, +5 Attack Speed, -100 base damage, and 50% chance on hit to inflict Poison and Wither.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:scorpion_spirit\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:scorpion_spirit\":1}}] 1",
+    "desc_vi": "Thu nhỏ Sói đi -50%, -5 Giáp, +5 Tốc độ đánh, -100 sát thương cơ bản và 50% tỉ lệ gây Độc và Héo Mòn (Wither) khi cắn."
   },
   {
     "id": "enchantencore:sea_breeze",
@@ -8817,7 +9034,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Thrown tridents trigger a 3-block wind burst on impact, knocking back targets and triggering redstone.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sea_breeze\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sea_breeze\":3}}] 1",
+    "desc_vi": "Đinh Ba ném trúng tạo luồng gió bán kính 3 khối, đẩy lùi mục tiêu và kích hoạt đá đỏ."
   },
   {
     "id": "expedition_fishing:sea_creature_chance",
@@ -8855,7 +9073,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases Rare Sea Creature Chance by +4% per level (up to +12% at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:sea_creature_chance\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:sea_creature_chance\":3}}] 1",
+    "desc_vi": "Tăng Tỉ Lệ Thủy Quái Hiếm thêm +4% mỗi cấp (tối đa +12% ở Lv III)."
   },
   {
     "id": "enchantencore:shrinkage",
@@ -8887,7 +9106,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Shrinks body scale and step height by -10% per level (up to -50% at Lv V), but reduces Max Health by -23% (~+30% effective incoming damage).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:shrinkage\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:shrinkage\":5}}] 1",
+    "desc_vi": "Thu nhỏ cơ thể và chiều cao bước chân đi -10% mỗi cấp (tối đa -50% ở Lv V), nhưng giảm Máu Tối Đa -23% (~+30% sát thương nhận vào)."
   },
   {
     "id": "enchantencore:shulker_shell",
@@ -8935,7 +9155,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants defensive shell protection while standing completely still.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:shulker_shell\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:shulker_shell\":1}}] 1",
+    "desc_vi": "Ban lớp giáp vỏ phòng thủ khi đứng yên hoàn toàn."
   },
   {
     "id": "enchantencore:slowness_aspect",
@@ -9011,7 +9232,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Melee hits inflict Slowness for 2s (Lv I, Amp I) or 4s (Lv II, Amp II) (+2s max duration and +1 level per level).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:slowness_aspect\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:slowness_aspect\":2}}] 1",
+    "desc_vi": "Đòn cận chiến gây Làm Chậm trong 2s (Lv I, cấp I) hoặc 4s (Lv II, cấp II) (+2s và +1 cấp mỗi bậc)."
   },
   {
     "id": "enchantencore:sonic",
@@ -9079,7 +9301,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases movement speed by +0.015 (+0.01 per level above I, up to +0.035 at Lv III), while reducing sneaking speed by -0.15.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sonic\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sonic\":3}}] 1",
+    "desc_vi": "Tăng tốc độ chạy thêm +0.015 (+0.01 mỗi cấp trên I, tối đa +0.035 ở Lv III), nhưng giảm tốc độ ngồi đi -0.15."
   },
   {
     "id": "minecraft:soul_speed",
@@ -9152,7 +9375,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases movement speed on Soul Sand/Soil by +4.05% (+1.05% per level above I, up to +6.15% at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:soul_speed\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:soul_speed\":3}}] 1",
+    "desc_vi": "Tăng tốc độ chạy trên Cát/Đất Linh Hồn thêm +4.05% (+1.05% mỗi cấp trên I, tối đa +6.15% ở Lv III)."
   },
   {
     "id": "nova_structures:spiteful",
@@ -9177,7 +9401,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Deals +2 bonus damage per level (up to +6 at Lv III) at low health, with a chance to grant Strength I (3s).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:spiteful\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:spiteful\":3}}] 1",
+    "desc_vi": "Gây thêm +2 sát thương mỗi cấp (tối đa +6 ở Lv III) khi máu thấp, kèm tỉ lệ nhận Sức Mạnh I (3s)."
   },
   {
     "id": "expedition_fishing:stunning_yank",
@@ -9211,7 +9436,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Forcefully yanks hooked Sea Creatures and inflicts Weakness + Slowness for 3s / 5s.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:stunning_yank\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:stunning_yank\":2}}] 1",
+    "desc_vi": "Giật mạnh Thủy Quái vừa cắn câu và gây Yếu Ớt + Làm Chậm trong 3s / 5s."
   },
   {
     "id": "expedition_fishing:treasure_hunter",
@@ -9249,7 +9475,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases Treasure Chest tier upgrade chance and Artifact discovery rate by +3% per level (up to +9% at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:treasure_hunter\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:treasure_hunter\":3}}] 1",
+    "desc_vi": "Tăng +3% tỉ lệ nâng bậc Rương Kho Báu và tỉ lệ tìm thấy Cổ Vật mỗi cấp (tối đa +9% ở Lv III)."
   },
   {
     "id": "minecraft:swift_sneak",
@@ -9285,7 +9512,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases sneaking movement speed by +15% per level (up to +45% / 75% of walking speed at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:swift_sneak\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:swift_sneak\":3}}] 1",
+    "desc_vi": "Tăng tốc độ di chuyển khi ngồi thêm +15% mỗi cấp (tối đa +45% / đạt 75% tốc độ đi bộ ở Lv III)."
   },
   {
     "id": "nova_structures:swift_soar",
@@ -9310,7 +9538,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases Happy Ghast flying speed by +10% (+5% per level above I, up to +20% at Lv III) while sprinting.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:swift_soar\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:swift_soar\":3}}] 1",
+    "desc_vi": "Tăng tốc độ bay của Happy Ghast thêm +10% (+5% mỗi cấp trên I, tối đa +20% ở Lv III) khi tăng tốc."
   },
   {
     "id": "enchantencore:switch",
@@ -9359,7 +9588,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Thrown tridents swap positions between the thrower and the struck target.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:switch\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:switch\":1}}] 1",
+    "desc_vi": "Đinh Ba ném trúng sẽ hoán đổi vị trí giữa người ném và mục tiêu."
   },
   {
     "id": "enchantplus:sword/tears_of_asflors",
@@ -9391,7 +9621,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Converts XP into +3 bonus damage (+1 per level above I, up to +5 at Lv III) on hit.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:sword/tears_of_asflors\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:sword/tears_of_asflors\":3}}] 1",
+    "desc_vi": "Chuyển hóa XP thành +3 sát thương cộng thêm (+1 mỗi cấp trên I, tối đa +5 ở Lv III) khi đánh trúng."
   },
   {
     "id": "expedition_fishing:thermal_cooling",
@@ -9421,7 +9652,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Reduces Heat accumulation rate while Lava Fishing in the Nether/Incendium by -20% per level (up to -60% at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:thermal_cooling\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:thermal_cooling\":3}}] 1",
+    "desc_vi": "Giảm -20% tốc độ tích Nhiệt khi Câu Dung Nham ở Nether/Incendium mỗi cấp (tối đa -60% ở Lv III)."
   },
   {
     "id": "enchantencore:thorns_protection",
@@ -9446,7 +9678,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Adds +3.5 protection EPF (+3 per level above I, up to +12.5 EPF at Lv IV) against Thorns, cactus, and sweet berry damage.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:thorns_protection\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:thorns_protection\":4}}] 1",
+    "desc_vi": "Tăng kháng sát thương từ Gai, xương rồng và bụi quả mọng (+3.5 EPF, +3 mỗi cấp trên I, tối đa +12.5 EPF ở Lv IV)."
   },
   {
     "id": "expedition_fishing:trophy_hunter",
@@ -9471,7 +9704,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases the chance of hooking Heavyweight trophy catches (>=1.5x base weight) by +8% per level and grants +10% bonus XP.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:trophy_hunter\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:trophy_hunter\":3}}] 1",
+    "desc_vi": "Tăng +8% cơ hội câu được cá Khổng Lồ (>=1.5x cân nặng gốc) mỗi cấp và tặng +10% XP thưởng."
   },
   {
     "id": "expedition_fishing:double_hook",
@@ -9505,7 +9739,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases Double Catch Chance by +4% per level (up to +12% chance to hook two catches at once at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:double_hook\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:double_hook\":3}}] 1",
+    "desc_vi": "Tăng Tỉ Lệ Câu Đôi thêm +4% mỗi cấp (tối đa +12% cơ hội kéo lên 2 phần thưởng cùng lúc ở Lv III)."
   },
   {
     "id": "veinminer_enchantment:veinminer",
@@ -9530,7 +9765,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Special enchantment for Compatible Gear.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"veinminer_enchantment:veinminer\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"veinminer_enchantment:veinminer\":1}}] 1",
+    "desc_vi": "Tự động đào toàn bộ các khối quặng cùng loại nối liền nhau chỉ trong một lần đập."
   },
   {
     "id": "enchantencore:velocity",
@@ -9555,7 +9791,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Significantly boosts projectile launch speed and travel range.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:velocity\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:velocity\":1}}] 1",
+    "desc_vi": "Tăng mạnh vận tốc phóng và tầm bay của mũi tên/đạn."
   },
   {
     "id": "nova_structures:wax_wings",
@@ -9582,7 +9819,8 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [],
     "description": "Prevents Elytra durability loss when gliding slowly.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:wax_wings\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:wax_wings\":1}}] 1",
+    "desc_vi": "Ngăn Cánh Cứng Elytra bị mất độ bền khi lượn chậm."
   },
   {
     "id": "enchantencore:weakness_aspect",
@@ -9658,7 +9896,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Melee hits inflict Weakness for 2s (Lv I, Amp I) or 4s (Lv II, Amp II) (+2s max duration and +1 level per level).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:weakness_aspect\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:weakness_aspect\":2}}] 1",
+    "desc_vi": "Đòn cận chiến gây Yếu Ớt trong 2s (Lv I, cấp I) hoặc 4s (Lv II, cấp II) (+2s và +1 cấp mỗi bậc)."
   },
   {
     "id": "enchantencore:web_infused",
@@ -9731,7 +9970,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows trap targets in cobwebs and inflict Slowness II (5s) / III (4s) / IV (3s) across levels I–III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:web_infused\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:web_infused\":3}}] 1",
+    "desc_vi": "Mũi tên trói mục tiêu trong mạng nhện và gây Làm Chậm II (5s) / III (4s) / IV (3s) qua Lv I–III."
   },
   {
     "id": "kattersstructures:web_walker",
@@ -9777,7 +10017,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants Speed VI (2s) and Weaving (15s) to walk rapidly through cobwebs; effect scales across Lv I–III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:web_walker\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:web_walker\":3}}] 1",
+    "desc_vi": "Ban Tăng Tốc VI (2s) và Dệt Mạng (15s) giúp đi xuyên mạng nhện cực nhanh."
   },
   {
     "id": "enchantsplus:websnare",
@@ -9813,7 +10054,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Traps hit targets in cobwebs; duration/effect scales across Lv I–II.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:websnare\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:websnare\":2}}] 1",
+    "desc_vi": "Trói mục tiêu bị đánh trúng vào mạng nhện trong 3s / 6s qua Lv I–II (+3s mỗi cấp)."
   },
   {
     "id": "minecraft:wind_burst",
@@ -9845,7 +10087,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Triggers a wind explosion on Mace smash hits, launching the attacker upward (scales strongly across Levels I–III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:wind_burst\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:wind_burst\":3}}] 1",
+    "desc_vi": "Tạo nổ gió khi đập Chùy (Mace), hất bạn bật lên cao với lực đẩy 1.2x / 1.75x / 2.2x qua Lv I–III."
   },
   {
     "id": "enchantencore:wither_aspect",
@@ -9922,7 +10165,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Melee hits inflict Wither for 2s (Lv I, Amp I) or 4s (Lv II, Amp II) (+2s max duration and +1 level per level).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:wither_aspect\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:wither_aspect\":2}}] 1",
+    "desc_vi": "Đòn cận chiến gây Héo Mòn (Wither) trong 2s (Lv I, cấp I) hoặc 4s (Lv II, cấp II) (+2s và +1 cấp mỗi bậc)."
   },
   {
     "id": "enchantencore:wither_infused",
@@ -9995,7 +10239,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows inflict Wither I (3s) at Lv I, Wither II (4s) at Lv II, and Wither II (5s) at Lv III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:wither_infused\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:wither_infused\":3}}] 1",
+    "desc_vi": "Mũi tên gây Héo Mòn (Wither) I (3s) ở Lv I, Wither II (4s) ở Lv II và Wither II (5s) ở Lv III."
   },
   {
     "id": "expedition_fishing:abyssal_protection",
@@ -10020,7 +10265,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Reduces damage taken from Sea Creatures by 8% per level (capped at 60% total across armor).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:abyssal_protection\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:abyssal_protection\":4}}] 1",
+    "desc_vi": "Giảm 8% sát thương nhận từ Thủy Quái mỗi cấp khi mặc giáp (tối đa 60% tổng cả bộ giáp)."
   },
   {
     "id": "expedition_fishing:abyssal_slayer",
@@ -10045,7 +10291,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Deals +1.5 bonus base damage per level against Sea Creatures.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:abyssal_slayer\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:abyssal_slayer\":5}}] 1",
+    "desc_vi": "Gây thêm +1.5 sát thương cơ bản mỗi cấp lên các Thủy Quái khi câu cá."
   },
   {
     "id": "expedition_quests:adventurer",
@@ -10075,7 +10322,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants +5% / +10% / +15% bonus Adventure XP per armor piece when completing Daily Quests and discovering new landmarks (up to +60% with a full set).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_quests:adventurer\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_quests:adventurer\":3}}] 1",
+    "desc_vi": "Tăng +5% / +10% / +15% XP Thám Hiểm mỗi mảnh giáp khi hoàn thành Nhiệm Vụ Ngày và khám phá địa danh mới (tối đa +60% cả bộ)."
   },
   {
     "id": "enchantencore:anchor",
@@ -10100,7 +10348,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Prevents unmounted mounts from drifting or wandering away.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:anchor\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:anchor\":1}}] 1",
+    "desc_vi": "Ngăn thú cưỡi bị trôi dạt hoặc đi lang thang khi không có người cưỡi."
   },
   {
     "id": "expedition_fishing:fishermans_feast",
@@ -10125,7 +10374,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants a 20% / 40% chance to restore 1-2 Hunger points upon a successful catch.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:fishermans_feast\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:fishermans_feast\":2}}] 1",
+    "desc_vi": "Có 20% / 40% cơ hội hồi phục 1–2 điểm Đói mỗi khi câu trúng."
   },
   {
     "id": "expedition_fishing:angler_instinct",
@@ -10163,7 +10413,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases base Sea Creature Chance by +3% per level (+6% at Lv II).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:angler_instinct\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:angler_instinct\":2}}] 1",
+    "desc_vi": "Tăng Tỉ Lệ Thủy Quái cơ bản thêm +3% mỗi cấp (+6% ở Lv II)."
   },
   {
     "id": "enchantencore:angry_aura",
@@ -10247,7 +10498,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Cosmetic aura: emits angry storm cloud particles while idle, moving, or taking hits.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:angry_aura\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:angry_aura\":1}}] 1",
+    "desc_vi": "Hào quang trang trí: tỏa hạt mây giận dữ khi đứng yên, di chuyển hoặc bị đánh."
   },
   {
     "id": "minecraft:aqua_affinity",
@@ -10272,7 +10524,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Removes the 5x underwater mining speed penalty, allowing normal mining speed underwater.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:aqua_affinity\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:aqua_affinity\":1}}] 1",
+    "desc_vi": "Loại bỏ hình phạt tốc độ đào chậm 5x dưới nước, giúp đào nhanh như trên cạn."
   },
   {
     "id": "enchantencore:aquatic_aura",
@@ -10356,7 +10609,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Cosmetic aura: emits water bubble and splash particles while idle, moving, or taking hits.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:aquatic_aura\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:aquatic_aura\":1}}] 1",
+    "desc_vi": "Hào quang trang trí: tỏa bong bóng và giọt nước khi đứng yên, di chuyển hoặc bị đánh."
   },
   {
     "id": "expedition_fishing:bait_saver",
@@ -10381,7 +10635,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants a 15% / 30% / 45% chance not to consume off-hand Bait when reeling in a catch.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:bait_saver\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:bait_saver\":3}}] 1",
+    "desc_vi": "Có 15% / 30% / 45% cơ hội không tiêu hao Mồi ở tay phụ khi giật cần."
   },
   {
     "id": "minecraft:bane_of_arthropods",
@@ -10469,7 +10724,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases damage against Arthropods (Spiders, Bees, Silverfish) by +2 per level (up to +10 at Lv V) and inflicts Slowness IV (1s + 0.5s per level).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:bane_of_arthropods\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:bane_of_arthropods\":5}}] 1",
+    "desc_vi": "Tăng sát thương lên Loài Chân Đốt (Nhện, Ong, Cá Bạc) thêm +2 mỗi cấp (tối đa +10 ở Lv V) và gây Làm Chậm IV (1s + 0.5s mỗi cấp)."
   },
   {
     "id": "enchantencore:bane_of_bosses",
@@ -10553,7 +10809,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Deals +2 damage per level (up to +10 at Lv V) against boss mobs and inflicts Slowness IV (1.5s, +0.5s max duration per level above I).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bane_of_bosses\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bane_of_bosses\":5}}] 1",
+    "desc_vi": "Gây thêm +2 sát thương mỗi cấp (tối đa +10 ở Lv V) lên Boss và gây Làm Chậm IV (1.5s, +0.5s mỗi cấp trên I)."
   },
   {
     "id": "enchantencore:bane_of_endborn",
@@ -10637,7 +10894,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Deals +2 damage per level (up to +10 at Lv V) against End mobs and inflicts Slowness IV (1.5s, +0.5s max duration per level above I).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bane_of_endborn\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bane_of_endborn\":5}}] 1",
+    "desc_vi": "Gây thêm +2 sát thương mỗi cấp (tối đa +10 ở Lv V) lên quái vùng End và gây Làm Chậm IV (1.5s, +0.5s mỗi cấp trên I)."
   },
   {
     "id": "enchantencore:bane_of_netherborn",
@@ -10721,7 +10979,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Deals +2 damage per level (up to +10 at Lv V) against Nether mobs and inflicts Slowness IV (1.5s, +0.5s max duration per level above I).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bane_of_netherborn\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bane_of_netherborn\":5}}] 1",
+    "desc_vi": "Gây thêm +2 sát thương mỗi cấp (tối đa +10 ở Lv V) lên quái vùng Nether và gây Làm Chậm IV (1.5s, +0.5s mỗi cấp trên I)."
   },
   {
     "id": "enchantencore:bane_of_raiders",
@@ -10810,7 +11069,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Deals +2 damage per level (up to +10 at Lv V) against Illagers and raiders, inflicting Slowness IV (1.5s, +0.5s max duration per level above I).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bane_of_raiders\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bane_of_raiders\":5}}] 1",
+    "desc_vi": "Gây thêm +2 sát thương mỗi cấp (tối đa +10 ở Lv V) lên Dân Làng Ác / quân Đột Kích và gây Làm Chậm IV (1.5s, +0.5s mỗi cấp trên I)."
   },
   {
     "id": "minecraft:blast_protection",
@@ -10891,7 +11151,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Reduces explosion damage by +8% per level and explosion knockback by +15% per level.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:blast_protection\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:blast_protection\":4}}] 1",
+    "desc_vi": "Giảm sát thương nổ thêm +8% mỗi cấp và giảm lực đẩy lùi nổ thêm +15% mỗi cấp."
   },
   {
     "id": "enchantencore:bounce",
@@ -10955,7 +11216,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants +2 bounciness, +2.5 safe fall distance, and -0.2 air drag and friction modifiers.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bounce\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:bounce\":3}}] 1",
+    "desc_vi": "Tăng +2 độ nảy, +2.5 khoảng cách rơi an toàn và giảm -0.2 lực cản không khí/ma sát."
   },
   {
     "id": "expedition_quests:bounty_hunter",
@@ -10985,7 +11247,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants +4% / +8% / +12% bonus Purse Coins per armor piece when completing Daily Quests (up to +48% with a full set).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_quests:bounty_hunter\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_quests:bounty_hunter\":3}}] 1",
+    "desc_vi": "Tăng +4% / +8% / +12% Tiền Thưởng (Purse Coins) mỗi mảnh giáp khi hoàn thành Nhiệm Vụ Ngày (tối đa +48% cả bộ)."
   },
   {
     "id": "minecraft:breach",
@@ -11069,7 +11332,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Reduces target's armor effectiveness by -15% per level on Mace hits (up to -60% armor penetration at Lv IV).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:breach\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:breach\":4}}] 1",
+    "desc_vi": "Giảm -15% hiệu quả giáp của mục tiêu mỗi cấp khi đánh bằng Chùy (tối đa xuyên -60% giáp ở Lv IV)."
   },
   {
     "id": "nova_structures:function_only",
@@ -11135,7 +11399,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Internal technical enchantment; converts into Bane of Arthropods inside player inventory.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:function_only\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:function_only\":5}}] 1",
+    "desc_vi": "Phù phép kỹ thuật nội bộ; tự chuyển thành Bane of Arthropods trong túi đồ."
   },
   {
     "id": "enchantplus:mounted/cavalier_egis",
@@ -11160,7 +11425,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants +0.75 damage protection EPF per level (up to +2.25 EPF at Lv III) while riding a mount.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:mounted/cavalier_egis\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:mounted/cavalier_egis\":5}}] 1",
+    "desc_vi": "Tăng giảm sát thương (+0.75 EPF mỗi cấp, tối đa +2.25 EPF ở Lv III) khi đang cưỡi thú."
   },
   {
     "id": "enchantencore:cleansing",
@@ -11204,7 +11470,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Clears negative status effects when moving with the shield equipped at a small durability cost (1.5).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:cleansing\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:cleansing\":1}}] 1",
+    "desc_vi": "Xóa bỏ hiệu ứng bất lợi khi di chuyển với Khiên trên tay (tốn 1.5 độ bền)."
   },
   {
     "id": "expedition:coals_blessing",
@@ -11229,7 +11496,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases Rare Mine Treasure chest spawn rate by +10% per level (up to +50% at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:coals_blessing\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:coals_blessing\":5}}] 1",
+    "desc_vi": "Tăng tỉ lệ ra rương Mine Treasure Rare thêm +10% mỗi cấp (tối đa +50% ở Lv V)."
   },
   {
     "id": "expedition:compact",
@@ -11254,7 +11522,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Every 2.5s while holding this Pickaxe, consumes 32/64/128/256/512 mined junk blocks (stone, cobblestone, deepslate, netherrack, etc.). Every 25,000/20,000/15,000/12,500/10,000 blocks compacted grants Charms, Echo Shards, Diamonds, or Divan's Treasure I.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:compact\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:compact\":5}}] 1",
+    "desc_vi": "Mỗi 2.5s khi cầm Cúp, nén 32/64/128/256/512 block rác vừa đào (đá, cuội, deepslate, netherrack...). Mỗi 25,000/20,000/15,000/12,500/10,000 block nén được thưởng Charm, Echo Shard, Kim Cương hoặc Divan's Treasure I."
   },
   {
     "id": "enchantencore:crop_dance",
@@ -11306,7 +11575,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Crouching on farmland emits particles and rapidly accelerates nearby crop growth at a minor durability cost.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:crop_dance\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:crop_dance\":1}}] 1",
+    "desc_vi": "Ngồi xuống trên đất ruộng để tỏa hạt và thúc đẩy cây trồng xung quanh lớn nhanh (tốn ít độ bền)."
   },
   {
     "id": "kattersstructures:alchemy_curse",
@@ -11331,7 +11601,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants random potion effects (often harmful) when taking damage.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:alchemy_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:alchemy_curse\":1}}] 1",
+    "desc_vi": "Ban hiệu ứng thuốc ngẫu nhiên (thường là bất lợi) khi nhận sát thương."
   },
   {
     "id": "minecraft:binding_curse",
@@ -11356,7 +11627,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Prevents the equipped item from being removed until it breaks or the wearer dies.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:binding_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:binding_curse\":1}}] 1",
+    "desc_vi": "Không thể tháo vật phẩm đang mặc ra cho đến khi nó hỏng hoặc người chơi chết."
   },
   {
     "id": "enchantencore:blindness_curse",
@@ -11381,7 +11653,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Periodically inflicts Blindness on the wearer.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:blindness_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:blindness_curse\":1}}] 1",
+    "desc_vi": "Định kỳ gây hiệu ứng Mù Lòa (Blindness) cho người mặc."
   },
   {
     "id": "enchantsplus:breaking_curse",
@@ -11406,7 +11679,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Doubles durability consumption rate when using the enchanted item.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:breaking_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:breaking_curse\":1}}] 1",
+    "desc_vi": "Nhân đôi tốc độ hao hụt độ bền khi sử dụng vật phẩm bị nguyền."
   },
   {
     "id": "enchantsplus:clumsiness_curse",
@@ -11432,7 +11706,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Attacks and mining have a chance to miss or drop the held item.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:clumsiness_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:clumsiness_curse\":1}}] 1",
+    "desc_vi": "Khi đánh hoặc đào có tỉ lệ đánh trượt hoặc làm rơi vật phẩm đang cầm."
   },
   {
     "id": "enchantencore:color_blindness_curse",
@@ -11488,7 +11763,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Applies a desaturated grayscale shader to the wearer's vision.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:color_blindness_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:color_blindness_curse\":1}}] 1",
+    "desc_vi": "Áp bộ lọc nhìn đơn sắc trắng đen lên tầm nhìn của người mặc."
   },
   {
     "id": "enchantsplus:compassion_curse",
@@ -11513,7 +11789,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Melee hits have a chance to heal the target instead of dealing damage.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:compassion_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:compassion_curse\":1}}] 1",
+    "desc_vi": "Đòn cận chiến có tỉ lệ hồi máu cho mục tiêu thay vì gây sát thương."
   },
   {
     "id": "nova_structures:conductivity_curse",
@@ -11540,7 +11817,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Metal gear attracts lightning strikes to the wearer during thunderstorms.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:conductivity_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:conductivity_curse\":1}}] 1",
+    "desc_vi": "Trang bị kim loại thu hút tia sét đánh trúng người mặc khi trời giông bão."
   },
   {
     "id": "enchantencore:corrosion_curse",
@@ -11604,7 +11882,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Gradually corrodes item durability (0.5% chance per tick) when exposed to rain or submerged underwater.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:corrosion_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:corrosion_curse\":1}}] 1",
+    "desc_vi": "Ăn mòn dần độ bền (0.5% cơ hội mỗi tick) khi dính mưa hoặc ngâm dưới nước."
   },
   {
     "id": "enchantencore:creeper_vision_curse",
@@ -11660,7 +11939,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Applies a green pixelated Creeper-vision shader while worn.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:creeper_vision_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:creeper_vision_curse\":1}}] 1",
+    "desc_vi": "Áp bộ lọc tầm nhìn xanh lục kiểu Creeper khi mặc."
   },
   {
     "id": "kattersstructures:crystal_curse",
@@ -11702,7 +11982,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Greatly boosts weapon damage at the cost of rapid durability loss.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:crystal_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:crystal_curse\":1}}] 1",
+    "desc_vi": "Tăng mạnh sát thương vũ khí nhưng khiến độ bền tụt cực nhanh."
   },
   {
     "id": "enchantencore:death_curse",
@@ -11727,7 +12008,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Inflicts lethal self-damage or fatal backlash on the attacker upon striking.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:death_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:death_curse\":1}}] 1",
+    "desc_vi": "Gây sát thương chí mạng lên bản thân hoặc phản sát thương chết người cho kẻ tấn công."
   },
   {
     "id": "enchantsplus:displacement_curse",
@@ -11752,7 +12034,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Attacks have a chance to randomly teleport the attacker or victim.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:displacement_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:displacement_curse\":1}}] 1",
+    "desc_vi": "Đòn đánh có tỉ lệ dịch chuyển ngẫu nhiên người đánh hoặc nạn nhân."
   },
   {
     "id": "enchantsplus:double_edge_curse",
@@ -11777,7 +12060,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Deals heavy bonus damage to targets while reflecting a portion back onto the attacker.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:double_edge_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:double_edge_curse\":1}}] 1",
+    "desc_vi": "Gây lượng lớn sát thương cộng thêm lên mục tiêu đồng thời phản một phần sát thương lại người đánh."
   },
   {
     "id": "enchantplus:durability/curse_of_enchant",
@@ -11809,7 +12093,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Prevents the item from being further enchanted or modified.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:durability/curse_of_enchant\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:durability/curse_of_enchant\":1}}] 1",
+    "desc_vi": "Ngăn không cho vật phẩm được phù phép hoặc chỉnh sửa thêm."
   },
   {
     "id": "enchantencore:ender_vision_curse",
@@ -11865,7 +12150,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Applies an inverted Enderman-vision shader while worn.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ender_vision_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ender_vision_curse\":1}}] 1",
+    "desc_vi": "Áp bộ lọc tầm nhìn đảo màu kiểu Enderman khi mặc."
   },
   {
     "id": "enchantencore:fragility_curse",
@@ -11890,7 +12176,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Significantly accelerates weapon durability loss on every attack.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:fragility_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:fragility_curse\":1}}] 1",
+    "desc_vi": "Đẩy nhanh đáng kể tốc độ mất độ bền vũ khí sau mỗi đòn đánh."
   },
   {
     "id": "enchantencore:hiding_curse",
@@ -11915,7 +12202,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Turns struck enemies invisible, making them harder to track in combat.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:hiding_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:hiding_curse\":1}}] 1",
+    "desc_vi": "Biến kẻ địch bị đánh trúng thành Tàng Hình, khiến chúng khó theo dõi hơn trong giao tranh."
   },
   {
     "id": "enchantencore:mirror_vision_curse",
@@ -11971,7 +12259,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Applies a horizontally mirrored shader to the wearer's vision.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:mirror_vision_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:mirror_vision_curse\":1}}] 1",
+    "desc_vi": "Áp bộ lọc lật ngược tầm nhìn theo chiều ngang cho người mặc."
   },
   {
     "id": "enchantencore:ownership_curse",
@@ -11996,7 +12285,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Binds the armor to its current owner, penalizing anyone else who attempts to wear it.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ownership_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ownership_curse\":1}}] 1",
+    "desc_vi": "Gắn kết giáp với chủ nhân hiện tại, gây bất lợi cho bất kỳ ai khác cố mặc nó."
   },
   {
     "id": "enchantencore:randomness_curse",
@@ -12022,7 +12312,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Randomizes actions, drops, or tool effects unpredictably on hit or block strike.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:randomness_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:randomness_curse\":1}}] 1",
+    "desc_vi": "Làm ngẫu nhiên hóa hành động, vật phẩm rơi hoặc hiệu ứng công cụ mỗi khi đánh hoặc đào."
   },
   {
     "id": "enchantencore:reach_curse",
@@ -12059,7 +12350,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Reduces both block and entity interaction reach by -2 blocks.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:reach_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:reach_curse\":1}}] 1",
+    "desc_vi": "Giảm tầm với đặt/phá khối và tương tác đi -2 khối."
   },
   {
     "id": "enchantencore:shortsight_curse",
@@ -12115,7 +12407,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Applies a heavy near-sighted blur shader to the wearer's vision.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:shortsight_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:shortsight_curse\":1}}] 1",
+    "desc_vi": "Áp hiệu ứng mờ tầm nhìn cận thị nặng lên người mặc."
   },
   {
     "id": "enchantencore:spider_vision_curse",
@@ -12171,7 +12464,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Applies a multi-eyed Spider-vision shader while worn.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:spider_vision_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:spider_vision_curse\":1}}] 1",
+    "desc_vi": "Áp bộ lọc tầm nhìn nhiều mắt kiểu Nhện khi mặc."
   },
   {
     "id": "enchantencore:undying_curse",
@@ -12202,7 +12496,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Prevents normal death or alters item behavior unpredictably on fatal triggers.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:undying_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:undying_curse\":1}}] 1",
+    "desc_vi": "Làm biến đổi bất thường hành vi vật phẩm hoặc cơ chế sinh tử khi kích hoạt ngưỡng tử vong."
   },
   {
     "id": "minecraft:vanishing_curse",
@@ -12232,7 +12527,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Causes the enchanted item to vanish permanently upon player death instead of dropping.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:vanishing_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:vanishing_curse\":1}}] 1",
+    "desc_vi": "Khiến vật phẩm biến mất vĩnh viễn khi người chơi chết thay vì rơi ra đất."
   },
   {
     "id": "enchantencore:void_vision_curse",
@@ -12288,7 +12584,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Applies a pitch-dark Void-vision shader while worn.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:void_vision_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:void_vision_curse\":1}}] 1",
+    "desc_vi": "Áp bộ lọc tầm nhìn tối đen như Hư Không (Void) khi mặc."
   },
   {
     "id": "enchantencore:welfare_curse",
@@ -12319,7 +12616,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Shares or drains durability and resources when moving with the cursed item.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:welfare_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:welfare_curse\":1}}] 1",
+    "desc_vi": "Chia sẻ hoặc rút cạn độ bền và tài nguyên khi di chuyển cùng vật phẩm bị nguyền."
   },
   {
     "id": "enchantencore:breeze_curse",
@@ -12344,7 +12642,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Knocks the attacker backward with a wind gust on every melee strike.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:breeze_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:breeze_curse\":1}}] 1",
+    "desc_vi": "Đẩy lùi chính người đánh ra phía sau bằng luồng gió mỗi khi đánh cận chiến."
   },
   {
     "id": "enchantencore:caravan_curse",
@@ -12369,7 +12668,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Periodically summons wandering llamas or pulls nearby mobs into a noisy caravan around the wearer.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:caravan_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:caravan_curse\":1}}] 1",
+    "desc_vi": "Định kỳ triệu hồi Lạc Đà không bướu hoặc kéo quái xung quanh thành đoàn ồn ào quanh người mặc."
   },
   {
     "id": "enchantencore:crank_curse",
@@ -12394,7 +12694,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Forces the wearer to keep moving or suffer cranky slowdown penalties when standing still.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:crank_curse\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:crank_curse\":1}}] 1",
+    "desc_vi": "Ép người mặc phải di chuyển liên tục, nếu đứng yên sẽ bị phạt làm chậm khó chịu."
   },
   {
     "id": "enchantencore:cushion",
@@ -12426,7 +12727,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Adds +5 Elytra wall-collision protection EPF per level (up to +20 EPF at Lv IV).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:cushion\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:cushion\":4}}] 1",
+    "desc_vi": "Tăng kháng va chạm tường khi bay Elytra (+5 EPF mỗi cấp, tối đa +20 EPF ở Lv IV)."
   },
   {
     "id": "enchantencore:day_protection",
@@ -12502,7 +12804,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Adds +1.5 protection EPF per level (up to +6 EPF at Lv IV) during Overworld daytime.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:day_protection\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:day_protection\":5}}] 1",
+    "desc_vi": "Tăng bảo vệ (+1.5 EPF mỗi cấp, tối đa +6 EPF ở Lv IV) vào ban ngày tại Overworld."
   },
   {
     "id": "stellarity:_technical/daybroken",
@@ -12536,7 +12839,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Technical signature enchant for Daybroken blade: inflicts scorching solar burn.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/daybroken\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/daybroken\":1}}] 1",
+    "desc_vi": "Phù phép kỹ thuật riêng cho kiếm Daybroken: gây thiêu đốt ánh dương."
   },
   {
     "id": "keepinv:deathlock",
@@ -12570,7 +12874,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Items lost or graves created upon death can only be retrieved by yourself. Incompatible with Safekeep and Gravehold.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"keepinv:deathlock\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"keepinv:deathlock\":1}}] 1",
+    "desc_vi": "Đồ rơi hoặc bia mộ khi chết chỉ mình bạn mới nhặt lại được. Xung khắc với Safekeep và Gravehold."
   },
   {
     "id": "expedition:dedicated_miner",
@@ -12595,7 +12900,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Mining stone or ores has a 0.25% chance to drop a Mine Treasure Charm; higher levels shift the drop toward Rare and Epic Charms (up to 45% Rare / 25% Epic at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:dedicated_miner\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:dedicated_miner\":5}}] 1",
+    "desc_vi": "Đào đá hoặc quặng có 0.25% cơ hội rơi Mine Treasure Charm; cấp cao tăng tỉ lệ ra Charm Rare và Epic (tối đa 45% Rare / 25% Epic ở Lv V)."
   },
   {
     "id": "expedition_fishing:deep_water",
@@ -12625,7 +12931,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants +5% / +10% Fishing Speed and +3% / +6% Rare Creature Chance when fishing in deep waters or caves (Y < 40).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:deep_water\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:deep_water\":2}}] 1",
+    "desc_vi": "Tăng +5% / +10% Tốc Độ Câu và +3% / +6% Tỉ Lệ Thủy Quái Hiếm khi câu ở vùng nước sâu hoặc hang động (Y < 40)."
   },
   {
     "id": "minecraft:density",
@@ -12709,7 +13016,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases Mace smash damage by +0.5 per block fallen per level (up to +2.5 per block at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:density\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:density\":5}}] 1",
+    "desc_vi": "Tăng sát thương đập Chùy (Mace) thêm +0.5 mỗi khối rơi xuống trên mỗi cấp (tối đa +2.5 mỗi khối ở Lv V)."
   },
   {
     "id": "minecraft:depth_strider",
@@ -12765,7 +13073,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Reduces underwater movement slowdown by +33% per level (100% full land speed underwater at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:depth_strider\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:depth_strider\":3}}] 1",
+    "desc_vi": "Giảm độ chậm khi đi dưới nước thêm +33% mỗi cấp (đạt 100% tốc độ đi bộ trên cạn ở Lv III)."
   },
   {
     "id": "enchantencore:dismount",
@@ -12790,7 +13099,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Spear charge hits knock targets off their mounts or vehicles.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:dismount\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:dismount\":1}}] 1",
+    "desc_vi": "Đòn lao Giáo hất mục tiêu văng khỏi thú cưỡi hoặc phương tiện."
   },
   {
     "id": "stellarity:_technical/draconic",
@@ -12815,7 +13125,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical signature enchant for Draconic blade: unleashes Ender Dragon breath.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/draconic\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/draconic\":1}}] 1",
+    "desc_vi": "Phù phép kỹ thuật riêng cho kiếm Draconic: phun hơi thở Rồng Ender."
   },
   {
     "id": "enchantencore:echoing_aura",
@@ -12899,7 +13210,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Cosmetic aura: emits deep dark sculk and sonic echo particles while idle, moving, or taking hits.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:echoing_aura\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:echoing_aura\":1}}] 1",
+    "desc_vi": "Hào quang trang trí: tỏa hạt Sculk và sóng âm khi đứng yên, di chuyển hoặc bị đánh."
   },
   {
     "id": "minecraft:efficiency",
@@ -12937,7 +13249,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases mining speed by +(level^2 + 1) when using the proper tool (up to +26 speed at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:efficiency\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:efficiency\":5}}] 1",
+    "desc_vi": "Tăng tốc độ đào thêm +(cấp^2 + 1) khi dùng đúng công cụ (tối đa +26 tốc độ ở Lv V)."
   },
   {
     "id": "enchantencore:electric_walker",
@@ -12989,7 +13302,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Emits redstone dust particles and powers redstone blocks beneath the wearer's feet while moving.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:electric_walker\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:electric_walker\":1}}] 1",
+    "desc_vi": "Tỏa bụi đá đỏ và cấp nguồn cho khối đá đỏ dưới chân khi di chuyển."
   },
   {
     "id": "enchantencore:enchanted_aura",
@@ -13073,7 +13387,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Cosmetic aura: emits mystical enchantment table runes while idle, moving, or taking hits.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:enchanted_aura\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:enchanted_aura\":1}}] 1",
+    "desc_vi": "Hào quang trang trí: tỏa ký tự bàn phù phép khi đứng yên, di chuyển hoặc bị đánh."
   },
   {
     "id": "enchantencore:end_protection",
@@ -13149,7 +13464,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Adds +1.5 protection EPF per level (up to +6 EPF at Lv IV) while in The End.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:end_protection\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:end_protection\":4}}] 1",
+    "desc_vi": "Tăng bảo vệ (+1.5 EPF mỗi cấp, tối đa +6 EPF ở Lv IV) khi ở chiều không gian The End."
   },
   {
     "id": "enchantencore:ender_aura",
@@ -13233,7 +13549,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Cosmetic aura: emits purple Ender portal particles while idle, moving, or taking hits.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ender_aura\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ender_aura\":1}}] 1",
+    "desc_vi": "Hào quang trang trí: tỏa hạt cổng Ender tím khi đứng yên, di chuyển hoặc bị đánh."
   },
   {
     "id": "expedition_fishing:essence_siphon",
@@ -13258,7 +13575,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases Essence gained from fishing catches by +10% per level (up to +50% at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:essence_siphon\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:essence_siphon\":5}}] 1",
+    "desc_vi": "Tăng +10% lượng Essence nhận được khi câu cá mỗi cấp (tối đa +50% ở Lv V)."
   },
   {
     "id": "mt:treasure/fast",
@@ -13283,7 +13601,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical Mine Treasure relic modifier: boosted movement speed.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:treasure/fast\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:treasure/fast\":1}}] 1",
+    "desc_vi": "Chỉ số cổ vật Mine Treasure: tăng tốc độ di chuyển."
   },
   {
     "id": "minecraft:feather_falling",
@@ -13308,7 +13627,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Reduces fall and Ender Pearl damage by +12% per level (up to +48% at Lv IV).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:feather_falling\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:feather_falling\":4}}] 1",
+    "desc_vi": "Giảm sát thương rơi và sát thương Ngọc Ender thêm +12% mỗi cấp (tối đa +48% ở Lv IV)."
   },
   {
     "id": "enchantencore:fetch",
@@ -13340,7 +13660,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Armored wolves periodically retrieve nearby dropped items and bring them to their owner.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:fetch\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:fetch\":1}}] 1",
+    "desc_vi": "Sói mặc giáp sẽ định kỳ nhặt các vật phẩm rơi gần đó mang về cho chủ."
   },
   {
     "id": "minecraft:fire_aspect",
@@ -13437,7 +13758,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Ignites targets on melee hit for +4 seconds per level (up to 8s at Lv II).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:fire_aspect\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:fire_aspect\":2}}] 1",
+    "desc_vi": "Đốt cháy mục tiêu khi đánh cận chiến thêm +4 giây mỗi cấp (tối đa 8s ở Lv II)."
   },
   {
     "id": "minecraft:fire_protection",
@@ -13513,7 +13835,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Reduces fire damage by +8% per level (up to +32% at Lv IV per piece) and cuts burn duration by -15% per level.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:fire_protection\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:fire_protection\":4}}] 1",
+    "desc_vi": "Giảm sát thương lửa +8% mỗi cấp (tối đa +32% mỗi món ở Lv IV) và giảm -15% thời gian cháy mỗi cấp."
   },
   {
     "id": "minecraft:flame",
@@ -13551,7 +13874,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Arrows become flaming projectiles, igniting targets for 5 seconds and lighting TNT/campfires.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:flame\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:flame\":1}}] 1",
+    "desc_vi": "Biến mũi tên thành tên lửa, đốt cháy mục tiêu trong 5 giây và kích hoạt TNT/lửa trại."
   },
   {
     "id": "enchantencore:flaming_aura",
@@ -13635,7 +13959,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Cosmetic aura: emits flame and ember particles while idle, moving, or taking hits.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:flaming_aura\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:flaming_aura\":1}}] 1",
+    "desc_vi": "Hào quang trang trí: tỏa tia lửa và than hồng khi đứng yên, di chuyển hoặc bị đánh."
   },
   {
     "id": "mt:technical/floor_is_spikes",
@@ -13660,7 +13985,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical dungeon spike-trap trigger.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:technical/floor_is_spikes\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:technical/floor_is_spikes\":1}}] 1",
+    "desc_vi": "Cơ chế bẫy gai hầm ngục kỹ thuật."
   },
   {
     "id": "enchantencore:gallop",
@@ -13692,7 +14018,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases mount movement speed by +0.075 (+0.05 per level above I, up to +0.175 at Lv III) while ridden.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:gallop\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:gallop\":3}}] 1",
+    "desc_vi": "Tăng tốc độ di chuyển của thú cưỡi thêm +0.075 (+0.05 mỗi cấp trên I, tối đa +0.175 ở Lv III) khi cưỡi."
   },
   {
     "id": "expedition_fishing:gentle_reel",
@@ -13717,7 +14044,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Reduces thorny/retaliation damage from aquatic mobs by 25% / 50% and prevents durability loss on empty reels.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:gentle_reel\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:gentle_reel\":2}}] 1",
+    "desc_vi": "Giảm 25% / 50% sát thương phản đòn từ sinh vật biển và không làm hao độ bền khi giật hụt."
   },
   {
     "id": "mt:technical/giga_bore",
@@ -13742,7 +14070,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical Mine Treasure 3x3 mining trigger.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:technical/giga_bore\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:technical/giga_bore\":1}}] 1",
+    "desc_vi": "Cơ chế đào 3x3 kỹ thuật của Mine Treasure."
   },
   {
     "id": "enchantencore:grass_walker",
@@ -13794,7 +14123,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Converts nearby dirt beneath the wearer into grass blocks while walking and grants immunity to sweet berry bush damage.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:grass_walker\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:grass_walker\":2}}] 1",
+    "desc_vi": "Biến đất thành cỏ trong bán kính 3 / 4 khối (2 + cấp) và miễn nhiễm sát thương bụi quả mọng."
   },
   {
     "id": "keepinv:gravehold",
@@ -13828,7 +14158,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Doubles the duration that dropped items or graves remain before despawning upon death. Incompatible with Safekeep and Deathlock.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"keepinv:gravehold\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"keepinv:gravehold\":1}}] 1",
+    "desc_vi": "Nhân đôi thời gian tồn tại của đồ rơi hoặc bia mộ trước khi biến mất khi chết. Xung khắc với Safekeep và Deathlock."
   },
   {
     "id": "mt:technical/grenade",
@@ -13896,7 +14227,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Technical 2-second delayed explosive charge on hit.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:technical/grenade\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:technical/grenade\":1}}] 1",
+    "desc_vi": "Cơ chế lựu đạn nổ chậm 2 giây khi đánh trúng."
   },
   {
     "id": "enchantencore:guard",
@@ -13969,7 +14301,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Improves blocking posture and defensive mitigation while holding or raising the item.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:guard\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:guard\":1}}] 1",
+    "desc_vi": "Cải thiện tư thế đỡ đòn và giảm sát thương khi cầm hoặc giơ vật phẩm."
   },
   {
     "id": "enchantencore:harpoon",
@@ -13994,7 +14327,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Reeling in hooked entities pulls them forcefully toward the angler with extra force.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:harpoon\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:harpoon\":3}}] 1",
+    "desc_vi": "Kéo mục tiêu mắc lưỡi câu về phía bạn với lực kéo tăng thêm +1 / +2 / +3 qua Lv I–III."
   },
   {
     "id": "mt:technical/healing_flower",
@@ -14019,7 +14353,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical dungeon healing-flower aura trigger.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:technical/healing_flower\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:technical/healing_flower\":1}}] 1",
+    "desc_vi": "Cơ chế hào quang hoa hồi máu trong hầm ngục."
   },
   {
     "id": "enchantencore:heavenly_aura",
@@ -14103,7 +14438,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Cosmetic aura: emits golden halo and glowing particles while idle, moving, or taking hits.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:heavenly_aura\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:heavenly_aura\":1}}] 1",
+    "desc_vi": "Hào quang trang trí: tỏa vòng sáng vàng rực rỡ khi đứng yên, di chuyển hoặc bị đánh."
   },
   {
     "id": "kattersstructures:heavy",
@@ -14145,7 +14481,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Adds +2 damage (+0.75/lvl above I) and +0.5 knockback (+0.25/lvl above I), but adds +20% gravity and -50% attack speed.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:heavy\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"kattersstructures:heavy\":5}}] 1",
+    "desc_vi": "Cộng +2 sát thương (+0.75/Lv trên I) và +0.5 đẩy lùi (+0.25/Lv trên I), nhưng tăng +20% trọng lực và giảm -50% tốc độ đánh."
   },
   {
     "id": "expedition_fishing:heavy_sinker",
@@ -14170,7 +14507,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases average catch weight (kg) by +3% per level (up to +9% heavier catches at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:heavy_sinker\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:heavy_sinker\":3}}] 1",
+    "desc_vi": "Tăng cân nặng trung bình (kg) của cá câu được thêm +3% mỗi cấp (tối đa +9% ở Lv III)."
   },
   {
     "id": "enchantencore:hunger_aspect",
@@ -14246,7 +14584,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Melee hits inflict Hunger for 2s (Lv I, Amp I) or 4s (Lv II, Amp II) (+2s max duration and +1 level per level).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:hunger_aspect\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:hunger_aspect\":2}}] 1",
+    "desc_vi": "Đòn cận chiến gây Đói trong 2s (Lv I, cấp I) hoặc 4s (Lv II, cấp II) (+2s và +1 cấp mỗi bậc)."
   },
   {
     "id": "nova_structures:hydro_veil",
@@ -14271,7 +14610,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants Happy Ghast -25% burn time per level, +25% explosion knockback resistance per level, and +3.75 fire/blast protection EPF per level (up to +15 at Lv IV).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:hydro_veil\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:hydro_veil\":4}}] 1",
+    "desc_vi": "Cho Happy Ghast giảm -25% thời gian cháy, tăng +25% kháng đẩy lùi nổ và +3.75 EPF kháng lửa/nổ mỗi cấp (tối đa +15 ở Lv IV)."
   },
   {
     "id": "mt:treasure/hypersonic",
@@ -14296,7 +14636,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical Mine Treasure relic modifier: extreme movement speed.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:treasure/hypersonic\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:treasure/hypersonic\":1}}] 1",
+    "desc_vi": "Chỉ số cổ vật Mine Treasure: tốc độ di chuyển siêu thanh."
   },
   {
     "id": "enchantencore:illumination",
@@ -14332,7 +14673,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Emits a dynamic light source around the wearer's head in dark areas.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:illumination\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:illumination\":3}}] 1",
+    "desc_vi": "Phát nguồn sáng động quanh đầu người mặc (độ sáng cấp 8 / 11 / 15 qua Lv I–III)."
   },
   {
     "id": "enchantencore:impale_rush",
@@ -14362,7 +14704,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Spear charge attacks pierce targets with extra momentum and impact force.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:impale_rush\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:impale_rush\":3}}] 1",
+    "desc_vi": "Đòn lao Giáo xuyên mục tiêu và gây Làm Chậm trong 1s / 1.5s / 2s qua Lv I–III."
   },
   {
     "id": "minecraft:impaling",
@@ -14447,7 +14790,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases trident damage against aquatic mobs by +2 per level (up to +10 at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:impaling\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:impaling\":5}}] 1",
+    "desc_vi": "Tăng sát thương Đinh Ba lên quái vật dưới nước thêm +2 mỗi cấp (tối đa +10 ở Lv V)."
   },
   {
     "id": "stellarity:_technical/infernal_infusion",
@@ -14482,7 +14826,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Technical signature enchant: launches blazing infernal fireballs.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/infernal_infusion\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/infernal_infusion\":1}}] 1",
+    "desc_vi": "Phù phép kỹ thuật riêng: phóng ra cầu lửa địa ngục rực cháy."
   },
   {
     "id": "enchantencore:infested_aspect",
@@ -14558,7 +14903,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Melee hits inflict Infested for 2s (Lv I, Amp I) or 4s (Lv II, Amp II) (+2s max duration and +1 level per level).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:infested_aspect\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:infested_aspect\":2}}] 1",
+    "desc_vi": "Đòn cận chiến gây Nhiễm Khuẩn (Infested) trong 2s (Lv I, cấp I) hoặc 4s (Lv II, cấp II) (+2s và +1 cấp mỗi bậc)."
   },
   {
     "id": "mt:technical/kinetic_blast",
@@ -14583,7 +14929,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical Mine Treasure kinetic blast effect.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:technical/kinetic_blast\":255}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:technical/kinetic_blast\":255}}] 1",
+    "desc_vi": "Hiệu ứng nổ động năng kỹ thuật của Mine Treasure."
   },
   {
     "id": "mt:technical/kinetic_bomb",
@@ -14651,7 +14998,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Technical pressurized kinetic blast wave on strike.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:technical/kinetic_bomb\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:technical/kinetic_bomb\":1}}] 1",
+    "desc_vi": "Sóng nổ động năng nén khí kỹ thuật khi đánh trúng."
   },
   {
     "id": "minecraft:knockback",
@@ -14676,7 +15024,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases melee knockback distance by +3 blocks per level (up to +6 blocks at Lv II).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:knockback\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:knockback\":2}}] 1",
+    "desc_vi": "Tăng khoảng cách đẩy lùi cận chiến thêm +3 khối mỗi cấp (tối đa +6 khối ở Lv II)."
   },
   {
     "id": "enchantencore:lovely_aura",
@@ -14760,7 +15109,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Cosmetic aura: emits floating heart particles while idle, moving, or taking hits.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:lovely_aura\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:lovely_aura\":1}}] 1",
+    "desc_vi": "Hào quang trang trí: tỏa hạt trái tim bay lơ lửng khi đứng yên, di chuyển hoặc bị đánh."
   },
   {
     "id": "minecraft:loyalty",
@@ -14813,7 +15163,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Thrown tridents automatically return to the owner; return speed scales with level (+1x speed tier per level).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:loyalty\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:loyalty\":3}}] 1",
+    "desc_vi": "Đinh Ba sau khi ném sẽ tự động quay về tay chủ nhân; tốc độ quay về tăng theo cấp (+1x mỗi cấp)."
   },
   {
     "id": "expedition:luck_of_the_mine",
@@ -14864,7 +15215,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases treasure catch chance while fishing by ~+2.1% per level and reduces junk chance.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:luck_of_the_sea\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:luck_of_the_sea\":3}}] 1",
+    "desc_vi": "Tăng tỉ lệ câu được kho báu thêm ~+2.1% mỗi cấp và giảm tỉ lệ câu trúng rác."
   },
   {
     "id": "expedition_fishing:luminous_bobber",
@@ -14889,7 +15241,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Causes the fishing bobber to emit a bright beacon glow in darkness, caves, Nether lava, and the End Void.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:luminous_bobber\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:luminous_bobber\":1}}] 1",
+    "desc_vi": "Giúp phao câu phát sáng rực như đèn hiệu trong bóng tối, hang động, dung nham Nether và End Void."
   },
   {
     "id": "minecraft:lure",
@@ -14914,7 +15267,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Decreases fishing wait time by -5 seconds per level (up to -15s faster at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:lure\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:lure\":3}}] 1",
+    "desc_vi": "Giảm thời gian chờ cá cắn câu đi -5 giây mỗi cấp (tối đa nhanh hơn -15s ở Lv III)."
   },
   {
     "id": "enchantencore:lush_aura",
@@ -14998,7 +15352,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Cosmetic aura: emits spore blossom and lush foliage particles while idle, moving, or taking hits.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:lush_aura\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:lush_aura\":1}}] 1",
+    "desc_vi": "Hào quang trang trí: tỏa bào tử hoa và lá cây tươi tốt khi đứng yên, di chuyển hoặc bị đánh."
   },
   {
     "id": "stellarity:_technical/mighty_wind",
@@ -15037,7 +15392,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Technical signature enchant: unleashes gale force knockback winds.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/mighty_wind\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/mighty_wind\":1}}] 1",
+    "desc_vi": "Phù phép kỹ thuật riêng: giải phóng gió lốc đẩy lùi cực mạnh."
   },
   {
     "id": "expedition:mining_resonance",
@@ -15147,7 +15503,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Cosmetic aura: emits mud splash particles while idle, moving, or taking hits.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:muddy_aura\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:muddy_aura\":1}}] 1",
+    "desc_vi": "Hào quang trang trí: tỏa giọt bùn bắn tung tóe khi đứng yên, di chuyển hoặc bị đánh."
   },
   {
     "id": "mt:technical/necromancy",
@@ -15172,7 +15529,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical dungeon undead-summoning trigger.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:technical/necromancy\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:technical/necromancy\":1}}] 1",
+    "desc_vi": "Cơ chế triệu hồi xác sống kỹ thuật trong hầm ngục."
   },
   {
     "id": "enchantencore:nether_protection",
@@ -15248,7 +15606,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Adds +1.5 protection EPF per level (up to +6 EPF at Lv IV) while in The Nether.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:nether_protection\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:nether_protection\":4}}] 1",
+    "desc_vi": "Tăng bảo vệ (+1.5 EPF mỗi cấp, tối đa +6 EPF ở Lv IV) khi ở chiều không gian Nether."
   },
   {
     "id": "enchantencore:night_protection",
@@ -15324,7 +15683,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Adds +1.5 protection EPF per level (up to +6 EPF at Lv IV) during Overworld nighttime.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:night_protection\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:night_protection\":5}}] 1",
+    "desc_vi": "Tăng bảo vệ (+1.5 EPF mỗi cấp, tối đa +6 EPF ở Lv IV) vào ban đêm tại Overworld."
   },
   {
     "id": "enchantencore:night_vision",
@@ -15389,7 +15749,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants permanent Night Vision while worn.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:night_vision\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:night_vision\":1}}] 1",
+    "desc_vi": "Ban hiệu ứng Nhìn Đêm (Night Vision) vĩnh viễn khi đội."
   },
   {
     "id": "expedition_fishing:night_fisher",
@@ -15419,7 +15780,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants +5% / +10% Fishing Speed and +3% / +6% Sea Creature Chance during nighttime.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:night_fisher\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:night_fisher\":2}}] 1",
+    "desc_vi": "Tăng +5% / +10% Tốc Độ Câu và +3% / +6% Tỉ Lệ Thủy Quái vào ban đêm."
   },
   {
     "id": "enchantencore:ominous_aura",
@@ -15503,7 +15865,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Cosmetic aura: emits ominous trial spawner particles while idle, moving, or taking hits.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ominous_aura\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ominous_aura\":1}}] 1",
+    "desc_vi": "Hào quang trang trí: tỏa hạt lồng thử thách Điềm Gở khi đứng yên, di chuyển hoặc bị đánh."
   },
   {
     "id": "enchantencore:oozing_aspect",
@@ -15579,7 +15942,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Melee hits inflict Oozing for 2s (Lv I, Amp I) or 4s (Lv II, Amp II) (+2s max duration and +1 level per level).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:oozing_aspect\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:oozing_aspect\":2}}] 1",
+    "desc_vi": "Đòn cận chiến gây Rỉ Nhớt (Oozing) trong 2s (Lv I, cấp I) hoặc 4s (Lv II, cấp II) (+2s và +1 cấp mỗi bậc)."
   },
   {
     "id": "enchantencore:pale_aura",
@@ -15663,7 +16027,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Cosmetic aura: emits pale garden mist particles while idle, moving, or taking hits.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:pale_aura\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:pale_aura\":1}}] 1",
+    "desc_vi": "Hào quang trang trí: tỏa sương mù Khu Vườn Nhợt Nhạt (Pale Garden) khi đứng yên, di chuyển hoặc bị đánh."
   },
   {
     "id": "enchantencore:pegasus",
@@ -15695,7 +16060,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Allows ridden horses to glide and soar high above the ground.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:pegasus\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:pegasus\":1}}] 1",
+    "desc_vi": "Cho phép ngựa đang cưỡi lướt gió và bay lượn trên không."
   },
   {
     "id": "enchantencore:phantom_menace",
@@ -15720,7 +16086,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Arrows deal +2.5 bonus damage per level (up to +12.5 at Lv V) against airborne Phantoms.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:phantom_menace\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:phantom_menace\":5}}] 1",
+    "desc_vi": "Mũi tên gây thêm +2.5 sát thương mỗi cấp (tối đa +12.5 ở Lv V) lên Phantom đang bay."
   },
   {
     "id": "enchantencore:pickpocket",
@@ -15756,7 +16123,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Allows sneaking near entities to pilfer items or loot from their pockets.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:pickpocket\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:pickpocket\":1}}] 1",
+    "desc_vi": "Cho phép ngồi lại gần quái/người chơi để móc túi lấy vật phẩm hoặc chiến lợi phẩm."
   },
   {
     "id": "minecraft:piercing",
@@ -15804,7 +16172,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Crossbow arrows pierce through +1 additional entity per level (up to 4 targets at Lv IV) and bypass shields.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:piercing\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:piercing\":4}}] 1",
+    "desc_vi": "Tên Nỏ xuyên qua thêm +1 mục tiêu mỗi cấp (tối đa 4 mục tiêu ở Lv IV) và xuyên qua Khiên."
   },
   {
     "id": "enchantencore:ping_tag",
@@ -15829,7 +16198,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Plays an audible experience-orb ping sound to the shooter whenever a projectile lands a hit.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ping_tag\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:ping_tag\":1}}] 1",
+    "desc_vi": "Phát tiếng ting báo hiệu cho người bắn mỗi khi đạn trúng mục tiêu."
   },
   {
     "id": "enchantencore:plow",
@@ -15867,7 +16237,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Left-clicking dirt or grass tills a circular area of radius 2 (+1 per level above I, up to 4 blocks at Lv III) into farmland.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:plow\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:plow\":3}}] 1",
+    "desc_vi": "Chuột trái vào đất hoặc cỏ để cày ruộng theo hình tròn bán kính 2 khối (+1 mỗi cấp trên I, tối đa 4 khối ở Lv III)."
   },
   {
     "id": "enchantencore:poppy_peace",
@@ -15907,7 +16278,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Striking hostile targets pacifies aggression or drops peaceful poppy blossoms.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:poppy_peace\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:poppy_peace\":1}}] 1",
+    "desc_vi": "Đánh vào mục tiêu hung hãn sẽ xoa dịu cơn giận của chúng hoặc rơi hoa anh túc."
   },
   {
     "id": "minecraft:power",
@@ -15947,7 +16319,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases arrow damage by +1 base +0.5 per level above I (up to +3 bonus damage at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:power\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:power\":5}}] 1",
+    "desc_vi": "Tăng sát thương mũi tên Cung thêm +1 cơ bản +0.5 mỗi cấp trên I (tối đa +3 sát thương ở Lv V)."
   },
   {
     "id": "enchantsplus:precision",
@@ -15972,7 +16345,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases projectile velocity and accuracy across Lv I–II.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:precision\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:precision\":2}}] 1",
+    "desc_vi": "Tăng vận tốc và độ chính xác của đạn bắn thêm +25% / +50% qua Lv I–II."
   },
   {
     "id": "stellarity:_technical/prismatic_pearl_return",
@@ -15997,7 +16371,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical mechanism handling automatic Prismatic Pearl recall.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/prismatic_pearl_return\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/prismatic_pearl_return\":1}}] 1",
+    "desc_vi": "Cơ chế kỹ thuật tự động thu hồi Ngọc Lăng Kính (Prismatic Pearl)."
   },
   {
     "id": "minecraft:projectile_protection",
@@ -16073,7 +16448,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Reduces projectile damage (arrows, tridents, fireballs) by +8% per level (up to +32% at Lv IV per piece).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:projectile_protection\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:projectile_protection\":4}}] 1",
+    "desc_vi": "Giảm sát thương đạn bắn (mũi tên, đinh ba, cầu lửa) thêm +8% mỗi cấp (tối đa +32% mỗi món ở Lv IV)."
   },
   {
     "id": "enchantencore:propeller",
@@ -16098,7 +16474,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases Happy Ghast flying speed by +10% (+5% per level above I, up to +30% at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:propeller\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:propeller\":5}}] 1",
+    "desc_vi": "Tăng tốc độ bay của Happy Ghast thêm +10% (+5% mỗi cấp trên I, tối đa +30% ở Lv V)."
   },
   {
     "id": "minecraft:protection",
@@ -16175,7 +16552,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Reduces most incoming damage: grants +0.5 EPF (+1.0 per level above I, up to +3.5 EPF at Lv IV per piece).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:protection\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:protection\":4}}] 1",
+    "desc_vi": "Giảm hầu hết sát thương nhận vào: tăng +0.5 EPF (+1.0 mỗi cấp trên I, tối đa +3.5 EPF mỗi món ở Lv IV)."
   },
   {
     "id": "enchantencore:pufferfish",
@@ -16224,7 +16602,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "50% chance to summon a Pufferfish when striking targets submerged in water.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:pufferfish\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:pufferfish\":1}}] 1",
+    "desc_vi": "50% cơ hội triệu hồi Cá Nóc khi đánh trúng mục tiêu đang ở dưới nước."
   },
   {
     "id": "minecraft:punch",
@@ -16249,7 +16628,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases arrow knockback distance by +3 blocks per level (up to +6 blocks at Lv II).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:punch\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:punch\":2}}] 1",
+    "desc_vi": "Tăng khoảng cách đẩy lùi của mũi tên thêm +3 khối mỗi cấp (tối đa +6 khối ở Lv II)."
   },
   {
     "id": "enchantencore:purify_water",
@@ -16275,7 +16655,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Thrown tridents purify surrounding water or cleanse aquatic effects on hit.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:purify_water\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:purify_water\":1}}] 1",
+    "desc_vi": "Đinh Ba ném ra thanh lọc vùng nước xung quanh hoặc giải trừ hiệu ứng nước khi trúng."
   },
   {
     "id": "enchantsplus:pyrolysis",
@@ -16300,7 +16681,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Automatically smelts mined ores directly into ingots upon breaking.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:pyrolysis\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:pyrolysis\":1}}] 1",
+    "desc_vi": "Auto-Smelt: Tự động nung chảy các khối và quặng vừa đào thành thành phẩm."
   },
   {
     "id": "expedition_fishing:quick_cast",
@@ -16325,7 +16707,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases Fishing Speed by +5% per level (up to +15% faster bite time at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:quick_cast\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:quick_cast\":3}}] 1",
+    "desc_vi": "Tăng Tốc Độ Câu thêm +5% mỗi cấp (tối đa +15% nhanh hơn ở Lv III)."
   },
   {
     "id": "minecraft:quick_charge",
@@ -16378,7 +16761,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Reduces crossbow reload time by -0.25 seconds per level (down to 0.5s at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:quick_charge\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:quick_charge\":3}}] 1",
+    "desc_vi": "Giảm thời gian nạp Nỏ đi -0.25 giây mỗi cấp (chỉ còn 0.5s ở Lv III)."
   },
   {
     "id": "enchantencore:rabbit_foot",
@@ -16403,7 +16787,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants +0.5 Luck per level (up to +2.5 Luck at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:rabbit_foot\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:rabbit_foot\":5}}] 1",
+    "desc_vi": "Tăng +0.5 May Mắn (Luck) mỗi cấp (tối đa +2.5 May Mắn ở Lv V)."
   },
   {
     "id": "enchantencore:rainweave",
@@ -16467,7 +16852,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Passively repairs item durability over time while standing in Overworld rain.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:rainweave\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:rainweave\":3}}] 1",
+    "desc_vi": "Tự động sửa +1 độ bền theo thời gian dưới trời mưa (~1 mỗi 6s / 4s / 3s qua Lv I–III)."
   },
   {
     "id": "minecraft:respiration",
@@ -16492,7 +16878,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Extends underwater breathing time by +15 seconds per level (up to +45s at Lv III) and improves underwater vision.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:respiration\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:respiration\":3}}] 1",
+    "desc_vi": "Kéo dài thời gian thở dưới nước thêm +15 giây mỗi cấp (tối đa +45s ở Lv III) và cải thiện tầm nhìn dưới nước."
   },
   {
     "id": "enchantencore:sacrifice",
@@ -16568,7 +16955,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Repairs 1.0 (+0.5 per level above I, up to 3.0 at Lv V) wolf armor durability whenever the wolf is attacked.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sacrifice\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sacrifice\":5}}] 1",
+    "desc_vi": "Hồi phục 1.0 (+0.5 mỗi cấp trên I, tối đa 3.0 ở Lv V) độ bền Giáp Sói mỗi khi Sói bị tấn công."
   },
   {
     "id": "enchantencore:safe_landing",
@@ -16600,7 +16988,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases safe fall distance by +2 blocks (+2.5 per level above I, up to +12 blocks at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:safe_landing\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:safe_landing\":5}}] 1",
+    "desc_vi": "Tăng khoảng cách rơi an toàn thêm +2 khối (+2.5 mỗi cấp trên I, tối đa +12 khối ở Lv V)."
   },
   {
     "id": "keepinv:safekeep",
@@ -16654,7 +17043,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Keep all items in your inventory upon death at the cost of 33% item durability. Incompatible with Deathlock, Gravehold, Mending, Sacrifice, and Handyman.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"keepinv:safekeep\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"keepinv:safekeep\":1}}] 1",
+    "desc_vi": "Giữ lại toàn bộ vật phẩm trong túi đồ khi chết, bù lại mất 33% độ bền. Xung khắc với Deathlock, Gravehold, Mending, Sacrifice và Handyman."
   },
   {
     "id": "enchantencore:scent",
@@ -16686,7 +17076,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Emits tracking scent indicators that reveal nearby targets to the armored wolf.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:scent\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:scent\":3}}] 1",
+    "desc_vi": "Tỏa dấu vết đánh hơi phát hiện mục tiêu trong bán kính 16 / 24 / 32 khối qua Lv I–III."
   },
   {
     "id": "enchantencore:seeker",
@@ -16711,7 +17102,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Highlights nearby dropped items with a glowing outline within 4 / 8 / 12 blocks (+4 blocks per level).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:seeker\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:seeker\":3}}] 1",
+    "desc_vi": "Làm nổi bật viền phát sáng cho các vật phẩm rơi xung quanh trong bán kính 4 / 8 / 12 khối (+4 khối mỗi cấp)."
   },
   {
     "id": "enchantplus:hoe/seiors_oblivion",
@@ -16736,7 +17128,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Replaces terrain beneath your feet with natural grass/earth blocks.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:hoe/seiors_oblivion\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:hoe/seiors_oblivion\":1}}] 1",
+    "desc_vi": "Biến đổi địa hình dưới chân thành các khối cỏ và đất tự nhiên."
   },
   {
     "id": "mt:technical/sense_of_urgency",
@@ -16761,7 +17154,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical dungeon emergency speed-burst trigger.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:technical/sense_of_urgency\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:technical/sense_of_urgency\":1}}] 1",
+    "desc_vi": "Cơ chế tăng tốc khẩn cấp trong hầm ngục."
   },
   {
     "id": "minecraft:sharpness",
@@ -16849,7 +17243,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases melee damage by +0.5 per level (+0.5 at Lv I, up to +2.5 at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:sharpness\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:sharpness\":5}}] 1",
+    "desc_vi": "Tăng sát thương cận chiến thêm +0.5 mỗi cấp (+0.5 ở Lv I, tối đa +2.5 ở Lv V)."
   },
   {
     "id": "minecraft:silk_touch",
@@ -16889,7 +17284,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Mined blocks drop themselves intact instead of their usual broken items or ores.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:silk_touch\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:silk_touch\":1}}] 1",
+    "desc_vi": "Khối khi đào sẽ rơi ra nguyên vẹn chính khối đó thay vì vật phẩm vỡ hay quặng thô."
   },
   {
     "id": "enchantsplus:skyguard",
@@ -16914,7 +17310,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants +0.75 damage protection EPF per level (up to +3 EPF at Lv IV) while gliding with Elytra.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:skyguard\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:skyguard\":4}}] 1",
+    "desc_vi": "Tăng bảo vệ (+0.75 EPF mỗi cấp, tối đa +3 EPF ở Lv IV) khi đang lượn bằng Cánh Cứng Elytra."
   },
   {
     "id": "mt:treasure/sloth",
@@ -16939,7 +17336,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical Mine Treasure relic modifier: reduces speed for durability.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:treasure/sloth\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:treasure/sloth\":1}}] 1",
+    "desc_vi": "Chỉ số cổ vật Mine Treasure: giảm tốc độ để đổi lấy độ bền."
   },
   {
     "id": "mt:treasure/slow",
@@ -16964,7 +17362,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical Mine Treasure relic modifier: high armor at the cost of speed.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:treasure/slow\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:treasure/slow\":1}}] 1",
+    "desc_vi": "Chỉ số cổ vật Mine Treasure: giáp cao nhưng giảm tốc độ di chuyển."
   },
   {
     "id": "minecraft:smite",
@@ -17052,7 +17451,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases damage against Undead mobs (Zombie, Skeleton, Wither, Phantom) by +2 per level (up to +10 at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:smite\":5}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:smite\":5}}] 1",
+    "desc_vi": "Tăng sát thương lên Quái Xác Sống (Zombie, Skeleton, Wither, Phantom) thêm +2 mỗi cấp (tối đa +10 ở Lv V)."
   },
   {
     "id": "stellarity:_technical/soul_harvest",
@@ -17102,7 +17502,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Technical signature enchant: harvests slain enemy souls to empower attacks.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/soul_harvest\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/soul_harvest\":1}}] 1",
+    "desc_vi": "Phù phép kỹ thuật riêng: thu thập linh hồn kẻ địch bị hạ để cường hóa đòn đánh."
   },
   {
     "id": "enchantencore:sparking_aura",
@@ -17186,7 +17587,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Cosmetic aura: emits electric spark particles while idle, moving, or taking hits.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sparking_aura\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sparking_aura\":1}}] 1",
+    "desc_vi": "Hào quang trang trí: tỏa tia điện lóe sáng khi đứng yên, di chuyển hoặc bị đánh."
   },
   {
     "id": "mt:treasure/standard",
@@ -17211,7 +17613,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical Mine Treasure relic modifier: balanced stats.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:treasure/standard\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:treasure/standard\":1}}] 1",
+    "desc_vi": "Chỉ số cổ vật Mine Treasure: thông số cân bằng."
   },
   {
     "id": "expedition_fishing:steady_hand",
@@ -17236,7 +17639,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Stabilizes the bobber during rain or thunderstorms and grants +4% / +8% Fishing Speed in wet weather.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:steady_hand\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:steady_hand\":2}}] 1",
+    "desc_vi": "Giữ phao câu ổn định khi trời mưa hoặc giông bão và tăng +4% / +8% Tốc Độ Câu khi trời ẩm ướt."
   },
   {
     "id": "enchantplus:mounted/steel_fang",
@@ -17261,7 +17665,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases Wolf attack damage by +0.5 per level (up to +2.5 bonus damage at Lv V).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:mounted/steel_fang\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:mounted/steel_fang\":3}}] 1",
+    "desc_vi": "Tăng sát thương cắn của Sói thêm +0.5 mỗi cấp (tối đa +2.5 sát thương ở Lv V)."
   },
   {
     "id": "enchantencore:sticky_aura",
@@ -17345,7 +17750,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Cosmetic aura: emits honey and slime droplets while idle, moving, or taking hits.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sticky_aura\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sticky_aura\":1}}] 1",
+    "desc_vi": "Hào quang trang trí: tỏa giọt mật ong và slime khi đứng yên, di chuyển hoặc bị đánh."
   },
   {
     "id": "enchantencore:sting",
@@ -17429,7 +17835,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Fires bee-stinger bolts with hive audio cues that sting targets on impact.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sting\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sting\":1}}] 1",
+    "desc_vi": "Bắn mũi tên nọc ong kèm tiếng ong đập cánh và chích mục tiêu khi trúng."
   },
   {
     "id": "expedition_fishing:storm_caller",
@@ -17454,7 +17861,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "During thunderstorms, increases Sea Creature Chance by +12% / +24% with a 15% chance to strike hooked creatures with lightning.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:storm_caller\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:storm_caller\":2}}] 1",
+    "desc_vi": "Khi trời giông bão, tăng +12% / +24% Tỉ Lệ Thủy Quái kèm 15% cơ hội giáng sét vào sinh vật vừa mắc câu."
   },
   {
     "id": "enchantencore:strafe",
@@ -17518,7 +17926,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Sprinting left or right triggers a rapid lateral dash impulse (magnitude 3) at a 1–3 durability cost.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:strafe\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:strafe\":1}}] 1",
+    "desc_vi": "Chạy sang trái hoặc phải để kích hoạt cú lướt ngang nhanh (độ lớn 3) với chi phí 1–3 độ bền."
   },
   {
     "id": "enchantsplus:stride",
@@ -17543,7 +17952,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases step height by +30% per level (up to +90% at Lv III) for effortless terrain traversal.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:stride\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:stride\":3}}] 1",
+    "desc_vi": "Tăng chiều cao bước chân thêm +30% mỗi cấp (tối đa +90% ở Lv III) giúp leo địa hình mượt mà."
   },
   {
     "id": "enchantencore:summer_walker",
@@ -17595,7 +18005,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Transforms water/lava edges or foliage safely underfoot and grants immunity to cactus/sweet berry damage.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:summer_walker\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:summer_walker\":2}}] 1",
+    "desc_vi": "Dọn an toàn tán lá/mép khối trong bán kính 3 / 4 khối (2 + cấp) và miễn nhiễm sát thương xương rồng/quả mọng."
   },
   {
     "id": "expedition_fishing:sunlit_cast",
@@ -17625,7 +18036,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants +5% / +10% Fishing Speed and +3% / +6% Treasure Chance during daytime.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:sunlit_cast\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:sunlit_cast\":2}}] 1",
+    "desc_vi": "Tăng +5% / +10% Tốc Độ Câu và +3% / +6% Tỉ Lệ Kho Báu vào ban ngày."
   },
   {
     "id": "expedition_fishing:surface_cast",
@@ -17655,7 +18067,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants +5% / +10% Fishing Speed when fishing in surface rivers or highland lakes (Y >= 62).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:surface_cast\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:surface_cast\":2}}] 1",
+    "desc_vi": "Tăng +5% / +10% Tốc Độ Câu khi câu ở sông hoặc hồ trên mặt đất (Y >= 62)."
   },
   {
     "id": "enchantencore:surfer",
@@ -17687,7 +18100,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Increases mount water movement efficiency by +1.5 (+1.75 per level above I, up to +5.0 at Lv III) while ridden.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:surfer\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:surfer\":3}}] 1",
+    "desc_vi": "Tăng hiệu suất bơi của thú cưỡi thêm +1.5 (+1.75 mỗi cấp trên I, tối đa +5.0 ở Lv III) khi cưỡi."
   },
   {
     "id": "minecraft:sweeping_edge",
@@ -17712,7 +18126,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases sweeping attack damage ratio to 50% / 67% / 75% across Levels I–III.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:sweeping_edge\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:sweeping_edge\":3}}] 1",
+    "desc_vi": "Tăng tỉ lệ sát thương quét kiếm lên 50% / 67% / 75% qua các cấp Lv I–III."
   },
   {
     "id": "minecraft:thorns",
@@ -17737,7 +18152,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Grants +(15% x level) chance to reflect 1–4 damage back to attackers (up to 45% chance at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:thorns\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:thorns\":3}}] 1",
+    "desc_vi": "Có +(15% x cấp) cơ hội phản lại 1–4 sát thương về phía kẻ tấn công (tối đa 45% ở Lv III)."
   },
   {
     "id": "expedition_fishing:tide_scavenger",
@@ -17762,7 +18178,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases material drop quantities from Common and Uncommon Sea Creatures by +10% per level.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:tide_scavenger\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:tide_scavenger\":3}}] 1",
+    "desc_vi": "Tăng +10% số lượng nguyên liệu rơi ra từ Thủy Quái bậc Common và Uncommon mỗi cấp."
   },
   {
     "id": "enchantencore:trial_aura",
@@ -17846,7 +18263,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Cosmetic aura: emits trial chamber flame particles while idle, moving, or taking hits.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:trial_aura\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:trial_aura\":1}}] 1",
+    "desc_vi": "Hào quang trang trí: tỏa ngọn lửa Phòng Thử Thách khi đứng yên, di chuyển hoặc bị đánh."
   },
   {
     "id": "minecraft:unbreaking",
@@ -17876,7 +18294,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Grants a chance to ignore durability loss on use: +50% / +67% / +75% effective durability on tools, or +20% / +27% / +30% on armor per level.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:unbreaking\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"minecraft:unbreaking\":3}}] 1",
+    "desc_vi": "Có tỉ lệ không mất độ bền khi dùng: tăng +50% / +67% / +75% độ bền hiệu dụng cho công cụ, hoặc +20% / +27% / +30% cho giáp mỗi cấp."
   },
   {
     "id": "enchantencore:updraft",
@@ -17901,7 +18320,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Applies an upward thermal impulse (0.045 + 0.015 per level above I) when gliding over lava, magma, or fire.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:updraft\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:updraft\":3}}] 1",
+    "desc_vi": "Tạo lực đẩy nhiệt hướng lên (0.045 + 0.015 mỗi cấp trên I) khi lượn qua dung nham, khối Magma hoặc lửa."
   },
   {
     "id": "enchantplus:mounted/velocity",
@@ -17926,7 +18346,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Increases mount movement speed by +55% (+30%/lvl above I, up to +115% at Lv III).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:mounted/velocity\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:mounted/velocity\":4}}] 1",
+    "desc_vi": "Steed Velocity: Tăng +55% tốc độ di chuyển của thú cưỡi (+30% mỗi cấp trên I) khi gắn lên Giáp Ngựa."
   },
   {
     "id": "stellarity:_technical/void_pendant/amethyst",
@@ -17951,7 +18372,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical Void Pendant gem bonus: boosts energy/mana regeneration.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/amethyst\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/amethyst\":1}}] 1",
+    "desc_vi": "Cộng hưởng Mặt Dây Chuyền Void (Thạch Anh Tím): tăng tốc độ hồi năng lượng/mana."
   },
   {
     "id": "stellarity:_technical/void_pendant/copper",
@@ -17976,7 +18398,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical Void Pendant gem bonus: grants movement speed and electric charge.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/copper\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/copper\":1}}] 1",
+    "desc_vi": "Cộng hưởng Mặt Dây Chuyền Void (Đồng): tăng tốc độ chạy và tích điện."
   },
   {
     "id": "stellarity:_technical/void_pendant/diamond",
@@ -18001,7 +18424,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical Void Pendant gem bonus: enhances defensive armor shield.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/diamond\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/diamond\":1}}] 1",
+    "desc_vi": "Cộng hưởng Mặt Dây Chuyền Void (Kim Cương): cường hóa lá chắn giáp phòng thủ."
   },
   {
     "id": "stellarity:_technical/void_pendant/emerald",
@@ -18026,7 +18450,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical Void Pendant gem bonus: increases Luck and loot drops.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/emerald\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/emerald\":1}}] 1",
+    "desc_vi": "Cộng hưởng Mặt Dây Chuyền Void (Ngọc Lục Bảo): tăng May Mắn và vật phẩm rơi."
   },
   {
     "id": "stellarity:_technical/void_pendant/gold",
@@ -18051,7 +18476,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical Void Pendant gem bonus: boosts healing and magic resistance.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/gold\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/gold\":1}}] 1",
+    "desc_vi": "Cộng hưởng Mặt Dây Chuyền Void (Vàng): tăng hồi phục và kháng phép."
   },
   {
     "id": "stellarity:_technical/void_pendant/iron",
@@ -18076,7 +18502,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical Void Pendant gem bonus: adds flat base armor protection.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/iron\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/iron\":1}}] 1",
+    "desc_vi": "Cộng hưởng Mặt Dây Chuyền Void (Sắt): cộng thêm giáp cơ bản cố định."
   },
   {
     "id": "stellarity:_technical/void_pendant/lapis",
@@ -18101,7 +18528,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical Void Pendant gem bonus: increases XP gain from all sources.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/lapis\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/lapis\":1}}] 1",
+    "desc_vi": "Cộng hưởng Mặt Dây Chuyền Void (Ngọc Lưu Ly): tăng XP nhận được từ mọi nguồn."
   },
   {
     "id": "stellarity:_technical/void_pendant/netherite",
@@ -18126,7 +18554,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical Void Pendant gem bonus: grants fire & Void damage resistance.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/netherite\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/netherite\":1}}] 1",
+    "desc_vi": "Cộng hưởng Mặt Dây Chuyền Void (Netherite): tăng kháng lửa và sát thương Hư Không."
   },
   {
     "id": "stellarity:_technical/void_pendant/quartz",
@@ -18151,7 +18580,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Technical Void Pendant gem bonus: increases true critical strike damage.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/quartz\":1}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"stellarity:_technical/void_pendant/quartz\":1}}] 1",
+    "desc_vi": "Cộng hưởng Mặt Dây Chuyền Void (Thạch Anh): tăng sát thương đòn chí mạng chuẩn."
   },
   {
     "id": "enchantencore:weaving_aspect",
@@ -18227,7 +18657,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Melee hits inflict Weaving for 2s (Lv I, Amp I) or 4s (Lv II, Amp II) (+2s max duration and +1 level per level).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:weaving_aspect\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:weaving_aspect\":2}}] 1",
+    "desc_vi": "Đòn cận chiến gây Dệt Mạng (Weaving) trong 2s (Lv I, cấp I) hoặc 4s (Lv II, cấp II) (+2s và +1 cấp mỗi bậc)."
   },
   {
     "id": "enchantencore:wind_aspect",
@@ -18307,7 +18738,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Melee hits inflict Wind Charged for 2s (Lv I, Amp I) or 4s (Lv II, Amp II) (+2s max duration and +1 level per level).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:wind_aspect\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:wind_aspect\":2}}] 1",
+    "desc_vi": "Đòn cận chiến gây Tích Gió (Wind Charged) trong 2s (Lv I, cấp I) hoặc 4s (Lv II, cấp II) (+2s và +1 cấp mỗi bậc)."
   },
   {
     "id": "enchantencore:wither_protection",
@@ -18379,7 +18811,8 @@ window.ALL_ENCHANTMENTS = [
       }
     ],
     "description": "Adds +3.5 protection EPF (+3 per level above I, up to +12.5 EPF at Lv IV) against Wither and Wither Skull damage.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:wither_protection\":4}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:wither_protection\":4}}] 1",
+    "desc_vi": "Tăng kháng sát thương Héo Mòn (Wither) và đầu lâu Wither (+3.5 EPF, +3 mỗi cấp trên I, tối đa +12.5 EPF ở Lv IV)."
   },
   {
     "id": "expedition_fishing:xp_magnet",
@@ -18404,7 +18837,8 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Automatically pulls fishing XP orbs and catch drops directly toward the angler from afar.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:xp_magnet\":2}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:xp_magnet\":2}}] 1",
+    "desc_vi": "Tự động hút ngọc XP câu cá và vật phẩm rơi trong bán kính 8 / 16 khối qua Lv I–II."
   },
   {
     "id": "enchantencore:yoink",
@@ -18429,6 +18863,7 @@ window.ALL_ENCHANTMENTS = [
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Pulls hooked mobs and items much harder toward the angler when reeling in.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:yoink\":3}}] 1"
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:yoink\":3}}] 1",
+    "desc_vi": "Kéo quái và vật phẩm mắc câu về phía bạn với lực giật tăng thêm +1 / +2 / +3 qua Lv I–III."
   }
 ];
