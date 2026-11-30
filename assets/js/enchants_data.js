@@ -11521,9 +11521,9 @@ window.ALL_ENCHANTMENTS = [
     "supported_display": "Pickaxes",
     "exclusive_groups": [],
     "conflicts": [],
-    "description": "Every 2.5s while holding this Pickaxe, consumes 32/64/128/256/512 mined junk blocks (stone, cobblestone, deepslate, netherrack, etc.). Every 25,000/20,000/15,000/12,500/10,000 blocks compacted grants Charms, Echo Shards, Diamonds, or Divan's Treasure I.",
+    "description": "Every 2.5s while holding this Pickaxe, consumes 32/64/128/256/512 mined junk blocks (stone, cobblestone, deepslate, netherrack, etc.). Every 3,000/2,500/2,000/1,500/1,000 blocks compacted grants Charms (37%), Diamonds 1-3 (20%), Bottles o' Enchanting 16-24 (20%), Echo Shard (17%), or Divan's Treasure I (6%).",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:compact\":5}}] 1",
-    "desc_vi": "Mỗi 2.5s khi cầm Cúp, nén 32/64/128/256/512 block rác vừa đào (đá, cuội, deepslate, netherrack...). Mỗi 25,000/20,000/15,000/12,500/10,000 block nén được thưởng Charm, Echo Shard, Kim Cương hoặc Divan's Treasure I."
+    "desc_vi": "Mỗi 2.5s khi cầm Cúp, nén 32/64/128/256/512 block rác vừa đào (đá, cuội, deepslate, netherrack...). Mỗi 3,000/2,500/2,000/1,500/1,000 block nén thưởng Charm (37%), Kim Cương 1-3 (20%), Bottle o' Enchanting 16-24 (20%), Echo Shard (17%) hoặc Divan's Treasure I (6%)."
   },
   {
     "id": "enchantencore:crop_dance",
