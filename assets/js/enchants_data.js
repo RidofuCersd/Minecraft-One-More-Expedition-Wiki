@@ -2207,7 +2207,6 @@ window.ALL_ENCHANTMENTS = [
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/barbaric_axe\":1}}] 1",
     "desc_vi": "Gây sát thương tăng dần theo từng nhát bổ Rìu liên tiếp.",
     "item_cats": [
-      "pickaxe",
       "axe_mace"
     ]
   },
@@ -4053,7 +4052,6 @@ window.ALL_ENCHANTMENTS = [
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/rift_axe\":1}}] 1",
     "desc_vi": "Xé toạc linh hồn kẻ địch, gây sát thương chuẩn xuyên qua mọi lớp giáp.",
     "item_cats": [
-      "pickaxe",
       "axe_mace"
     ]
   },

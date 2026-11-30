@@ -1467,7 +1467,7 @@
 
   <div class="toast-msg" id="toastMsg">Copied /give command!</div>
 
-  <script src="assets/js/enchants_data.js?v=20261130_6"></script>
+  <script src="assets/js/enchants_data.js?v=20261130_7"></script>
   <script>
     const PAGE_SIZE = 36;
     let currentPage = 1;
@@ -1676,6 +1676,9 @@
       const vi = currentWikiLang === "vi";
       if (item.id === "expedition:divans_blessing") {
         return `<span class="badge" style="background:rgba(245,196,81,0.16);border:1px solid rgba(245,196,81,0.45);color:#fde68a;"><img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:12px;height:12px;vertical-align:middle;" alt=""/> Divan's Alloy (${vi ? "Đe" : "Anvil"})</span>`;
+      }
+      if (item.id === "expedition:divans_treasure") {
+        return `<span class="badge" style="background:rgba(56,189,248,0.14);border:1px solid rgba(56,189,248,0.42);color:#7dd3fc;"><img class="mc-pixel" src="assets/icons/netherite_pickaxe.png" style="width:12px;height:12px;vertical-align:middle;" alt=""/> ${vi ? "Mốc Compact (6%)" : "Compact (6%)"}</span>`;
       }
       if (isComingSoonUltimate(item)) {
         return `<span class="badge" style="background:rgba(148,163,184,0.16);border:1px solid rgba(148,163,184,0.38);color:#cbd5e1;"><img class="mc-pixel" src="assets/icons/clock.png" style="width:12px;height:12px;vertical-align:middle;" alt=""/> ${vi ? "Sắp có™" : "Coming Soon™"}</span>`;
@@ -2155,9 +2158,9 @@
 
       const sources = [];
       if (item.id === "expedition:divans_blessing") {
-        sources.push("Divan's Alloy (Anvil)");
+        sources.push(vi ? "Divan's Alloy (Đe)" : "Divan's Alloy (Anvil)");
       } else if (item.id === "expedition:divans_treasure") {
-        sources.push("Compact Milestone");
+        sources.push(vi ? "Mốc Compact (6%)" : "Compact Milestone (6%)");
       } else if (isComingSoonUltimate(item)) {
         sources.push("Coming Soon™");
       } else {
