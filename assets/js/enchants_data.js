@@ -200,7 +200,6 @@ window.ALL_ENCHANTMENTS = [
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:pickaxe/bedrock_breaker\":1}}] 1",
     "desc_vi": "Cho phép đào xuyên qua khối Đá Nền (Bedrock) với chi phí 150 độ bền mỗi khối. [ULTIMATE]",
     "item_cats": [
-      "axe_mace",
       "pickaxe"
     ]
   },
@@ -526,7 +525,6 @@ window.ALL_ENCHANTMENTS = [
     "desc_vi": "Tăng tỉ lệ ra rương Mine Treasure Legendary và Mythical thêm +5% mỗi cấp (tối đa +25% ở Lv V). Áp dụng bằng cách ghép Divan's Alloy với Cúp trong Đe. [ULTIMATE]",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:divans_blessing\":5}}] 1",
     "item_cats": [
-      "axe_mace",
       "pickaxe"
     ]
   },
@@ -1414,7 +1412,6 @@ window.ALL_ENCHANTMENTS = [
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:pickaxe/spawner_touch\":1}}] 1",
     "desc_vi": "Cho phép đào và thu thập nguyên vẹn Lồng Sinh Quái (Mob Spawner). [ULTIMATE]",
     "item_cats": [
-      "axe_mace",
       "pickaxe"
     ]
   },
@@ -2005,7 +2002,6 @@ window.ALL_ENCHANTMENTS = [
     "desc_vi": "Tăng tỉ lệ ra rương Mine Treasure Legendary thêm +6% mỗi cấp (tối đa +30% ở Lv V).",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:amethysts_blessing\":5}}] 1",
     "item_cats": [
-      "axe_mace",
       "pickaxe"
     ]
   },
@@ -2211,6 +2207,7 @@ window.ALL_ENCHANTMENTS = [
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/barbaric_axe\":1}}] 1",
     "desc_vi": "Gây sát thương tăng dần theo từng nhát bổ Rìu liên tiếp.",
     "item_cats": [
+      "pickaxe",
       "axe_mace"
     ]
   },
@@ -4056,6 +4053,7 @@ window.ALL_ENCHANTMENTS = [
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"mt:weapons/rift_axe\":1}}] 1",
     "desc_vi": "Xé toạc linh hồn kẻ địch, gây sát thương chuẩn xuyên qua mọi lớp giáp.",
     "item_cats": [
+      "pickaxe",
       "axe_mace"
     ]
   },
@@ -5767,7 +5765,6 @@ window.ALL_ENCHANTMENTS = [
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:divans_treasure\":5}}] 1",
     "desc_vi": "Tỉ lệ cực hiếm khi đào đá hoặc quặng để rơi Divan's Alloy (1/200,000 ở Lv III, bằng 1/8 tỉ lệ rương Mythic). Chỉ nhận được từ mốc nén của Compact.",
     "item_cats": [
-      "axe_mace",
       "pickaxe"
     ]
   },
@@ -6875,7 +6872,6 @@ window.ALL_ENCHANTMENTS = [
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:gleaming_chest\":5}}] 1",
     "desc_vi": "Có 20% tỉ lệ mỗi cấp (20%/40%/60%/80%/100%) quay thêm +1 lượt vật phẩm (2x) cho rương Mine Treasure xuất hiện khi đang cầm Cúp.",
     "item_cats": [
-      "axe_mace",
       "pickaxe"
     ]
   },
@@ -7690,7 +7686,6 @@ window.ALL_ENCHANTMENTS = [
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:lapiss_blessing\":5}}] 1",
     "desc_vi": "Tăng tỉ lệ ra rương Mine Treasure Epic thêm +8% mỗi cấp (tối đa +40% ở Lv V).",
     "item_cats": [
-      "axe_mace",
       "pickaxe"
     ]
   },
@@ -12339,7 +12334,6 @@ window.ALL_ENCHANTMENTS = [
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:coals_blessing\":5}}] 1",
     "desc_vi": "Tăng tỉ lệ ra rương Mine Treasure Rare thêm +10% mỗi cấp (tối đa +50% ở Lv V).",
     "item_cats": [
-      "axe_mace",
       "pickaxe"
     ]
   },
@@ -12369,7 +12363,6 @@ window.ALL_ENCHANTMENTS = [
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:compact\":5}}] 1",
     "desc_vi": "Mỗi 2.5s khi cầm Cúp, nén 32/64/128/256/512 block rác vừa đào (đá, cuội, deepslate, netherrack...). Mỗi 3,000/2,500/2,000/1,500/1,000 block nén thưởng Charm (37%), Kim Cương 1-3 (20%), Bottle o' Enchanting 16-24 (20%), Echo Shard (17%) hoặc Divan's Treasure I (6%).",
     "item_cats": [
-      "axe_mace",
       "pickaxe"
     ]
   },
@@ -13866,7 +13859,6 @@ window.ALL_ENCHANTMENTS = [
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:dedicated_miner\":5}}] 1",
     "desc_vi": "Đào đá hoặc quặng có 0.25% cơ hội rơi Mine Treasure Charm; cấp cao tăng tỉ lệ ra Charm Rare và Epic (tối đa 45% Rare / 25% Epic ở Lv V).",
     "item_cats": [
-      "axe_mace",
       "pickaxe"
     ]
   },
@@ -16299,7 +16291,6 @@ window.ALL_ENCHANTMENTS = [
     "desc_vi": "Tăng tỉ lệ ra tất cả rương Mine Treasure thêm +15% mỗi cấp (tối đa +75% ở Lv V).",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:luck_of_the_mine\":5}}] 1",
     "item_cats": [
-      "axe_mace",
       "pickaxe"
     ]
   },
@@ -16547,7 +16538,6 @@ window.ALL_ENCHANTMENTS = [
     "desc_vi": "Cộng hưởng với tối đa 4 người chơi đang đào trong phạm vi 50 block có Mining Resonance (đã đào trong 10s gần nhất), tăng tỉ lệ ra rương Mine Treasure Common/Rare/Epic/Legendary thêm +3%/+6%/+9%/+12%/+15% mỗi người (tối đa +60% ở Lv V với 4 người).",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition:mining_resonance\":5}}] 1",
     "item_cats": [
-      "axe_mace",
       "pickaxe"
     ]
   },
