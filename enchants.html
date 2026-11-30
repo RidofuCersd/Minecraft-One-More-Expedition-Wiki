@@ -1467,7 +1467,7 @@
 
   <div class="toast-msg" id="toastMsg">Copied /give command!</div>
 
-  <script src="assets/js/enchants_data.js?v=20261130_4"></script>
+  <script src="assets/js/enchants_data.js?v=20261130_5"></script>
   <script>
     const PAGE_SIZE = 36;
     let currentPage = 1;
@@ -1849,8 +1849,10 @@
         const mtCmp = (a.namespace === "mt" ? 1 : 0) - (b.namespace === "mt" ? 1 : 0);
         const nameCmp = (a.name || "").localeCompare(b.name || "");
         if (currentSort === "tier") {
-          const ra = TIER_RANK[a.tier] ?? (typeof a.tier_order === "number" ? a.tier_order : 99);
-          const rb = TIER_RANK[b.tier] ?? (typeof b.tier_order === "number" ? b.tier_order : 99);
+          const ta = isCurseItem(a) ? "curse" : a.tier;
+          const tb = isCurseItem(b) ? "curse" : b.tier;
+          const ra = TIER_RANK[ta] ?? (typeof a.tier_order === "number" ? a.tier_order : 99);
+          const rb = TIER_RANK[tb] ?? (typeof b.tier_order === "number" ? b.tier_order : 99);
           return ra - rb || mtCmp || nameCmp;
         }
         if (mtCmp !== 0) return mtCmp;
