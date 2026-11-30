@@ -1486,12 +1486,15 @@
       x.id.includes("rusta_") ||
       x.id === "nova_structures:function_only";
 
+    const isComingSoonUltimate = (item) =>
+      item.tier === "ultimate" && item.id !== "expedition:divans_blessing";
+
     const allData = (window.ALL_ENCHANTMENTS || []).filter(x =>
       x.enabled !== false &&
       !isTechnicalEnchant(x) &&
-      (x.table || x.tradeable || x.loot || x.tier === "ultimate" || x.namespace === "expedition_fishing")
+      (x.table || x.tradeable || x.loot || x.tier === "ultimate" || x.namespace === "expedition" || x.namespace === "expedition_fishing")
     );
-    const obtainableCount = allData.filter(x => x.tier !== "ultimate").length;
+    const obtainableCount = allData.filter(x => !isComingSoonUltimate(x)).length;
 
     const isCurseItem = (item) =>
       item.tier === "curse" ||
@@ -1518,7 +1521,7 @@
     });
 
     document.getElementById("tabAll").innerText = `All (${counts.all})`;
-    document.getElementById("tabUlt").innerHTML = `<img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Ultimate (Soon™)`;
+    document.getElementById("tabUlt").innerHTML = `<img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Ultimate (1/${counts.ultimate})`;
     document.getElementById("tabEpic").innerHTML = `<img class="mc-pixel" src="assets/icons/enchanted_book_epic.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Epic (${counts.epic})`;
     document.getElementById("tabRare").innerHTML = `<img class="mc-pixel" src="assets/icons/enchanted_book_rare.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Rare (${counts.rare})`;
     document.getElementById("tabCommon").innerHTML = `<img class="mc-pixel" src="assets/icons/enchanted_book_common.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Common (${counts.common})`;
@@ -1663,7 +1666,10 @@
     }
 
     function getObtainBadgeHtml(item) {
-      if (item.tier === "ultimate") {
+      if (item.id === "expedition:divans_blessing") {
+        return '<span class="badge" style="background:rgba(245,196,81,0.16);border:1px solid rgba(245,196,81,0.45);color:#fde68a;"><img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:12px;height:12px;vertical-align:middle;" alt=""/> Divan\'s Alloy (Anvil)</span>';
+      }
+      if (isComingSoonUltimate(item)) {
         return '<span class="badge" style="background:rgba(148,163,184,0.16);border:1px solid rgba(148,163,184,0.38);color:#cbd5e1;"><img class="mc-pixel" src="assets/icons/clock.png" style="width:12px;height:12px;vertical-align:middle;" alt=""/> Coming Soon™</span>';
       }
       const vi = currentWikiLang === "vi";
@@ -1775,7 +1781,7 @@
           return false;
         }
         if (item.enabled === false && currentTier !== "all") return false;
-        if (currentTier === "all" && item.tier === "ultimate") return false;
+        if (currentTier === "all" && isComingSoonUltimate(item)) return false;
         if (currentTier === "curse") {
           if (!isCurseItem(item)) return false;
         } else if (currentTier === "common") {
@@ -1996,7 +2002,7 @@
         const item = getEffectiveItem(rawItem);
         const card = document.createElement("div");
         const curseClass = isCurseItem(item) ? " is-curse" : "";
-        const soonClass = item.tier === "ultimate" ? " is-coming-soon" : "";
+        const soonClass = isComingSoonUltimate(item) ? " is-coming-soon" : "";
         const modClass = pendingChanges[item.id] ? " card-modified" : "";
         card.className = `enchant-card tier-${item.tier}${curseClass}${soonClass}${modClass}`;
         card.onclick = () => openModal(rawItem);
@@ -2087,7 +2093,7 @@
                 : "assets/icons/enchanted_book_common.png";
       }
 
-      const isSoon = item.tier === "ultimate";
+      const isSoon = isComingSoonUltimate(item);
       modalTitle.innerText = isSoon ? "??? (Coming Soon™)" : item.name;
       modalTitle.style.color = titleColor;
       modalTitle.style.filter = isSoon ? "blur(5px)" : "";
@@ -2097,7 +2103,15 @@
       if (cmdText) cmdText.style.filter = isSoon ? "blur(5px)" : "";
 
       const vi = currentWikiLang === "vi";
-      if (item.tier === "ultimate") {
+      if (item.id === "expedition:divans_blessing") {
+        modalAlert.style.display = "block";
+        modalAlert.style.background = "var(--gold-soft)";
+        modalAlert.style.borderColor = "var(--gold-border)";
+        modalAlert.style.color = "#fde68a";
+        modalAlert.innerHTML = vi
+          ? `<img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:14px;height:14px;vertical-align:middle;margin-right:4px;" alt=""/><strong>ULTIMATE (ĐÃ MỞ KHÓA):</strong> Ép <strong>Divan's Alloy</strong> vào Cuốc trên <strong>Anvil</strong> (tối đa 1 Ultimate / món trang bị).`
+          : `<img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:14px;height:14px;vertical-align:middle;margin-right:4px;" alt=""/><strong>ULTIMATE (UNLOCKED):</strong> Combine <strong>Divan's Alloy</strong> with a Pickaxe in an <strong>Anvil</strong> (max 1 Ultimate per item).`;
+      } else if (isComingSoonUltimate(item)) {
         modalAlert.style.display = "block";
         modalAlert.style.background = "var(--gold-soft)";
         modalAlert.style.borderColor = "var(--gold-border)";
@@ -2127,7 +2141,11 @@
       specAnvil.innerText = `${item.anvil_cost} ${vi ? "Cấp XP" : "Levels"}`;
 
       const sources = [];
-      if (item.tier === "ultimate") {
+      if (item.id === "expedition:divans_blessing") {
+        sources.push("Divan's Alloy (Anvil)");
+      } else if (item.id === "expedition:divans_treasure") {
+        sources.push("Compact Milestone");
+      } else if (isComingSoonUltimate(item)) {
         sources.push("Coming Soon™");
       } else {
         if (item.loot) sources.push(vi ? "Rương Kho Báu / Loot" : "Loot Chests");
@@ -2539,7 +2557,7 @@
       const tabUltEl = document.getElementById("tabUlt");
       if (tabAllEl) tabAllEl.textContent = `${l === "vi" ? "Tất cả" : "All"} (${counts.all})`;
       if (tabCurseEl) tabCurseEl.innerHTML = `<img class="mc-pixel" src="assets/icons/blaze_powder.png" style="width:14px;height:14px;vertical-align:middle;" alt=""/> ${l === "vi" ? "Lời Nguyền" : "Curses"} (${counts.curse})`;
-      if (tabUltEl) tabUltEl.innerHTML = `<img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Ultimate (${l === "vi" ? "Sắp có" : "Soon™"})`;
+      if (tabUltEl) tabUltEl.innerHTML = `<img class="mc-pixel" src="assets/icons/enchanted_book_ultimate.png" style="width:15px;height:15px;vertical-align:middle;" alt=""/> Ultimate (1/${counts.ultimate})`;
       if (prevPageBtn) prevPageBtn.textContent = l === "vi" ? "← Trang trước" : "← Prev";
       if (nextPageBtn) nextPageBtn.textContent = l === "vi" ? "Trang sau →" : "Next →";
       const rLbl = document.getElementById("lblFilterRarity");
@@ -2643,10 +2661,10 @@
               <table class="rate-table" style="margin-top:0;">
                 <thead><tr><th>Số phù phép</th><th>Tỉ lệ</th></tr></thead>
                 <tbody>
-                  <tr><td>2 phù phép</td><td><strong>20%</strong></td></tr>
-                  <tr><td>3 phù phép</td><td><strong>50%</strong></td></tr>
-                  <tr><td>4 phù phép</td><td><strong>22%</strong></td></tr>
-                  <tr><td>5 phù phép</td><td><strong>8%</strong></td></tr>
+                  <tr><td>2 phù phép</td><td><strong>15%</strong></td></tr>
+                  <tr><td>3 phù phép</td><td><strong>45%</strong></td></tr>
+                  <tr><td>4 phù phép</td><td><strong>28%</strong></td></tr>
+                  <tr><td>5 phù phép</td><td><strong>12%</strong></td></tr>
                 </tbody>
               </table>
             </div>
@@ -2655,10 +2673,10 @@
               <table class="rate-table" style="margin-top:0;">
                 <thead><tr><th>Độ hiếm</th><th>Tỉ lệ</th></tr></thead>
                 <tbody>
-                  <tr><td>Common</td><td><strong>94.5%</strong></td></tr>
-                  <tr><td>Rare</td><td><strong style="color:#38bdf8;">5.0%</strong></td></tr>
-                  <tr><td>Epic</td><td><strong style="color:#e879f9;">0.5%</strong></td></tr>
-                  <tr><td>Ultimate</td><td><strong>0% (Coming Soon™)</strong></td></tr>
+                  <tr><td>Common</td><td><strong>87.5%</strong></td></tr>
+                  <tr><td>Rare</td><td><strong style="color:#38bdf8;">10.0%</strong></td></tr>
+                  <tr><td>Epic</td><td><strong style="color:#e879f9;">2.5%</strong></td></tr>
+                  <tr><td>Ultimate</td><td><strong>0% (Divan's Blessing qua Anvil)</strong></td></tr>
                 </tbody>
               </table>
             </div>
@@ -2673,10 +2691,10 @@
               <table class="rate-table" style="margin-top:0;">
                 <thead><tr><th>Enchant Count</th><th>Weight</th></tr></thead>
                 <tbody>
-                  <tr><td>2 enchants</td><td><strong>20%</strong></td></tr>
-                  <tr><td>3 enchants</td><td><strong>50%</strong></td></tr>
-                  <tr><td>4 enchants</td><td><strong>22%</strong></td></tr>
-                  <tr><td>5 enchants</td><td><strong>8%</strong></td></tr>
+                  <tr><td>2 enchants</td><td><strong>15%</strong></td></tr>
+                  <tr><td>3 enchants</td><td><strong>45%</strong></td></tr>
+                  <tr><td>4 enchants</td><td><strong>28%</strong></td></tr>
+                  <tr><td>5 enchants</td><td><strong>12%</strong></td></tr>
                 </tbody>
               </table>
             </div>
@@ -2685,10 +2703,10 @@
               <table class="rate-table" style="margin-top:0;">
                 <thead><tr><th>Tier</th><th>Rate</th></tr></thead>
                 <tbody>
-                  <tr><td>Common</td><td><strong>94.5%</strong></td></tr>
-                  <tr><td>Rare</td><td><strong style="color:#38bdf8;">5.0%</strong></td></tr>
-                  <tr><td>Epic</td><td><strong style="color:#e879f9;">0.5%</strong></td></tr>
-                  <tr><td>Ultimate</td><td><strong>0% (Coming Soon™)</strong></td></tr>
+                  <tr><td>Common</td><td><strong>87.5%</strong></td></tr>
+                  <tr><td>Rare</td><td><strong style="color:#38bdf8;">10.0%</strong></td></tr>
+                  <tr><td>Epic</td><td><strong style="color:#e879f9;">2.5%</strong></td></tr>
+                  <tr><td>Ultimate</td><td><strong>0% (Divan's Blessing via Anvil)</strong></td></tr>
                 </tbody>
               </table>
             </div>

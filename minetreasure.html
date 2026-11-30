@@ -400,11 +400,11 @@
             </button>
             <select id="luckEnchantSel" class="ctrl-input" style="width:auto;padding:6px 10px;font-size:0.8rem;" onchange="renderRatesPanel()">
               <option value="0">Luck of the Mine: Lv 0</option>
-              <option value="1">Luck of the Mine: Lv I (+12%)</option>
-              <option value="2">Luck of the Mine: Lv II (+24%)</option>
-              <option value="3">Luck of the Mine: Lv III (+36%)</option>
-              <option value="4">Luck of the Mine: Lv IV (+48%)</option>
-              <option value="5">Luck of the Mine: Lv V (+60%)</option>
+              <option value="1">Luck of the Mine: Lv I (+10%)</option>
+              <option value="2">Luck of the Mine: Lv II (+20%)</option>
+              <option value="3">Luck of the Mine: Lv III (+30%)</option>
+              <option value="4">Luck of the Mine: Lv IV (+40%)</option>
+              <option value="5">Luck of the Mine: Lv V (+50%)</option>
             </select>
             <button type="button" class="toggle-btn" id="blessingToggleBtn" onclick="toggleBlessingsPreview()">
               <span id="blessingToggleText">Blessings: TẮT</span>
@@ -742,7 +742,7 @@
       `).join("");
 
       const luckLv = parseInt((document.getElementById("luckEnchantSel") || {}).value || "0", 10) || 0;
-      const luckMult = 1 + luckLv * 0.12;
+      const luckMult = 1 + luckLv * 0.10;
       const charmMult = charmActive ? 1.25 : 1.0;
 
       const tBtn = document.getElementById("charmToggleBtn");
@@ -786,9 +786,9 @@
       document.getElementById("ratesBody").innerHTML = MT.block_tiers.map(t => {
         const base = t.rates;
         const cRate = (base.common || 0) * charmMult * luckMult;
-        const rRate = (base.rare || 0) * charmMult * luckMult * (blessingsActive ? 2.0 : 1.0);
-        const eRate = (base.epic || 0) * charmMult * luckMult * (blessingsActive ? 2.0 : 1.0);
-        const lRate = (base.legendary || 0) * charmMult * luckMult * (blessingsActive ? 1.75 : 1.0);
+        const rRate = (base.rare || 0) * charmMult * luckMult * (blessingsActive ? 1.5 : 1.0);
+        const eRate = (base.epic || 0) * charmMult * luckMult * (blessingsActive ? 1.4 : 1.0);
+        const lRate = (base.legendary || 0) * charmMult * luckMult * (blessingsActive ? 1.3 : 1.0);
         const mRate = (base.mythical || 0) * charmMult;
         return `<tr>
           <td>
