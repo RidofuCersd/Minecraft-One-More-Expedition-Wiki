@@ -447,9 +447,11 @@
       </div>
     </section>
 
-    <section class="gallery-card" id="gallerySection" style="margin-top:0;margin-bottom:20px;"></section>
+    <section class="gallery-card" id="coopShowcaseSection" style="margin-top:0;margin-bottom:20px;"></section>
 
     <section class="articles-stack" id="articlesContainer"></section>
+
+    <section class="gallery-card" id="gallerySection" style="margin-top:20px;margin-bottom:0;"></section>
 
     <section class="other-systems">
       <div class="other-title" id="otherTitle">Browse Other Systems</div>
@@ -471,7 +473,113 @@
   <script>
     const LANG_KEY = "ome_wiki_lang";
     let currentLang = localStorage.getItem(LANG_KEY) || "en";
-    const PAGE_DATA = {"id": "skyblock", "icon": "assets/icons/oak_sapling.png", "badge": {"vi": "ĐẢO RIÊNG", "en": "ISLAND"}, "name": {"vi": "Skyblock", "en": "Skyblock"}, "sub": {"vi": "Đảo Riêng • /is", "en": "Private Island • /is"}, "subItems": [{"icon": "assets/icons/oak_sapling.png", "badge": "ISLAND CORE", "rarity": "color-green", "name": {"vi": "Tạo & Quản Lý Đảo (/is)", "en": "Island Management (/is)"}, "desc": {"vi": "Mỗi người chơi sở hữu một hòn đảo 256×256 riêng biệt với chống phá hoại, tự động cứu khi rơi xuống void và KeepInventory riêng trên đảo.", "en": "Each player gets a private 256×256 island with anti-grief protection, void rescue, and island-only KeepInventory."}, "features": {"vi": ["/is hoặc /is home — Về đảo của bạn", "/is sethome — Đặt điểm spawn mới trên đảo", "/is lock | /is unlock — Khóa/mở khách tham quan", "/is kick <tên> — Đuổi người chơi khỏi đảo"], "en": ["/is or /is home — Teleport to your island", "/is sethome — Set your island home point", "/is lock | /is unlock — Toggle visitor access", "/is kick <player> — Remove a visitor from your island"]}}, {"icon": "assets/icons/ender_pearl.png", "badge": "VISITING", "rarity": "color-aqua", "name": {"vi": "Tham Quan & Quay Lại (/visit, /return)", "en": "Visiting & Return (/visit, /return)"}, "desc": {"vi": "Mời bạn bè sang chơi hoặc đi tham quan đảo người khác, sau đó quay về vị trí cũ ở thế giới sinh tồn bất kỳ lúc nào.", "en": "Invite friends or visit public islands, and return to your previous survival coordinates anytime."}, "features": {"vi": ["/visit <tên> — Ghé thăm đảo đã mở khóa", "/invite <tên> — Mời bạn sang đảo", "/return — Quay lại đúng tọa độ trước khi dùng /is"], "en": ["/visit <player> — Visit an unlocked island", "/invite <player> — Invite a friend to your island", "/return — Return to your last survival location"]}}]};
+    const PAGE_DATA = {
+      id: "skyblock",
+      icon: "assets/icons/oak_sapling.png",
+      badge: { vi: "ĐẢO RIÊNG & CO-OP", en: "ISLAND & CO-OP" },
+      name: { vi: "Skyblock & Co-op", en: "Skyblock & Co-op" },
+      sub: { vi: "Đảo Riêng, Co-op & Cài Đặt • /is • /coop • /is setting", en: "Private Island, Co-op & Settings • /is • /coop • /is setting" },
+      subItems: [
+        {
+          icon: "assets/icons/nether_star.png",
+          badge: "CO-OP • MAJOR",
+          name: { vi: "Hệ Thống Skyblock Co-op (/coop)", en: "Skyblock Co-op System (/coop)" },
+          desc: {
+            vi: "Chơi chung tối đa 5 người trên cùng một đảo (1 Chủ đảo + tối đa 4 Thành viên) thông qua giao diện Chest GUI trực quan. Đảo riêng của mỗi thành viên vẫn được giữ nguyên vẹn tại /is solo.",
+            en: "Play together with up to 5 players on a shared island (1 Owner + up to 4 Members) through an intuitive Chest GUI. Every member's personal island stays safely preserved at /is solo."
+          },
+          features: {
+            vi: [
+              "<b>/coop</b> (hoặc <b>/is coop</b>) — Mở giao diện <b>Co-op Dashboard</b> (Chủ đảo xem đủ đầu chủ đảo ★ & toàn bộ thành viên, mời/kick nhanh; Thành viên xem thông tin đảo & rời Co-op).",
+              "<b>Mời An Toàn 2 Bước</b>: Chủ đảo dùng <b>/coop invite &lt;tên&gt;</b> hoặc chọn trong GUI → bắt buộc đọc Luật &amp; Rủi ro → Xác nhận lần 2 trước khi gửi lời mời.",
+              "<b>/coop accept &lt;chủ đảo&gt;</b> — Chấp nhận lời mời và <b>tự động dịch chuyển ngay</b> sang đảo Co-op; đồng thời đặt <b>/is</b> mặc định về đảo Co-op.",
+              "<b>Giữ Đảo Riêng &amp; Không Chuyển Chủ</b>: Thành viên vẫn giữ đảo riêng tại <b>/is solo</b> và có thể chọn lại spawn mặc định (CO-OP / PERSONAL) trong <b>/is setting</b>.",
+              "<b>/coop leave</b> — Mở <b>UI Xác Nhận Rời</b>. Cả tự rời và bị kick đều thu hồi <b>100% quyền truy cập</b> (đóng rương đang mở, đẩy khỏi đảo, gỡ trust 2 chiều, trả /is về đảo riêng).",
+              "<b>Cooldown 3 Ngày Sau Khi Bị Kick</b>: Người bị kick khỏi Co-op không thể mở Co-op mới hoặc mời người khác trong <b>72 giờ</b>."
+            ],
+            en: [
+              "<b>/coop</b> (or <b>/is coop</b>) — Opens the <b>Co-op Dashboard</b> GUI (Owner sees their own ★ Owner head + all members, quick invite/kick; Members see island info &amp; leave button).",
+              "<b>2-Step Safe Invite</b>: Owners run <b>/coop invite &lt;player&gt;</b> or pick from the GUI → mandatory Risks &amp; Rules prompt → Final Double-Check confirmation.",
+              "<b>/coop accept &lt;owner&gt;</b> — Accepts the invite and <b>instantly teleports</b> you to the Co-op island, setting your default <b>/is</b> spawn to Co-op.",
+              "<b>Personal Island Preserved</b>: Every member keeps their own private island at <b>/is solo</b> and can toggle their default <b>/is</b> spawn (CO-OP / PERSONAL) in <b>/is setting</b>. Ownership transfer is disabled.",
+              "<b>/coop leave</b> — Opens a <b>Leave Confirmation GUI</b>. Both leaving and kicking revoke <b>100% of access</b> identically (closes open containers, evicts from island, removes mutual trust, resets /is to personal).",
+              "<b>3-Day Kick Cooldown</b>: Kicked players cannot open a new Co-op or send Co-op invites for <b>72 hours</b>."
+            ]
+          }
+        },
+        {
+          icon: "assets/icons/oak_door.png",
+          badge: "SETTINGS UI",
+          name: { vi: "Cài Đặt Đảo Trực Quan (/is setting)", en: "Island Settings GUI (/is setting)" },
+          desc: {
+            vi: "Quản lý toàn bộ quyền riêng tư, điểm spawn, tự động tin cậy và danh sách cấm khách ngay trên Chest GUI hoặc qua lệnh nhanh.",
+            en: "Manage island privacy, home spawn, Co-op auto-trust, and visitor moderation directly from a Chest GUI or quick subcommands."
+          },
+          features: {
+            vi: [
+              "<b>/is setting</b> (hoặc <b>/skyblock setting</b>) — Mở giao diện cài đặt đảo.",
+              "<b>Island Privacy</b>: Chuyển nhanh giữa <b>Public (Open)</b> (ai cũng có thể /visit) và <b>Private</b> (chỉ thành viên &amp; khách được mời).",
+              "<b>Set Island Home (/is sethome)</b>: Đặt điểm spawn mới ngay tại vị trí đang đứng (bắt buộc đứng trên khối vững).",
+              "<b>Default /is Spawn</b> <i>(chỉ hiện với Thành viên Co-op)</i>: Chọn <b>/is</b> đưa về đảo <b>CO-OP</b> hay <b>PERSONAL</b> (ẩn với Chủ đảo Co-op).",
+              "<b>Auto-Trust Co-op Owner</b>: Bật/tắt tự động tin cậy Chủ đảo Co-op trên đảo riêng của thành viên (đã gỡ bỏ hệ thống lệnh /is trust rời rạc).",
+              "<b>Quản Lý Khách</b>: <b>/is ban &lt;tên&gt;</b>, <b>/is unban &lt;tên&gt;</b>, <b>/is banlist</b>, <b>/is kick &lt;tên&gt;</b> — người bị ban bị đẩy ra khỏi đảo tự động."
+            ],
+            en: [
+              "<b>/is setting</b> (or <b>/skyblock setting</b>) — Opens the Skyblock Settings Chest GUI.",
+              "<b>Island Privacy</b>: Toggle between <b>Public (Open)</b> (anyone can /visit) and <b>Private</b> (members &amp; invited players only).",
+              "<b>Set Island Home (/is sethome)</b>: Sets your island spawn point at your current position (requires standing on solid ground).",
+              "<b>Default /is Spawn</b> <i>(Co-op Members only)</i>: Choose whether <b>/is</b> teleports to <b>CO-OP</b> or <b>PERSONAL</b> (hidden for Co-op Owners).",
+              "<b>Auto-Trust Co-op Owner</b>: Toggle automatic trust for the Co-op Owner on a member's personal island (standalone /is trust commands have been removed).",
+              "<b>Visitor Moderation</b>: <b>/is ban &lt;player&gt;</b>, <b>/is unban &lt;player&gt;</b>, <b>/is banlist</b>, <b>/is kick &lt;player&gt;</b> — banned visitors are automatically evicted."
+            ]
+          }
+        },
+        {
+          icon: "assets/icons/oak_sapling.png",
+          badge: "ISLAND CORE",
+          name: { vi: "Tạo Đảo, Tham Quan & Quay Lại (/is, /visit, /return)", en: "Island Core, Visiting & Return (/is, /visit, /return)" },
+          desc: {
+            vi: "Mỗi người chơi sở hữu hòn đảo 256×256 riêng biệt với bảo vệ rương/khối, tự động cứu khi rơi xuống void và KeepInventory riêng trên đảo.",
+            en: "Every player receives a private 256×256 island with block/container protection, automatic void rescue, and island-only KeepInventory."
+          },
+          features: {
+            vi: [
+              "<b>/is</b> (hoặc <b>/is home</b>, <b>/island</b>, <b>/sb</b>) — Dịch chuyển về đảo mặc định của bạn.",
+              "<b>/is solo</b> — Luôn dịch chuyển thẳng về <b>đảo cá nhân</b> của bạn dù đang tham gia Co-op.",
+              "<b>/visit &lt;tên&gt;</b> &amp; <b>/invite &lt;tên&gt;</b> — Ghé thăm đảo công khai hoặc mời bạn bè sang tham quan.",
+              "<b>/return</b> (hoặc <b>/back</b>) — Quay về đúng tọa độ ở thế giới sinh tồn trước khi dùng /is."
+            ],
+            en: [
+              "<b>/is</b> (or <b>/is home</b>, <b>/island</b>, <b>/sb</b>) — Teleport to your default island.",
+              "<b>/is solo</b> — Always teleports directly to your own <b>personal island</b>, even while in a Co-op.",
+              "<b>/visit &lt;player&gt;</b> &amp; <b>/invite &lt;player&gt;</b> — Visit public islands or invite friends over for a tour.",
+              "<b>/return</b> (or <b>/back</b>) — Return to your previous Overworld/Nether/End coordinates anytime."
+            ]
+          }
+        },
+        {
+          icon: "assets/icons/iron_sword.png",
+          badge: "PROTECTION",
+          name: { vi: "An Toàn Đảo & Chặn Boss / Golem Tuyết", en: "Island Safety & Boss / Snow Golem Block" },
+          desc: {
+            vi: "Các cơ chế chống phá đảo và giảm lag được kích hoạt tự động trong chiều không gian Skyblock.",
+            en: "Built-in anti-grief and anti-lag protections are automatically enforced inside the Skyblock dimension."
+          },
+          features: {
+            vi: [
+              "<b>Miễn Sát Thương Rơi &amp; Lava/Lửa</b>: Trong Skyblock, sát thương rơi, Lava và Lửa bị vô hiệu hóa để tránh phá hoại hoặc bẫy lava giữa thành viên Co-op.",
+              "<b>Chặn Triệu Hồi Boss Trong Skyblock</b>: Không thể spawn Wither, Ender Dragon, Warden, Elder Guardian, Empress of Light, Hovering Inferno hay Wither's Wrath trên đảo (không bị mất Đầu Wither).",
+              "<b>Chặn Golem Tuyết</b>: Không thể tạo Snow Golem trong Skyblock nhằm tránh lag từ thảm tuyết (không bị mất Bí ngô / Khối tuyết)."
+            ],
+            en: [
+              "<b>Fall, Lava &amp; Fire Immunity</b>: Fall, Lava, and Fire damage are disabled for players in Skyblock to prevent lava-bucket griefing among Co-op members.",
+              "<b>Boss Spawns Blocked</b>: Wither, Ender Dragon, Warden, Elder Guardian, Empress of Light, Hovering Inferno, and Wither's Wrath cannot be spawned in Skyblock (Wither Skulls are refunded).",
+              "<b>Snow Golem Blocked</b>: Snow Golems cannot be built or spawned in Skyblock to prevent snow-layer lag (Pumpkins/Snow blocks are not consumed)."
+            ]
+          }
+        }
+      ]
+    };
     const ALL_SYSTEMS = [{"id": "skyblock", "icon": "assets/icons/oak_sapling.png", "name": {"vi": "Skyblock", "en": "Skyblock"}, "href": "skyblock.html"}, {"id": "world", "icon": "assets/icons/spyglass.png", "name": {"vi": "Biomes & Structures", "en": "Biomes & Structures"}, "href": "world.html"}, {"id": "adventure", "icon": "assets/icons/compass.png", "name": {"vi": "Adventure", "en": "Adventure"}, "href": "adventure.html"}, {"id": "enchants", "icon": "assets/icons/enchanted_book.png", "name": {"vi": "Enchantments", "en": "Enchantments"}, "href": "enchants.html"}, {"id": "fishing", "icon": "assets/icons/fishing_rod.png", "name": {"vi": "Fishing", "en": "Fishing"}, "href": "fishing.html"}, {"id": "minetreasure", "icon": "assets/icons/netherite_pickaxe.png", "name": {"vi": "Mine Treasure", "en": "Mine Treasure"}, "href": "minetreasure.html"}, {"id": "bosses", "icon": "assets/icons/dragonblade.png", "name": {"vi": "Custom Items / Bosses", "en": "Custom Items / Bosses"}, "href": "bosses.html"}, {"id": "warping", "icon": "assets/icons/ender_pearl.png", "name": {"vi": "Teleports", "en": "Teleports"}, "href": "warping.html"}, {"id": "quests", "icon": "assets/icons/writable_book.png", "name": {"vi": "Daily Quests", "en": "Daily Quests"}, "href": "quests.html"}, {"id": "economy", "icon": "assets/icons/emerald.png", "name": {"vi": "Economy", "en": "Economy"}, "href": "economy.html"}, {"id": "prefix", "icon": "assets/icons/name_tag.png", "name": {"vi": "Rank / Prefix", "en": "Rank / Prefix"}, "href": "prefix.html"}, {"id": "redeem", "icon": "assets/icons/paper.png", "name": {"vi": "Codes", "en": "Codes"}, "href": "redeem.html"}, {"id": "utility", "icon": "assets/icons/amethyst_shard.png", "name": {"vi": "Utility & QoL", "en": "Utility & QoL"}, "href": "utility.html"}, {"id": "recommended_mods", "icon": "assets/icons/nether_star.png", "name": {"vi": "Best Client Mods", "en": "Best Client Mods"}, "href": "mods.html"}];
 
     function setLanguage(lang) {
@@ -542,6 +650,40 @@
       `).join("");
 
       const vi = currentLang === "vi";
+      const coopShowcase = [
+        {
+          img: "assets/skyblock/ui_coop_dashboard.png",
+          step: vi ? "Giao Diện • /coop" : "UI • /coop",
+          title: vi ? "Bảng Điều Khiển Co-op (/coop)" : "Co-op Dashboard (/coop)",
+          desc: vi
+            ? "Hiển thị đầu Chủ đảo (★) & toàn bộ thành viên (tối đa 4), trạng thái Public/Private, cùng các nút Mời (/coop invite), Cài đặt (/is setting) và Rời/Giải tán."
+            : "Displays the Owner head (★) & all members (up to 4), island privacy, plus quick buttons for Invite, Settings, and Leave/Disband."
+        },
+        {
+          img: "assets/skyblock/ui_is_settings.jpg",
+          step: vi ? "Giao Diện • /is setting" : "UI • /is setting",
+          title: vi ? "Cài Đặt Đảo Skyblock (/is setting)" : "Skyblock Settings (/is setting)",
+          desc: vi
+            ? "Chỉnh nhanh Quyền riêng tư (Public/Private), Đặt điểm Home, Tự động tin cậy Chủ Co-op, Ban/Unban khách và Spawn mặc định (dành cho thành viên)."
+            : "Toggle Island Privacy (Public/Private), Set Island Home, Auto-Trust Co-op Owner, Manage Bans, and Default /is Spawn (members only)."
+        },
+        {
+          img: "assets/skyblock/coop_island_1.jpg",
+          step: vi ? "Co-op • Chơi Chung" : "Co-op • Together",
+          title: vi ? "Xây Dựng & Thư Giãn Cùng Nhau" : "Build & Hang Out Together",
+          desc: vi
+            ? "Cùng bạn bè xây dựng đảo hoa anh đào, chia sẻ rương đồ và trang trại trên đảo Co-op trong khi mỗi người vẫn giữ đảo riêng tại /is solo."
+            : "Build cherry-blossom bases, share chests, and farm together on your Co-op island while keeping your own personal island at /is solo."
+        },
+        {
+          img: "assets/skyblock/coop_island_2.webp",
+          step: vi ? "Co-op • Đêm Trên Đảo" : "Co-op • Night Base",
+          title: vi ? "Đảo Co-op An Toàn & Chống Phá" : "Safe & Protected Co-op Island",
+          desc: vi
+            ? "Tắt sát thương rơi, Lava/Lửa và chặn spawn Boss/Snow Golem giúp trải nghiệm Co-op luôn an toàn, mượt mà."
+            : "Disabled fall/lava/fire damage and blocked boss/snow golem spawns keep your Co-op island safe and lag-free."
+        }
+      ];
       const shots = [
         {
           img: "assets/skyblock/skyblock_1.jpg",
@@ -576,7 +718,34 @@
             : "Grow into a thriving sky base with cherry blossom groves, ponds, generators, and rare armor displays."
         }
       ];
-      window._SKYBLOCK_SHOTS = shots;
+      window._SKYBLOCK_SHOTS = [...coopShowcase, ...shots];
+
+      const renderShotGrid = (list, offset) => list.map((s, idx) => `
+        <div class="shot-card" onclick="openShotLightbox(${offset + idx})">
+          <div class="shot-img-wrap">
+            <img src="${s.img}" alt="${s.title}" loading="lazy" />
+            <span class="shot-step-pill">${s.step}</span>
+          </div>
+          <div class="shot-body">
+            <div class="shot-title">${s.title}</div>
+            <div class="shot-desc">${s.desc}</div>
+          </div>
+        </div>
+      `).join("");
+
+      document.getElementById("coopShowcaseSection").innerHTML = `
+        <div class="gallery-head">
+          <div class="gallery-title">
+            <img class="mc-pixel" src="assets/icons/nether_star.png" alt=""/>
+            <span>${vi ? "Giao Diện /coop, /is setting & Chơi Chung Co-op (Ảnh Thực Tế)" : "/coop, /is setting UIs & Co-op Gameplay (Screenshots)"}</span>
+          </div>
+          <span class="article-badge">${vi ? "Nhấp để phóng to" : "Click to enlarge"}</span>
+        </div>
+        <div class="gallery-grid">
+          ${renderShotGrid(coopShowcase, 0)}
+        </div>
+      `;
+
       document.getElementById("gallerySection").innerHTML = `
         <div class="gallery-head">
           <div class="gallery-title">
@@ -586,18 +755,7 @@
           <span class="article-badge">${vi ? "Nhấp để phóng to" : "Click to enlarge"}</span>
         </div>
         <div class="gallery-grid">
-          ${shots.map((s, idx) => `
-            <div class="shot-card" onclick="openShotLightbox(${idx})">
-              <div class="shot-img-wrap">
-                <img src="${s.img}" alt="${s.title}" loading="lazy" />
-                <span class="shot-step-pill">${s.step}</span>
-              </div>
-              <div class="shot-body">
-                <div class="shot-title">${s.title}</div>
-                <div class="shot-desc">${s.desc}</div>
-              </div>
-            </div>
-          `).join("")}
+          ${renderShotGrid(shots, coopShowcase.length)}
         </div>
       `;
     }
